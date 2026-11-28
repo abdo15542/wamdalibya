@@ -1,7 +1,107 @@
 {
- "count": 1452,
- "generated": "2026-11-28T22:27:16.436067Z",
+ "count": 1462,
+ "generated": "2026-11-28T22:36:55.150807Z",
  "articles": [
+  {
+   "id": 1462,
+   "slug": "article-1462",
+   "title": "📱 «إنفينكس سمارت باور 5G يظهر في قاعدة بيانات اعتماد.. هاتف ببطارية أكبر قادم قريباً»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1461,
+   "slug": "article-1461",
+   "title": "🇯🇵 «اختراق نظام مشتريات وزارة التعليم اليابانية.. وبيانات 164 ألف شركة قد تكون تسربت»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1460,
+   "slug": "article-1460",
+   "title": "📖 «وصفة خبيثة تخترق كيندل إير.. وتنفذ كوداً بصلاحيات الجذر داخل الحاوية»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1459,
+   "slug": "article-1459",
+   "title": "📧 «ثغرة جيميل المزعومة ليست ثغرة أصلاً.. إنها إضافة مزيفة تتجسس على بريدك»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1458,
+   "slug": "article-1458",
+   "title": "🏢 «ساب تؤكد حادثاً أمنياً في بيئة غيت هاب.. وسرقة رموز موظفين وتعديل الكود المصدري»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1457,
+   "slug": "article-1457",
+   "title": "📹 «كلمة سر منشورة تفتح كاميرات المراقبة: ثغرة 9.8 من 10 في وكيل كيربيروس»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1456,
+   "slug": "article-1456",
+   "title": "🔢 «ديب سيك تختبر عرض تكلفة كل محادثة بالرموز.. والدردشة تبقى مجانية»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1455,
+   "slug": "article-1455",
+   "title": "⚖️ «42 ولاية أمريكية تعترض على بيع محادثات 21 مليون مستخدم في مزاد إفلاس كاراكتر إيه آي»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1454,
+   "slug": "article-1454",
+   "title": "💳 «أوبن إيه آي تصحح خطأ فوترة في جي بي تي-6.2.. والمستخدمون يصلون إلى حدودهم أسرع بنسبة 40%»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1453,
+   "slug": "article-1453",
+   "title": "🧠 «ديب مايند تسلّم وكلاء الذكاء الاصطناعي جزءاً من حوسبتها لتجربة نماذج جيميني القادمة»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r330-w330-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1452,
    "slug": "article-1452",
