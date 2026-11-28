@@ -1,7 +1,107 @@
 {
- "count": 1412,
- "generated": "2026-11-27T22:21:58.158138Z",
+ "count": 1422,
+ "generated": "2026-11-28T00:36:11.701832Z",
  "articles": [
+  {
+   "id": 1422,
+   "slug": "article-1422",
+   "title": "🤖 «إكس بنغ تكشف خط إنتاج آلياً لروبوتها آيرون.. روبوت كل دقيقتين ونصف»",
+   "date": "2026-11-28",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1421,
+   "slug": "article-1421",
+   "title": "🎬 «ماجي-2: نموذج فيديو بالذكاء الاصطناعي يصنع 30 ثانية بصوت متزامن»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1420,
+   "slug": "article-1420",
+   "title": "🔒 «برمجية كينادو مزروعة في أجهزة أندرويد قبل بيعها.. أكثر من 220 ألف جهاز مصاب»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1419,
+   "slug": "article-1419",
+   "title": "🔒 «مجموعة ويف لوتس تخترق جهات حكومية وعسكرية في تايلاند والفلبين»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1418,
+   "slug": "article-1418",
+   "title": "🌵 «ثغرة يوم الصفر في أداة كاكتي تحوّل وصول الضيف إلى تحكم كامل»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1417,
+   "slug": "article-1417",
+   "title": "🧅 «ثغرة في متصفح تور قد تكشف عنوانك الحقيقي على الإنترنت»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1416,
+   "slug": "article-1416",
+   "title": "🔒 «ثغرة حرجة في أجهزة جونيبر تُستغل فعلياً وتمنح المهاجمين صلاحيات الجذر»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1415,
+   "slug": "article-1415",
+   "title": "💻 «برمجية إيزي شيل تتجسس على لينكس وماك وتدعم معمارية جديدة»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1414,
+   "slug": "article-1414",
+   "title": "🔒 «حملة بولين رايدر تسمّم أكثر من 7600 مستودع على غيت هاب»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1413,
+   "slug": "article-1413",
+   "title": "🔒 «غودفاذر تك: أداة احتيال تستهدف عملاء 182 بنكاً و38 منصة عملات رقمية»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r326-w326-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1412,
    "slug": "article-1412",
