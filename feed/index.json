@@ -1,7 +1,107 @@
 {
- "count": 1432,
- "generated": "2026-11-28T20:29:53.273649Z",
+ "count": 1442,
+ "generated": "2026-11-28T22:14:11.571764Z",
  "articles": [
+  {
+   "id": 1442,
+   "slug": "article-1442",
+   "title": "📱 «تسريب: فيفو X500s بمعالج مخصص 2 نانومتر وبطارية 8000»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1441,
+   "slug": "article-1441",
+   "title": "🍏 «آي أو إس 28 قد يعيد تصميم مركز الإشعارات بالكامل.. وسيري وكيل مستقل»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1440,
+   "slug": "article-1440",
+   "title": "🤖 «سامسونغ تجهّز سحابة خاصة لذكاء غالاكسي.. طلباتك بلا كشف هويتك»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1439,
+   "slug": "article-1439",
+   "title": "📱 «غالاكسي A58 وA38 يظهران على غيك بنش.. معالجات جديدة وأندرويد 17»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1438,
+   "slug": "article-1438",
+   "title": "📱 «تسريب: ريلمي 17 ألترا يظهر لأول مرة.. كاميرا 200 ميغابكسل وبطارية 9000»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1437,
+   "slug": "article-1437",
+   "title": "🏥 «خطأ في إعدادات المصادقة يكشف بيانات متقدمين لمنح صحية في كاليفورنيا»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1436,
+   "slug": "article-1436",
+   "title": "💰 «بينانس ترفع قيود السحب كاملة بعد شهر من أكبر سرقة عملات رقمية»",
+   "date": "2026-11-28",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1435,
+   "slug": "article-1435",
+   "title": "🍏 «تسريب: آيفون 20 برو قد يأتي بنسخة سيراميك محدودة في 2027»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1434,
+   "slug": "article-1434",
+   "title": "📱 «تسريب: ون بلس نورد N7 برو يظهر ببطارية 9000 وشاشة 120 هرتز»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1433,
+   "slug": "article-1433",
+   "title": "📱 «إكس تتيح أخيراً جدولة المنشورات من تطبيق أندرويد.. حتى 18 شهراً مقدماً»",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r328-w328-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1432,
    "slug": "article-1432",
