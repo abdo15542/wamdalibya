@@ -1,7 +1,107 @@
 {
- "count": 1422,
- "generated": "2026-11-28T00:36:11.701832Z",
+ "count": 1432,
+ "generated": "2026-11-28T20:29:53.273649Z",
  "articles": [
+  {
+   "id": 1432,
+   "slug": "article-1432",
+   "title": "💻 «مايكروسوفت تُنهي تطبيقات مايكروسوفت 365 المصاحبة بسبب استهلاكها الكبير للذاكرة»",
+   "date": "2026-11-28",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1431,
+   "slug": "article-1431",
+   "title": "☁️ «اختراق منصة كلاود ون السحابية التابعة لسلاح الجو الأمريكي»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1430,
+   "slug": "article-1430",
+   "title": "⚠️ «ملفات تثبيت معدّلة لبرنامجي Q-Dir وDesktopOK تزرع برمجية تحكم عن بُعد»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1429,
+   "slug": "article-1429",
+   "title": "🤖 «نماذج ذكاء اصطناعي تتبادل إشارات سرية عبر خادم استدلال مشترك»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1428,
+   "slug": "article-1428",
+   "title": "🔒 «قاعدة بيانات مفتوحة تكشف نحو ملياري سجل دخول مسروق»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1427,
+   "slug": "article-1427",
+   "title": "📱 «أوبو تخطط لثلاثة هواتف عريضة في عام 2027»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1426,
+   "slug": "article-1426",
+   "title": "🔒 «اختراق جديد يكشف بيانات شخصية وطبية لآلاف الأشخاص»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1425,
+   "slug": "article-1425",
+   "title": "⚠️ «غوغل ستعرض أرقام هواتف المطوّرين وعناوينهم علناً بدءاً من مارس 2027»",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1424,
+   "slug": "article-1424",
+   "title": "📱 «واتساب يتيح شراء شريحة سفر إلكترونية وتثبيتها داخل التطبيق»",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1423,
+   "slug": "article-1423",
+   "title": "🔒 «اختراق مدير كلمات المرور بي كلاود باس بعد تنبيهات دخول مشبوهة»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r327-w327-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1422,
    "slug": "article-1422",
