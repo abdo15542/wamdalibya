@@ -1,7 +1,107 @@
 {
- "count": 1442,
- "generated": "2026-11-28T22:14:11.571764Z",
+ "count": 1452,
+ "generated": "2026-11-28T22:27:16.436067Z",
  "articles": [
+  {
+   "id": 1452,
+   "slug": "article-1452",
+   "title": "💰 «أسعار الذكاء الاصطناعي تهبط: نموذج مفتوح يخسر ثلثي سعره في أسبوع»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1451,
+   "slug": "article-1451",
+   "title": "💬 «واتساب يتيح أخيراً جدولة الرسائل.. أرسلها حتى وهاتفك مغلق»",
+   "date": "2026-11-28",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1450,
+   "slug": "article-1450",
+   "title": "🌐 «179 دولة تتفق على أولويات عالمية للذكاء الاصطناعي واتصالات القمر»",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1449,
+   "slug": "article-1449",
+   "title": "💻 «إتش بي تطلق أومني بوك ألترا 16 بذاكرة 128 غيغابايت.. حاسوب ذكاء اصطناعي محمول»",
+   "date": "2026-11-28",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1448,
+   "slug": "article-1448",
+   "title": "📱 «تطبيق بلا أي صلاحية يصل إلى الجذر في غالاكسي S23 وS26.. والثغرة أُصلحت»",
+   "date": "2026-11-28",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1447,
+   "slug": "article-1447",
+   "title": "🔬 «شريحة هارفارد تصنع ضوءاً فوق بنفسجي أقوى 120 مرة.. لتقليص الحواسيب الكمومية»",
+   "date": "2026-11-28",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1446,
+   "slug": "article-1446",
+   "title": "🎥 «فيديو مولّد بالذكاء الاصطناعي يهدد أمازون ومايكروسوفت وسبيس إكس.. واللقطات كلها مزيفة»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1445,
+   "slug": "article-1445",
+   "title": "🎬 «شريحة أمازون تصنع فيديو بالصوت في 23 ثانية.. وتنافس خدمة مدفوعة»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1444,
+   "slug": "article-1444",
+   "title": "🤖 «جيغا تشات 4: نموذج عملاق مفتوح الأوزان برخصة تسمح بالاستخدام التجاري»",
+   "date": "2026-11-28",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1443,
+   "slug": "article-1443",
+   "title": "⚠️ «ثغرة ثانية في دروبال تُستغل فعلياً.. والمواقع التي أصلحت الأولى ما زالت مهددة»",
+   "date": "2026-11-28",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r329-w329-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1442,
    "slug": "article-1442",
