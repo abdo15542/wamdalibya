@@ -1,7 +1,107 @@
 {
- "count": 1479,
- "generated": "2026-11-29T03:29:01.335324Z",
+ "count": 1489,
+ "generated": "2026-11-29T03:58:14.569438Z",
  "articles": [
+  {
+   "id": 1489,
+   "slug": "article-1489",
+   "title": "🖥️ «لينوفو تثبّت تشات جي بي تي مسبقاً على حواسيبها.. وأوبن إيه آي تدفع 100 دولار للشركات»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1488,
+   "slug": "article-1488",
+   "title": "🛍️ «إعلانات ذكاء اصطناعي تبيع هدايا لا وجود لها قبل الجمعة السوداء.. و43% وقعوا في الفخ»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1487,
+   "slug": "article-1487",
+   "title": "💻 «إنفيديا تعيد جنسن هوانغ رئيساً تنفيذياً بعد 11 يوماً من الاستقالة.. والتحقيق مستمر»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1486,
+   "slug": "article-1486",
+   "title": "📖 «دونالد كنوث يوقف استقبال تقارير الأخطاء في كتبه.. الذكاء الاصطناعي أغرقته بالتقارير»",
+   "date": "2026-11-29",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1485,
+   "slug": "article-1485",
+   "title": "⚖️ «اليابان تجهّز قانوناً يلزم شركات الذكاء الاصطناعي بالإبلاغ عن الحوادث.. وغرامات وتفتيش»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1484,
+   "slug": "article-1484",
+   "title": "🛡️ «برمجية خبيثة مخبأة داخل نماذج ذكاء اصطناعي.. 2428 تنزيلاً قبل اكتشافها»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1483,
+   "slug": "article-1483",
+   "title": "👓 «هولندا تطالب بوقف بيع نظارات ميتا الذكية.. تصوير سري وتدريب للذكاء الاصطناعي»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1482,
+   "slug": "article-1482",
+   "title": "🏛️ «الصين تقترح قواعد لبيانات تدريب الذكاء الاصطناعي.. ادفع مقابل البيانات واحتفظ بحقوقك»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1481,
+   "slug": "article-1481",
+   "title": "🏭 «كوريا الجنوبية تبدأ بناء مركز بيانات للذكاء الاصطناعي بقدرة 1.2 غيغاواط.. الأكبر في آسيا»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1480,
+   "slug": "article-1480",
+   "title": "🔬 «فيزيائي من ستانفورد يقترح نظرية للجاذبية الكمومية بمساعدة الذكاء الاصطناعي.. وعلماء يعترضون»",
+   "date": "2026-11-29",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r333-w333-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1479,
    "slug": "article-1479",
