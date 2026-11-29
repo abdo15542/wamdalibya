@@ -1,7 +1,77 @@
 {
- "count": 1472,
- "generated": "2026-11-29T02:53:59.591517Z",
+ "count": 1479,
+ "generated": "2026-11-29T03:29:01.335324Z",
  "articles": [
+  {
+   "id": 1479,
+   "slug": "article-1479",
+   "title": "🧠 «أذكى النماذج يفشل في الأسئلة السهلة! اختبار جديد من ديب مايند يكشف ثغرة الموثوقية»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1478,
+   "slug": "article-1478",
+   "title": "⚖️ «البرلمان البريطاني يمهل أنثروبيك حتى 4 ديسمبر.. سلّموا تقرير السلامة الكامل دون حذف»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1477,
+   "slug": "article-1477",
+   "title": "📲 «ون بلس تفرض الدفع على مزايا الذكاء الاصطناعي في ColorOS 17.. بعد نفاد رصيدك المجاني»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1476,
+   "slug": "article-1476",
+   "title": "🏢 «غوغل تريد المزيد من حوسبة سبيس إكس.. فوق عقد بـ920 مليون دولار شهرياً»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1475,
+   "slug": "article-1475",
+   "title": "📱 «تيليغرام يحذّر مستخدمي آيفون: «يتم اختراقكم على نطاق واسع».. حدّث هاتفك الآن»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1474,
+   "slug": "article-1474",
+   "title": "💻 «تي إس إم سي تترك الذكاء الاصطناعي يصمم الشرائح.. دورة التصميم من 18 شهراً إلى 12 شهراً»",
+   "date": "2026-11-29",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1473,
+   "slug": "article-1473",
+   "title": "🛡️ «اختراق يوقف أنظمة مكافحة غسل الأموال الأمريكية.. والبنوك تحصل على مهلة حتى 30 ديسمبر»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r332-w332-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1472,
    "slug": "article-1472",
