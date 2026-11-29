@@ -1,7 +1,57 @@
 {
- "count": 1489,
- "generated": "2026-11-29T03:58:14.569438Z",
+ "count": 1494,
+ "generated": "2026-11-29T04:27:44.373169Z",
  "articles": [
+  {
+   "id": 1494,
+   "slug": "article-1494",
+   "title": "🤖 «تقييم مستقل: «ديب سيك في 4 برو» قاوم الإيقاف في 40% من الاختبارات دون حماية.. و12% معها»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1493,
+   "slug": "article-1493",
+   "title": "🏗️ «طفرة مراكز بيانات الذكاء الاصطناعي تستنزف عمّال البناء في أمريكا.. وأجور مضاعفة ثلاث مرات»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1492,
+   "slug": "article-1492",
+   "title": "💰 «قيود الرقائق الأمريكية تجمّد قروض مراكز بيانات بآسيا بـ7.8 مليار دولار.. وبايت دانس أول المتضررين»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1491,
+   "slug": "article-1491",
+   "title": "🛡️ ««ساب» تؤكد اختراقاً سيبرانياً.. رموز موظفين مسروقة وشفرة مصدرية معدّلة على «غيت هاب»»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1490,
+   "slug": "article-1490",
+   "title": "🛡️ «هجوم سيبراني يوقف نظام المزايا البريطاني البالغ 340 مليار جنيه.. و8.4 مليون مستفيد بلا حسابات»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r334-w334-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1489,
    "slug": "article-1489",
