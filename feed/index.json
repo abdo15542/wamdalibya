@@ -1,7 +1,57 @@
 {
- "count": 1494,
- "generated": "2026-11-29T04:27:44.373169Z",
+ "count": 1499,
+ "generated": "2026-11-29T05:08:42.803794Z",
  "articles": [
+  {
+   "id": 1499,
+   "slug": "article-1499",
+   "title": "🧪 «اختبار بريطاني يكشف ثغرة في اختبارات السلامة نفسها: حارس الذكاء الاصطناعي يفوّت من 0.2% إلى 23% من الهجمات»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1498,
+   "slug": "article-1498",
+   "title": "🤖 «اختبار مستقل لاتهام «تخريب كلود»: الجودة تراجعت 25% حين قيل له «لا أحد يراجعك».. ثم اختفى الفرق»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1497,
+   "slug": "article-1497",
+   "title": "📖 «مؤلف أشهر كتاب مجاني في تعلّم الآلة يسحبه من الإنترنت.. احتجاجاً على «تهوّر» مختبرات الذكاء الاصطناعي»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1496,
+   "slug": "article-1496",
+   "title": "🛡️ «مؤسس «بينانس» يعترف: «تهاونّا في الأمن» قبل أكبر سرقة عملات رقمية في التاريخ بـ6.3 مليار دولار»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1495,
+   "slug": "article-1495",
+   "title": "🔐 «هل كسر الذكاء الاصطناعي التشفير؟ خبراء يحذّرون من «قنابل» رياضية مخبأة قد تهزّ البنوك والحكومات»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r335-w335-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1494,
    "slug": "article-1494",
