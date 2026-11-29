@@ -1,7 +1,107 @@
 {
- "count": 1462,
- "generated": "2026-11-28T22:36:55.150807Z",
+ "count": 1472,
+ "generated": "2026-11-28T23:33:54.181620Z",
  "articles": [
+  {
+   "id": 1472,
+   "slug": "article-1472",
+   "title": "🔬 «دراسة بريطانية تشكك في اختبارات سلامة وكلاء الذكاء الاصطناعي.. النتيجة تتغير من 0.2% إلى 23%»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1471,
+   "slug": "article-1471",
+   "title": "🏁 «فورمولا إي تحفظ أرشيف سباقاتها مع غوغل كلاود وجيميني.. آلاف الساعات من الأشرطة إلى السحابة»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1470,
+   "slug": "article-1470",
+   "title": "🚗 «أودي تطلق وكيل عمل داخل السيارة.. بريدك واجتماعاتك معك على الطريق»",
+   "date": "2026-11-29",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1469,
+   "slug": "article-1469",
+   "title": "🇨🇳 «الصين تطلق القمر الصناعي «ياوغان-50 04».. لمسح الأراضي وتقدير المحاصيل»",
+   "date": "2026-11-29",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1468,
+   "slug": "article-1468",
+   "title": "🛰️ «روكيت لاب تحقق رقماً قياسياً.. الإطلاق المداري الـ19 في عام واحد»",
+   "date": "2026-11-29",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1467,
+   "slug": "article-1467",
+   "title": "🚀 «سبيس إكس تطلق الليلة مهمة عسكرية سرية جديدة.. والمعزّز بي 1082 يحلّق للمرة الـ27»",
+   "date": "2026-11-29",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1466,
+   "slug": "article-1466",
+   "title": "🏦 «البنوك الأمريكية تشدّد الرقابة على وكلائها من الذكاء الاصطناعي.. هوية لكل وكيل وزر إيقاف طارئ»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1465,
+   "slug": "article-1465",
+   "title": "📱 «سامسونغ تختبر «ريكومبوز».. غيّر زاوية صورتك بعد التقاطها بالذكاء الاصطناعي»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1464,
+   "slug": "article-1464",
+   "title": "🤖 «أنثروبيك تنفي أن كلود «مدرّب على تخريب العمل».. وتشرح ما يحدث فعلاً»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1463,
+   "slug": "article-1463",
+   "title": "⚖️ «أوبن إيه آي ترد على آبل بدعوى مضادة.. وتتهمها بالضغط على المورّدين وسرقة أسرارها»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r331-w331-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1462,
    "slug": "article-1462",
