@@ -1,7 +1,57 @@
 {
- "count": 1523,
- "generated": "2026-11-29T07:27:16.286917Z",
+ "count": 1528,
+ "generated": "2026-11-29T07:53:01.678053Z",
  "articles": [
+  {
+   "id": 1528,
+   "slug": "article-1528",
+   "title": "🇪🇺 «أوروبا تطلق صندوقاً سيادياً بـ50 مليار يورو للذكاء الاصطناعي والحوسبة الكمومية.. وتستهدف الريادة بحلول 2030»",
+   "date": "2026-11-29",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1527,
+   "slug": "article-1527",
+   "title": "🔦 «ليزر «بليسك» الأوكراني يسقط مسيّرة روسية نفاثة لأول مرة في القتال.. بقدرة 4 كيلوواط فقط»",
+   "date": "2026-11-29",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1526,
+   "slug": "article-1526",
+   "title": "🛰️ «أوكرانيا استخدمت اتصالات «هاي سكاي» الإسرائيلية في هجوم جسر القرم.. بديل يعمل داخل روسيا»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1525,
+   "slug": "article-1525",
+   "title": "🚗 «نيسان تستورد سياراتها الهجينة من الصين إلى اليابان لأول مرة.. «إن في 200» و«تيرانو» في الطريق»",
+   "date": "2026-11-29",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1524,
+   "slug": "article-1524",
+   "title": "📜 «ترامب يريد فرض مصطلح «الذكاء الفائق» بدل «الذكاء الاصطناعي».. وهيئة الأوراق المالية في الصورة»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r340-w340-02.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1523,
    "slug": "article-1523",
