@@ -1,7 +1,77 @@
 {
- "count": 1509,
- "generated": "2026-11-29T06:29:55.662052Z",
+ "count": 1516,
+ "generated": "2026-11-29T06:58:55.394675Z",
  "articles": [
+  {
+   "id": 1516,
+   "slug": "article-1516",
+   "title": "📺 «سوني تكشف أكبر تلفاز «برافيا» في تاريخها: شاشة 115 بوصة و12 سماعة.. وسعره يبدأ من 2.9 مليون روبية»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1515,
+   "slug": "article-1515",
+   "title": "💻 «سولانا تطلق «بلاي غراوند» بذكاء اصطناعي: اكتب وانشر تطبيقات البلوك تشين من المتصفح دون تثبيت أي برنامج»",
+   "date": "2026-11-29",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1514,
+   "slug": "article-1514",
+   "title": "💻 «إتش بي تطلق «أومني بوك ألترا 16»: حاسوب بقوة بيتافلوب ذكاء اصطناعي وذاكرة 128 غيغابايت.. وسعره صادم»",
+   "date": "2026-11-29",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1513,
+   "slug": "article-1513",
+   "title": "📱 «ون بلس تطلق «توربو 6 إكس إس» ببطارية 7000 مللي أمبير وشاشة 144 هرتز.. وسعر يقترب من 300 دولار»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1512,
+   "slug": "article-1512",
+   "title": "📱 «آي كيو أو أو 16 يصل إندونيسيا في 10 ديسمبر: شاشة 2K بمعدل 165 هرتز وبطارية 8400.. ونسخة «إس» أرخص»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1511,
+   "slug": "article-1511",
+   "title": "📱 «تسريب جديد لغالاكسي S27 ألترا: جزيرة كاميرا ضخمة تغضب المعجبين.. وسامسونغ تتخلى عن هويتها»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1510,
+   "slug": "article-1510",
+   "title": "🛡️ «مايكروسوفت تحذّر: الذكاء الاصطناعي حوّل القراصنة إلى «مصانع هجوم».. وتقارير الثغرات قفزت تسعة أضعاف»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r338-w338-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1509,
    "slug": "article-1509",
