@@ -1,7 +1,47 @@
 {
- "count": 1505,
- "generated": "2026-11-29T05:48:38.699441Z",
+ "count": 1509,
+ "generated": "2026-11-29T06:29:55.662052Z",
  "articles": [
+  {
+   "id": 1509,
+   "slug": "article-1509",
+   "title": "🎧 «سوني تعيد «ووكمان» بعد ثلاث سنوات.. مشغّل ذهبي بـ655 ألف ين وأغلى ووكمان في التاريخ»",
+   "date": "2026-11-29",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r337-w337-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1508,
+   "slug": "article-1508",
+   "title": "🏗️ «بلجيكا توقف بناء مركز بيانات ضخم لغوغل.. مبنى بثلاثة هكتارات شبه مكتمل دون ترخيص ومياه نهر في قلب الخلاف»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r337-w337-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1507,
+   "slug": "article-1507",
+   "title": "🛰️ «تقرير: إيران استخدمت «ستارلينك» في هجمات على القوات الأمريكية.. وماسك غاضب من الاستخدامين معاً»",
+   "date": "2026-11-29",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r337-w337-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1506,
+   "slug": "article-1506",
+   "title": "🔐 «اختراق «كوليدج بورد» بأدوات ذكاء اصطناعي يغيّر كلمات سر الطلاب في عيد الشكر.. ونموذج المساعدات المالية متوقف قبل الموعد النهائي»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r337-w337-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1505,
    "slug": "article-1505",
