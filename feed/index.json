@@ -1,7 +1,67 @@
 {
- "count": 1499,
- "generated": "2026-11-29T05:08:42.803794Z",
+ "count": 1505,
+ "generated": "2026-11-29T05:48:38.699441Z",
  "articles": [
+  {
+   "id": 1505,
+   "slug": "article-1505",
+   "title": "🎁 «ماسك يهدي كل طفل أمريكي سهمين في «سبيس إكس».. سهم من الشركة وسهم منه شخصياً بقيمة تقترب من 18 مليار دولار»",
+   "date": "2026-11-29",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1504,
+   "slug": "article-1504",
+   "title": "🧩 «ثغرة 9.8 من 10 في إضافة «دبليو بي روكيت» تُستغل فعلياً.. وملايين مواقع ووردبريس في مرمى الهجوم»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1503,
+   "slug": "article-1503",
+   "title": "🖥️ «ثغرة 9.8 من 10 في «ريل في إن سي».. مهاجم دون حساب قد يشغّل كوداً بصلاحيات الجذر عبر اتصال واحد»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1502,
+   "slug": "article-1502",
+   "title": "📞 «خمس ثغرات في «مايتل» تُستغل قبل وصول الإصلاح.. وأخطرها 10 من 10 دون الحاجة إلى تسجيل دخول»",
+   "date": "2026-11-29",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1501,
+   "slug": "article-1501",
+   "title": "🏛️ «البنتاغون يعتمد نظام «أكمي».. ذكاء اصطناعي يقرر ما هو سرّي وما هو غير سرّي لأكثر من 5 ملايين شخص»",
+   "date": "2026-11-29",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1500,
+   "slug": "article-1500",
+   "title": "🚀 «المكسيك تطالب واشنطن بمحادثات رسمية حول صواريخ «ستار شيب».. بعد سبع دقائق فوق أجوائها وحطام على شواطئها»",
+   "date": "2026-11-29",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r336-w336-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1499,
    "slug": "article-1499",
