@@ -1,7 +1,107 @@
 {
- "count": 1528,
- "generated": "2026-11-29T07:53:01.678053Z",
+ "count": 1538,
+ "generated": "2026-11-30T23:23:11.817998Z",
  "articles": [
+  {
+   "id": 1538,
+   "slug": "article-1538",
+   "title": "🔍 ««ميسترال» تطلق «كليبسترال»: نموذج مفتوح يبحث في الصور والفيديو والنص معاً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1537,
+   "slug": "article-1537",
+   "title": "🛰️ ««شنتشو-23» تعود إلى الأرض بأول رائد باكستاني وأول رائدة من هونغ كونغ»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1536,
+   "slug": "article-1536",
+   "title": "🚀 ««فالكون 9» يطلق مهمة «يو إس إس إف-380» العسكرية بنجاح.. والمعزّز بي 1082 يهبط للمرة الـ27»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1535,
+   "slug": "article-1535",
+   "title": "📱 «آبل تتعاقد مع كبرى الصحف العالمية.. أخبار موثوقة بروابطها داخل إجابات «سيري»»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1534,
+   "slug": "article-1534",
+   "title": "🔒 ««بيل-0»: أول نموذج لغوي يعمل على بيانات مشفّرة بالكامل.. دون أن يقرأ سؤالك أبداً»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1533,
+   "slug": "article-1533",
+   "title": "🚕 ««بوني إيه آي» تحصل على موافقة اختبار سيارات الأجرة ذاتية القيادة من الجيل السابع في تشانغشا»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1532,
+   "slug": "article-1532",
+   "title": "📄 «أمازون تدخل ساحة أوفيس: «كويك دوكس» و«كويك شيتس» و«كويك سلايدز» بوكلاء ذكاء اصطناعي»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1531,
+   "slug": "article-1531",
+   "title": "🔐 «غوغل تعترف بخطأ إيقاف حساب مطوّر.. وتوسّع التحقق بالرسائل النصية من الغد»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1530,
+   "slug": "article-1530",
+   "title": "🪐 «هواة فلك يعثرون على كوكب قزم مرشح بمساعدة «كلود».. في بيانات مرصد روبين»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1529,
+   "slug": "article-1529",
+   "title": "🧠 «أنثروبيك تؤجل تدريب نموذجها المقبل ستة أسابيع.. وتقترح «حدّ سرعة» قانونياً للذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r341-w341-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1528,
    "slug": "article-1528",
