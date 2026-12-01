@@ -1,7 +1,87 @@
 {
- "count": 1705,
- "generated": "2026-12-01T11:57:43.993041Z",
+ "count": 1713,
+ "generated": "2026-12-01T12:16:50.392914Z",
  "articles": [
+  {
+   "id": 1713,
+   "slug": "article-1713",
+   "title": "🛒 «وكيل «ميوز» من «ميتا» يقفز إلى 5.2 ملايين مستخدم يومياً.. ويقود أكثر من نصف طلبات «الجمعة السوداء»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1712,
+   "slug": "article-1712",
+   "title": "🤖 ««كوين» من «علي بابا» يتجاوز «لاما» من «ميتا».. 3 مليارات تنزيل في ستة أشهر»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1711,
+   "slug": "article-1711",
+   "title": "🤖 ««كودكس» من «أوبن إيه آي» يحصل على متصفح وسطح مكتب في السحابة.. يبني التطبيق ويختبره بنفسه»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1710,
+   "slug": "article-1710",
+   "title": "🛰️ ««سيغنوس إكس إل» تصل إلى محطة الفضاء الدولية حاملة 11 ألف رطل من الإمدادات والأبحاث»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1709,
+   "slug": "article-1709",
+   "title": "💻 «ثغرة حرجة في خادم تطوير «فيت» تتيح تنفيذ كود عن بُعد.. والإصلاح في خمسة إصدارات»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1708,
+   "slug": "article-1708",
+   "title": "🛡️ «ثغرة حرجة في مكتبة «كروس-سباون» تهدد ملايين مشاريع «جافاسكربت» على «ويندوز».. والتحديث هو الحل»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1707,
+   "slug": "article-1707",
+   "title": "📱 ««آيكو 16».. أول هاتف في العالم بمعالج يعمل بسرعة 5 غيغاهرتز»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1706,
+   "slug": "article-1706",
+   "title": "📱 ««آبل» تستعد لرفع أسعار «آيفون 18 برو» الشهر المقبل.. بعد خطوة «سامسونغ» و«غوغل»»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r367-w367-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1705,
    "slug": "article-1705",
