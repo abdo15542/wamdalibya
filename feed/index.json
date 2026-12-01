@@ -1,7 +1,107 @@
 {
- "count": 1579,
- "generated": "2026-12-01T02:26:36.027560Z",
+ "count": 1589,
+ "generated": "2026-12-01T02:59:44.634223Z",
  "articles": [
+  {
+   "id": 1589,
+   "slug": "article-1589",
+   "title": "🔱 ««ترايدنت»: وكيل ذكاء اصطناعي من ثلاثة نماذج يغلق الباب أمام الحقن بالأوامر»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1588,
+   "slug": "article-1588",
+   "title": "📈 «دراسة «أنثروبيك» مع 58 شركة: قيمة الذكاء الاصطناعي في زيادة الإنتاج لا في تسريح الموظفين»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1587,
+   "slug": "article-1587",
+   "title": "🛵 ««دورداش» تخفض فاتورة بحث الذكاء الاصطناعي 98%: فصلت البحث عن التفكير»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1586,
+   "slug": "article-1586",
+   "title": "💻 ««جيت برينز» ترفع أسعار أدوات المطورين 8–11% من فبراير 2027: جدّد الآن وثبّت السعر»",
+   "date": "2026-12-01",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1585,
+   "slug": "article-1585",
+   "title": "📮 «موجة اختراقات في كوريا: بريد كوريا يسرّب بيانات 730 ألف شخص والبورصة تُخترق»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1584,
+   "slug": "article-1584",
+   "title": "📊 «اختبار «توب-إم سي» للاستشارات: أقوى نماذج الذكاء الاصطناعي لا تتجاوز 58%»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1583,
+   "slug": "article-1583",
+   "title": "🌐 «12,830 موقعاً مبنياً بـ«تشات جي بي تي سايتس» مفتوح للجميع: لوحات مبيعات وبيانات حساسة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1582,
+   "slug": "article-1582",
+   "title": "🐛 «دودة «بولين رايدر» تسمم 7,609 مستودعات «غيت هاب» وتعيد كتابة التزامات المطورين»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1581,
+   "slug": "article-1581",
+   "title": "🛡️ «ألمانيا تراجع مزاعم كسر «آر إس إيه-2048»: لا دليل ولا مختبر أعلن ذلك»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1580,
+   "slug": "article-1580",
+   "title": "🔐 ««أنثروبيك» تنشر أوراق التشفير الشبكي: خوارزمية كمومية «مجرّية» لا تكسر تشفير اليوم»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r347-w347-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1579,
    "slug": "article-1579",
