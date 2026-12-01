@@ -1,7 +1,97 @@
 {
- "count": 1566,
- "generated": "2026-12-01T01:26:48.115868Z",
+ "count": 1575,
+ "generated": "2026-12-01T01:58:09.394858Z",
  "articles": [
+  {
+   "id": 1575,
+   "slug": "article-1575",
+   "title": "🤖 «تقارير: «سامسونغ» تستعد للكشف عن أول روبوت بشري لها في معرض «سي إي إس 2027»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1574,
+   "slug": "article-1574",
+   "title": "📱 «أمر استبعاد أمريكي يهدد هواتف «غالاكسي إس 25»: براءة كاميرا قد توقف الاستيراد»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1573,
+   "slug": "article-1573",
+   "title": "🚀 ««ستيب 5» يصل رسمياً: نموذج صيني ضخم بذاكرة مليون رمز للمهام الطويلة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1572,
+   "slug": "article-1572",
+   "title": "🛡️ ««ويت تو شيل»: باب خلفي في نماذج الذكاء الاصطناعي يستيقظ على جهاز ويبقى نائماً على جهاز آخر»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1571,
+   "slug": "article-1571",
+   "title": "🛑 «أوبن إيه آي تُغلق «إيجنت بيلدر» و«إيفالز» وواجهة «برومبتس»: نهاية أدوات بُنيت عليها آلاف المشاريع»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1570,
+   "slug": "article-1570",
+   "title": "⌨️ «كيرسر يصبح «غروك بيلد»: اسم جديد وأداة برمجة أسرع ثلاث مرات للفرق»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1569,
+   "slug": "article-1569",
+   "title": "⚙️ «ميسترال تفتح «الوكلاء المُدارين» وحزمة تطوير الوكلاء للمعاينة العامة: وكيل يعمل أياماً دون إشراف»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1568,
+   "slug": "article-1568",
+   "title": "🔒 «نموذج ذكاء اصطناعي يكتشف ثغرة عمرها 18 عاماً في برمجيات خوادم العالم.. قبل أن يستغلها أحد»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1567,
+   "slug": "article-1567",
+   "title": "💾 «إنفيديا وشركاؤها يبنون مصانع ذكاء اصطناعي في إسرائيل بأكثر من 200 ألف شريحة بحلول 2030»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r345-w345-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1566,
    "slug": "article-1566",
