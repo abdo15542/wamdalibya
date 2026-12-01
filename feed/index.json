@@ -1,7 +1,67 @@
 {
- "count": 1723,
- "generated": "2026-12-01T13:14:55.172521Z",
+ "count": 1729,
+ "generated": "2026-12-01T13:35:14.281173Z",
  "articles": [
+  {
+   "id": 1729,
+   "slug": "article-1729",
+   "title": "🎨 ««بايدو» تفتح مصدر نموذج يحوّل أي صورة إلى رسم متجهي قابل للتعديل.. مجاناً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1728,
+   "slug": "article-1728",
+   "title": "🎙️ ««دوباو» يتكلم بأكثر من 80 شعوراً: نموذج «سيد تي تي إس 3.0» الجديد يحوّل النص إلى صوت بشري»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1727,
+   "slug": "article-1727",
+   "title": "⚛️ «اختراق كمومي من «إنفيديا»: تصحيح أخطاء أسرع 14 مرة.. وخطوة نحو حاسوب كمومي يعمل فعلاً بحلول 2028»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1726,
+   "slug": "article-1726",
+   "title": "⚡ ««إنفيديا» تدخل عالم الطاقة: منصة توازن استهلاك مراكز البيانات مع الشبكة.. وبرمجية تحاكي الاندماج النووي»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1725,
+   "slug": "article-1725",
+   "title": "🏭 ««إتش بي إي» و«إنفيديا» تخفضان تكلفة وكلاء الذكاء الاصطناعي حتى 14 ضعفاً.. ورفّ جديد بـ256 معالجاً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1724,
+   "slug": "article-1724",
+   "title": "💰 ««ميدياتيك» تقترض 1.4 مليار دولار.. لتوسّع رقائق الذكاء الاصطناعي المخصصة لمراكز البيانات»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r371-w371-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1723,
    "slug": "article-1723",
