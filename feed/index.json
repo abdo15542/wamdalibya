@@ -1,7 +1,57 @@
 {
- "count": 1636,
- "generated": "2026-12-01T07:38:57.477324Z",
+ "count": 1641,
+ "generated": "2026-12-01T08:09:08.834137Z",
  "articles": [
+  {
+   "id": 1641,
+   "slug": "article-1641",
+   "title": "🛡️ ««رايفل سيكيوريتي» تخرج من الظل بتمويل 10 ملايين دولار.. وكلاء ذكاء اصطناعي للأمن السيبراني لا تدفع إلا عند نجاحهم»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1640,
+   "slug": "article-1640",
+   "title": "🚀 ««أستروبيس» الهندية تجمع 75 مليون دولار.. صواريخ قابلة لإعادة الاستخدام على خطى «سبيس إكس»»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1639,
+   "slug": "article-1639",
+   "title": "📰 ««إيفري» تجمع 17.5 مليون دولار.. منصة تجمع الإعلام والبرمجيات والخدمات في بيت واحد»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1638,
+   "slug": "article-1638",
+   "title": "🧬 ««فيزيوم» السويسرية تجمع 9 ملايين دولار بعد 8 سنوات بلا تمويل خارجي.. وكلاء ذكاء اصطناعي لصناعة الأدوية والكيمياء»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1637,
+   "slug": "article-1637",
+   "title": "⚙️ ««نيوتوين» الإيطالية تجمع 7.5 ملايين يورو.. ذكاء اصطناعي فيزيائي يعيش داخل الشرائح ويراقب المحركات لحظة بلحظة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r358-w358-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1636,
    "slug": "article-1636",
