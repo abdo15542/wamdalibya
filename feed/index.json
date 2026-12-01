@@ -1,7 +1,107 @@
 {
- "count": 1538,
- "generated": "2026-11-30T23:23:11.817998Z",
+ "count": 1548,
+ "generated": "2026-12-01T00:10:57.345589Z",
  "articles": [
+  {
+   "id": 1548,
+   "slug": "article-1548",
+   "title": "🧪 «ذكاء اصطناعي ومختبر آلي يكتشفان تفاعلاً كيميائياً جديداً في شهر واحد.. والبشر أنقذوا التجربة»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1547,
+   "slug": "article-1547",
+   "title": "💰 «أسعار «جيميناي 4» تتضاعف من اليوم: الكربون والأرغون بـ4 دولارات للإدخال و20 للإخراج»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1546,
+   "slug": "article-1546",
+   "title": "🤖 ««داتادوغ» تطلق وكيلاً يصلح الأعطال وحده: يكتشف المشكلة ويحلّها في دقيقتين.. وبتكلفة أقل 10 مرات»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1545,
+   "slug": "article-1545",
+   "title": "🎮 «روبلوكس: العب واصنع لعبتك بالكلام فقط.. وأداة «بيلد» تصل أمريكا هذا الشهر»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1544,
+   "slug": "article-1544",
+   "title": "💼 «مايكروسوفت تفتح «كوبايلوت» للجميع من اليوم: لا حاجة لاشتراك أساسي.. والسعر نفسه»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1543,
+   "slug": "article-1543",
+   "title": "🔒 «غوغل تتراجع أخيراً: احتفظ بسجل بحثك.. وامنع استخدامه في تدريب الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1542,
+   "slug": "article-1542",
+   "title": "💾 «شركة ناشئة من مهندسي آبل السابقين تجمع 200 مليون دولار.. لبناء معالج جديد لمراكز بيانات الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1541,
+   "slug": "article-1541",
+   "title": "🧠 «أمازون تبيع رقائق «ترينيوم» للذكاء الاصطناعي خارج سحابتها لأول مرة.. ومنافسة مباشرة لإنفيديا»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1540,
+   "slug": "article-1540",
+   "title": "💻 «إنفيديا تشدّد رقابة التصدير قبل مثول هوانغ أمام الكونغرس.. وتتعقّب رقائقها حول العالم»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1539,
+   "slug": "article-1539",
+   "title": "🇬🇧 «بريطانيا تضع خطاً أحمر للذكاء الاصطناعي: الإنسان يبقى مسيطراً دائماً.. و«ميثاق مانشستر» قادم»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r342-w342-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1538,
    "slug": "article-1538",
