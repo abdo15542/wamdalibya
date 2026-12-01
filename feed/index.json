@@ -1,7 +1,67 @@
 {
- "count": 1611,
- "generated": "2026-12-01T05:04:03.193804Z",
+ "count": 1617,
+ "generated": "2026-12-01T05:38:09.421579Z",
  "articles": [
+  {
+   "id": 1617,
+   "slug": "article-1617",
+   "title": "📱 ««سامسونغ» تنهي استبدال واقي شاشة هواتفها القابلة للطي مجاناً: 39 دولاراً من اليوم»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1616,
+   "slug": "article-1616",
+   "title": "🌊 ««سايبر أفنجرز» تتطور من تشويه الشاشات إلى العبث بضوابط السلامة في محطات المياه»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1615,
+   "slug": "article-1615",
+   "title": "📷 «كاميرا «إنستا360 إيس برو 3» تُكشف اليوم: فتحة عدسة متغيرة وعدسات قابلة للتبديل»",
+   "date": "2026-12-01",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1614,
+   "slug": "article-1614",
+   "title": "📱 ««فيرفون 6» يحصل على «أندرويد 17» بأسرع تحديث في تاريخ الشركة.. و«فيرفون 5» يتخطى 16 نهائياً»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1613,
+   "slug": "article-1613",
+   "title": "🔍 «برنامج تجسس اختبأ ستة أشهر في متجر «آبل»: تطبيق «ماي سبورت» يسجّل صوتك ويقرأ «واتساب»»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1612,
+   "slug": "article-1612",
+   "title": "🇨🇦 «كندا تكشف اختراقاً حكومياً بأدوات ذكاء اصطناعي: نظام «نيكسكول» للتصدير في قلب الحادثة»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r352-w352-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1611,
    "slug": "article-1611",
