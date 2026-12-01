@@ -1,7 +1,47 @@
 {
- "count": 1589,
- "generated": "2026-12-01T02:59:44.634223Z",
+ "count": 1593,
+ "generated": "2026-12-01T03:40:13.100480Z",
  "articles": [
+  {
+   "id": 1593,
+   "slug": "article-1593",
+   "title": "📊 «تقرير «هاغينغ فيس» لخريف 2026: النماذج المفتوحة تلاحق المغلقة بفارق أشهر وبعُشر التكلفة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1592,
+   "slug": "article-1592",
+   "title": "🚀 ««سبيس إكس» و«تسلا» تقتربان من أكبر اندماج في التاريخ: صفقة بأسهم قد تُحسم قبل نهاية العام»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1591,
+   "slug": "article-1591",
+   "title": "💻 ««غيت هاب» يعيد بناء مراجعة الشيفرة بفريق من المراجعين: فئة «ماكس» الجديدة بثمانية نماذج»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1590,
+   "slug": "article-1590",
+   "title": "🍁 «كندا ترصد هجوماً سيبرانياً بمساعدة الذكاء الاصطناعي وتستعد لإيقاف خدمات حكومية مؤقتاً»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r348-w348-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1589,
    "slug": "article-1589",
