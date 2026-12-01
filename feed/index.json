@@ -1,7 +1,77 @@
 {
- "count": 1593,
- "generated": "2026-12-01T03:40:13.100480Z",
+ "count": 1600,
+ "generated": "2026-12-01T04:11:26.853197Z",
  "articles": [
+  {
+   "id": 1600,
+   "slug": "article-1600",
+   "title": "🔍 «شركة كورية تكتشف ثغرة أمنية جديدة باستخدام «كلود».. وتسجّلها رسمياً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1599,
+   "slug": "article-1599",
+   "title": "⚠️ ««سيسا» تضيف ثغرتين مستغلتين فعلياً إلى قائمتها: إحداهما تمنح المهاجم حساب مدير»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1598,
+   "slug": "article-1598",
+   "title": "🎙️ ««آبل بودكاستس» تطلق «ريبلاي 2026»: ملخص عامك في البودكاست لأول مرة»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1597,
+   "slug": "article-1597",
+   "title": "🛡️ ««كلود سيكيوريتي» يفحص طلبات السحب في «غيت هاب» ويمنع دمج الكود المخترق»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1596,
+   "slug": "article-1596",
+   "title": "🔐 «ثغرة «إن-سنترال» بلا إصلاح: حزم تحديث غير موقّعة تمنح المهاجم صلاحيات الجذر»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1595,
+   "slug": "article-1595",
+   "title": "💬 ««واتساب» يوقف دعم هواتف آيفون القديمة: حدّث نظامك أو تفقد التطبيق»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1594,
+   "slug": "article-1594",
+   "title": "🐴 ««تروجان بوني»: مهارات برمجة ذكاء اصطناعي مسمومة تسرق كلمات المرور وتنتشر في مئات المستودعات»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r349-w349-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1593,
    "slug": "article-1593",
