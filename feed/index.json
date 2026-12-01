@@ -1,7 +1,57 @@
 {
- "count": 1624,
- "generated": "2026-12-01T06:48:33.200196Z",
+ "count": 1629,
+ "generated": "2026-12-01T07:13:57.607495Z",
  "articles": [
+  {
+   "id": 1629,
+   "slug": "article-1629",
+   "title": "🎵 ««أمازون ميوزيك» تطلق «ديليفرد 2026»… عامك كله مهرجان موسيقي باسمك»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1628,
+   "slug": "article-1628",
+   "title": "🎵 ««آبل ميوزيك» تطلق «ريبلاي 2026»… ولوحة تعرض كل ما سمعته منذ أول أغنية»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1627,
+   "slug": "article-1627",
+   "title": "☁️ ««أمازون» تعيد بناء «أمبليفاي»… تطبيقك من الكود إلى رابط حي في أقل من دقيقة»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1626,
+   "slug": "article-1626",
+   "title": "🛡️ «رئيس وزراء بريطانيا يؤكد: الهجوم على نظام المعاشات كان مدعوماً بالذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1625,
+   "slug": "article-1625",
+   "title": "🏢 ««إنفيديا» تدرس تغيير مجلس إدارتها بالكامل… بعد أزمة إقالة هوانغ وعودته»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r356-w356-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1624,
    "slug": "article-1624",
