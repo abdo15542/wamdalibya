@@ -1,7 +1,47 @@
 {
- "count": 1641,
- "generated": "2026-12-01T08:09:08.834137Z",
+ "count": 1645,
+ "generated": "2026-12-01T08:28:07.377459Z",
  "articles": [
+  {
+   "id": 1645,
+   "slug": "article-1645",
+   "title": "🐳 «ثغرة في «دوكَر ساندبوكسز» قد تسرّب مفاتيح الذكاء الاصطناعي إلى مهاجم»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1644,
+   "slug": "article-1644",
+   "title": "📶 ««إيرو» تدخل عالم شبكات الشركات.. واي فاي سحابي يعمل بالذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1643,
+   "slug": "article-1643",
+   "title": "🌍 ««لوفتي إنك» تغلق صندوقاً بقيمة 60 مليون دولار لدعم الشركات الناشئة في أفريقيا»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1642,
+   "slug": "article-1642",
+   "title": "💼 ««آريس غلوبال» تجمع 500 مليون دولار.. شراء شركات البرمجيات وتطويرها بالذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r359-w359-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1641,
    "slug": "article-1641",
