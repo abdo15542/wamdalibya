@@ -1,7 +1,77 @@
 {
- "count": 1629,
- "generated": "2026-12-01T07:13:57.607495Z",
+ "count": 1636,
+ "generated": "2026-12-01T07:38:57.477324Z",
  "articles": [
+  {
+   "id": 1636,
+   "slug": "article-1636",
+   "title": "🎙️ ««أرتود» الكورية تجمع تمويلاً أولياً.. ذكاء اصطناعي صوتي يعمل وسط ضجيج المصانع بلا إنترنت»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1635,
+   "slug": "article-1635",
+   "title": "👓 «بريطانيا تدرس تقييد النظارات الذكية المزودة بكاميرات.. والبيع للمكفوفين فقط مقترح على الطاولة»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1634,
+   "slug": "article-1634",
+   "title": "🎬 ««نيورال غاراج» الهندية تجمع 3 ملايين دولار.. ذكاء اصطناعي يدبلج الأفلام ويعدّل تعابير الممثلين»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1633,
+   "slug": "article-1633",
+   "title": "📱 «رئيس «بيربلكسيتي»: الذكاء الاصطناعي داخل جهازك قد يهدد عرش مراكز البيانات»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1632,
+   "slug": "article-1632",
+   "title": "🧠 ««فوون» تجمع 10 ملايين دولار.. لتوقف أخطاء وكلاء الذكاء الاصطناعي قبل أن تصل إلى القرار»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1631,
+   "slug": "article-1631",
+   "title": "💳 ««زيينا» الإماراتية تجمع 52 مليون دولار.. وتتحول من الدفع إلى بنك رقمي كامل للعرب»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1630,
+   "slug": "article-1630",
+   "title": "⚛️ ««ريفيرلين» تجمع 140 مليون دولار.. وتصبح أحدث «يونيكورن» كمومي بقيمة تتجاوز 1.2 مليار دولار»",
+   "date": "2026-12-01",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r357-w357-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1629,
    "slug": "article-1629",
