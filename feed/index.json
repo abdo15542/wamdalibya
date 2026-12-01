@@ -1,7 +1,97 @@
 {
- "count": 1690,
- "generated": "2026-12-01T11:15:00.326155Z",
+ "count": 1699,
+ "generated": "2026-12-01T11:41:16.919965Z",
  "articles": [
+  {
+   "id": 1699,
+   "slug": "article-1699",
+   "title": "📱 «تطبيق «تشات جي بي تي» يعيد ترتيب نفسه.. تبويب خاص للوكلاء وشريط سفلي تصممه بنفسك»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1698,
+   "slug": "article-1698",
+   "title": "💻 ««جيميناي» يتعلم استخدام حاسوبك.. ميزة «كمبيوتر يوز» تصل إلى «ماك» وتضغط الأزرار بدلاً منك»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1697,
+   "slug": "article-1697",
+   "title": "🔑 «وكلاء ذكاء اصطناعي يصطادون أسرار «غيت هاب» المسربة أسرع مما تستطيع الفرق إبطالها»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1696,
+   "slug": "article-1696",
+   "title": "📱 ««ميوز» من «ميتا» يصل إلى رسائل «إنستغرام».. والمنشورات المحفوظة تصبح قوائم وخطط سفر»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1695,
+   "slug": "article-1695",
+   "title": "💻 «مهارات «كلود كود» مزيفة تنشر تروجان ويندوز عبر «غيت هاب».. والإضافات تعمل فعلاً لتبدو حقيقية»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1694,
+   "slug": "article-1694",
+   "title": "🏥 «مكالمة هاتفية واحدة فتحت أبواب «بوسطن ساينتيفيك».. بيانات 177 ألف شخص سُرقت دون أي برمجية خبيثة»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1693,
+   "slug": "article-1693",
+   "title": "🪤 «أداة «أرتكس» الهجومية تنقلب على مشغّليها.. فخاخ تخترقها في 27 ثانية»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1692,
+   "slug": "article-1692",
+   "title": "🧠 ««ديب سيك آر 1» يصل رسمياً.. نموذج استدلال مفتوح المصدر يتحدى «أو 1» من «أوبن إيه آي»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1691,
+   "slug": "article-1691",
+   "title": "🏢 «شركة ناشئة لموظفين سابقين في «دوج» تزعم اختراق أنظمة «أنثروبيك» الداخلية بوكلاء ذكاء اصطناعي»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r365-w365-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1690,
    "slug": "article-1690",
