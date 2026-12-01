@@ -1,7 +1,107 @@
 {
- "count": 1556,
- "generated": "2026-12-01T00:48:29.406687Z",
+ "count": 1566,
+ "generated": "2026-12-01T01:26:48.115868Z",
  "articles": [
+  {
+   "id": 1566,
+   "slug": "article-1566",
+   "title": "📺 «نيلسن تُكمل الاستحواذ على «دبل فيريفاي» بـ2.15 مليار دولار.. قبل الموعد بأشهر»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1565,
+   "slug": "article-1565",
+   "title": "⚡ «مارا تُغلق صفقة «لونغ ريدج» بـ1.5 مليار دولار: محطة غاز 505 ميغاواط تتحول إلى مجمع ذكاء اصطناعي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1564,
+   "slug": "article-1564",
+   "title": "🔊 «علي بابا تكشف «كوين أوديو 3.1 لايف»: نموذج صوتي يتحدث ويعمل في الوقت نفسه»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1563,
+   "slug": "article-1563",
+   "title": "🎙️ «تنسنت تطلق «تشاترفلاي»: تكلّم فيكتب عنك.. مساعد صوتي يحوّل الكلام المبعثر إلى نص منظم»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1562,
+   "slug": "article-1562",
+   "title": "🌍 «غوغل تكشف «جين فوكال»: ذكاء اصطناعي يحوّل توقعات المناخ الخشنة إلى طقس محلي دقيق»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1561,
+   "slug": "article-1561",
+   "title": "🤖 «كلود بروجكتس» تصل فرق العمل والشركات: محادثة واحدة تدير مشروعاً كاملاً بخيوط متوازية»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1560,
+   "slug": "article-1560",
+   "title": "🎮 «فالف تلغي مهرجان «ستيم نيكست فيست» في فبراير 2027: المراجعات غارقة في طوفان الألعاب»",
+   "date": "2026-12-01",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1559,
+   "slug": "article-1559",
+   "title": "🚨 «عطل «أولستيت» يدخل أسبوعه الثاني: تسجيل الدخول عاد.. ونظام الوكلاء ما زال متوقفاً تماماً»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1558,
+   "slug": "article-1558",
+   "title": "🛰️ «سبيس إكس تنفي تقريراً عن استخدام إيران لستارلينك في هجمات ضد القوات الأمريكية.. وتطالب بالاعتذار»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1557,
+   "slug": "article-1557",
+   "title": "💻 «غيغابايت تتعقّب خوادم بلاكويل المحظورة إلى زبون ماليزي.. وتقول إنها ما كان يجب أن تصل إلى شنغهاي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r344-w344-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1556,
    "slug": "article-1556",
