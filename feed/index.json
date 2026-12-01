@@ -1,7 +1,37 @@
 {
- "count": 1600,
- "generated": "2026-12-01T04:11:26.853197Z",
+ "count": 1603,
+ "generated": "2026-12-01T04:37:41.860749Z",
  "articles": [
+  {
+   "id": 1603,
+   "slug": "article-1603",
+   "title": "🚨 «شركات الأمن السيبراني ترفض ضحايا الاختراقات: هجمات الذكاء الاصطناعي تفوق طاقتها»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r350-w350-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1602,
+   "slug": "article-1602",
+   "title": "💰 ««كروكس إيه آي» ترفع قرض رقائقها إلى 29 مليار دولار لشراء مزيد من رقائق غوغل»",
+   "date": "2026-12-01",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r350-w350-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1601,
+   "slug": "article-1601",
+   "title": "🧬 ««أولمايكرو»: خمسة نماذج ذكاء اصطناعي صغيرة مفتوحة بالكامل تتعلم على حاسوب عادي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r350-w350-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1600,
    "slug": "article-1600",
