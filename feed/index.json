@@ -1,7 +1,37 @@
 {
- "count": 1618,
- "generated": "2026-12-01T06:06:41.288589Z",
+ "count": 1621,
+ "generated": "2026-12-01T06:28:07.100856Z",
  "articles": [
+  {
+   "id": 1621,
+   "slug": "article-1621",
+   "title": "🚀 «روكيت» للبرمجة بالذكاء الاصطناعي تُغلق في 31 ديسمبر… بعد انهيار جولة تمويل»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1620,
+   "slug": "article-1620",
+   "title": "🏢 «أوتوماتيك» تُسرّح أكثر من 30 موظفاً في نوفمبر… والاضطراب مستمر بعد محاولة عزل مؤسسها»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1619,
+   "slug": "article-1619",
+   "title": "🔐 «غوغل تفتح باباً جديداً لاستعادة حسابك برسالة نصية… بعد إغلاق خاطئ أشعل الجدل»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r354-w354-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1618,
    "slug": "article-1618",
