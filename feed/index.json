@@ -1,7 +1,97 @@
 {
- "count": 1681,
- "generated": "2026-12-01T10:43:57.921916Z",
+ "count": 1690,
+ "generated": "2026-12-01T11:15:00.326155Z",
  "articles": [
+  {
+   "id": 1690,
+   "slug": "article-1690",
+   "title": "📬 ««كلود دويت» يصل إلى الهند والبرازيل واليابان.. وتطبيقه المستقل صار في المتاجر»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1689,
+   "slug": "article-1689",
+   "title": "💬 ««تشات جي بي تي» يدمج المحادثة والعمل في مكان واحد.. والبداية لمشتركي «برو»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1688,
+   "slug": "article-1688",
+   "title": "💻 ««كلود» يحوّل أفكارك إلى تطبيقات حاسوب حقيقية.. اكتب ما تريد وثبّته على جهازك»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1687,
+   "slug": "article-1687",
+   "title": "👁️ ««الرؤية الموجّهة» من «جيميناي» تصل إلى «آيفون».. الكاميرا تشرح لك ما تراه»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1686,
+   "slug": "article-1686",
+   "title": "🔍 ««غوغل» تخطط لتحويل البحث إلى وكيل شخصي.. يعرف اهتماماتك وينجز المهام نيابة عنك»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1685,
+   "slug": "article-1685",
+   "title": "☁️ ««كيرو كروز» و«بروجيكت سي 2» من «أمازون».. فريق وكلاء يتشارك الذاكرة، وبرهان رياضي يصطاد الأخطاء»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1684,
+   "slug": "article-1684",
+   "title": "📄 «ربع البيانات الصحفية للشركات صار يكتبها الذكاء الاصطناعي.. وأثره وصل حتى إلى الأمم المتحدة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1683,
+   "slug": "article-1683",
+   "title": "🧩 ««سبيسز» من «ميتا».. صمّم خلاصتك بنفسك داخل تطبيق «ميوز»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1682,
+   "slug": "article-1682",
+   "title": "🔐 ««ريأكت تو كيز» تسرق 50 ألف كلمة مرور من 19 ألف خادم.. وثغرة «ريأكت» ما زالت تحصد الضحايا»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r364-w364-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1681,
    "slug": "article-1681",
