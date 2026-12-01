@@ -1,7 +1,87 @@
 {
- "count": 1548,
- "generated": "2026-12-01T00:10:57.345589Z",
+ "count": 1556,
+ "generated": "2026-12-01T00:48:29.406687Z",
  "articles": [
+  {
+   "id": 1556,
+   "slug": "article-1556",
+   "title": "💰 «مليارات بالدين لبناء «مصانع الذكاء الاصطناعي»: 1.1 مليار لكور ساينتفك و4.3 مليار لكورويف»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1555,
+   "slug": "article-1555",
+   "title": "☁️ «أمازون تمنح وكلاء الذكاء الاصطناعي «مفاتيح» آمنة: رموز قصيرة العمر بدل أسرار مسربة في الكود»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1554,
+   "slug": "article-1554",
+   "title": "🇰🇷 «أنثروبيك تتفاوض حصرياً لتستأجر أكبر مجمع ذكاء اصطناعي في آسيا.. 2.4 غيغاواط في كوريا»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1553,
+   "slug": "article-1553",
+   "title": "🔐 «الهدف صار له اسم: «إم إل-كيم».. وخبراء يقولون إن كسر المعايير «أبعد ما يكون عن الحدوث»»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1552,
+   "slug": "article-1552",
+   "title": "🏭 «كوينزلاند توقف تقييم أكبر مركز بيانات في أستراليا 60 يوم عمل.. وأنثروبيك تؤيد القرار»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1551,
+   "slug": "article-1551",
+   "title": "🧠 «أوبن إيه آي تقترح سقفاً لذكاء الذكاء الخارق: «نفضّل ألا نبنيه أبداً على أن نفقد السيطرة عليه»»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1550,
+   "slug": "article-1550",
+   "title": "🎓 «تورنيتن تؤكد تسرب أسماء وإيميلات طلاب في اختراق استمر سبعة أسابيع.. والأبحاث نفسها لم تُمسّ»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1549,
+   "slug": "article-1549",
+   "title": "🤖 «الصين تفرض تراخيص على تصدير الروبوتات ذات الأرجل وبرمجياتها من 29 ديسمبر.. والبشرية مستثناة»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r343-w343-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1548,
    "slug": "article-1548",
