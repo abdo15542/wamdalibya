@@ -1,7 +1,47 @@
 {
- "count": 1718,
- "generated": "2026-12-01T12:37:57.035788Z",
+ "count": 1722,
+ "generated": "2026-12-01T12:54:50.112033Z",
  "articles": [
+  {
+   "id": 1722,
+   "slug": "article-1722",
+   "title": "📺 ««اسأل يوتيوب» يصل إلى البث المباشر.. اسأل الذكاء الاصطناعي عما فاتك من البث»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1721,
+   "slug": "article-1721",
+   "title": "📱 ««ناثينغ» تجمع 200 مليون دولار.. وتستعد لإطلاق أجهزة ذكاء اصطناعي جديدة العام المقبل»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1720,
+   "slug": "article-1720",
+   "title": "🇨🇿 «التشيك توقف خدماتها الحكومية الرقمية بعد هجوم سيبراني.. ولا دليل على تسرب بيانات» (w369-02.jpg)",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1719,
+   "slug": "article-1719",
+   "title": "🐳 «ثغرة في «دوكير ساندبوكسز» تتيح سرقة مفاتيح الذكاء الاصطناعي و«غيت هاب».. والإصلاح في الإصدار 0.55»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r369-w369-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1718,
    "slug": "article-1718",
