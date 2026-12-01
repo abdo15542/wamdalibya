@@ -1,7 +1,67 @@
 {
- "count": 1699,
- "generated": "2026-12-01T11:41:16.919965Z",
+ "count": 1705,
+ "generated": "2026-12-01T11:57:43.993041Z",
  "articles": [
+  {
+   "id": 1705,
+   "slug": "article-1705",
+   "title": "📄 «خط مزيف في مستند «أوبن أوفيس» يكسر البرنامج عند تصدير PDF.. والتحديث 4.1.17 هو الحل»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1704,
+   "slug": "article-1704",
+   "title": "🛡️ «اختراق «بازارفويس» يسرّب بيانات عملاء «دي إم».. والشركة نفسها لم تعلن شيئاً»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1703,
+   "slug": "article-1703",
+   "title": "📱 ««ون بلس» تؤكد إطلاق «توربو 7» في ديسمبر.. مروحة تبريد نشطة وكاميرا 200 ميغابكسل»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1702,
+   "slug": "article-1702",
+   "title": "📱 ««هواوي» تحدد 10 ديسمبر لإطلاق «بورا إكس ماكس» عالمياً من إسطنبول.. أول قابل للطي بشاشتين عريضتين»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1701,
+   "slug": "article-1701",
+   "title": "⚖️ ««آبل» تصعّد دعواها ضد «أوبن إيه آي».. رئيس الأجهزة السابق نسخ حاسوبه كاملاً قبل رحيله»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1700,
+   "slug": "article-1700",
+   "title": "🖥️ ««إنفيديا» تكشف خادم «فيرا آر تي إكس برو».. أسرع 200 مرة لوكلاء الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r366-w366-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1699,
    "slug": "article-1699",
