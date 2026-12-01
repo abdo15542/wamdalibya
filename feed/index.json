@@ -1,7 +1,87 @@
 {
- "count": 1603,
- "generated": "2026-12-01T04:37:41.860749Z",
+ "count": 1611,
+ "generated": "2026-12-01T05:04:03.193804Z",
  "articles": [
+  {
+   "id": 1611,
+   "slug": "article-1611",
+   "title": "🛒 «الجمعة السوداء 2026: وكلاء الذكاء الاصطناعي يصلون إلى الدفع.. والمبيعات تكسر رقماً قياسياً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1610,
+   "slug": "article-1610",
+   "title": "🎙️ «تطبيق «إسنشال» من «ناثينغ» يصل في 8 ديسمبر: مكتبة تسجيلاتك الصوتية كلها في مكان واحد»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1609,
+   "slug": "article-1609",
+   "title": "🤖 «مساعد «كيرا» يصل إلى 21 هاتف «موتورولا»: القائمة الكاملة ومن المستبعد؟»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1608,
+   "slug": "article-1608",
+   "title": "🇮🇳 «ادعاء بتسريب بيانات نواب البرلمان الهندي: 10 غيغابايت من الملفات ولا تأكيد رسمي»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1607,
+   "slug": "article-1607",
+   "title": "✈️ ««واتساب» يبيعك شريحة سفر داخل التطبيق: إنترنت في أي بلد دون زيارة متجر اتصالات»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1606,
+   "slug": "article-1606",
+   "title": "📱 ««موتورولا سيغنتشر 27» يصل الهند في 9 ديسمبر: كاميرا 200 ميغابكسل وبطارية 7000 مللي أمبير»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1605,
+   "slug": "article-1605",
+   "title": "🥽 «نظارة «بيكو سبيس برو» تظهر غداً: نظارة واقع مختلط بمعالج منفصل وسعر ما زال لغزاً»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1604,
+   "slug": "article-1604",
+   "title": "🎵 ««سيد أوديو 1.5»: نموذج صوتي جديد يصنع موسيقى فيلم كامل من مقطع فيديو»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r351-w351-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1603,
    "slug": "article-1603",
