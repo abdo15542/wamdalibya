@@ -1,7 +1,57 @@
 {
- "count": 1713,
- "generated": "2026-12-01T12:16:50.392914Z",
+ "count": 1718,
+ "generated": "2026-12-01T12:37:57.035788Z",
  "articles": [
+  {
+   "id": 1718,
+   "slug": "article-1718",
+   "title": "🤖 ««كليبسترال» من «ميسترال».. نموذج مفتوح يبحث في صورك وفيديوهاتك بجملة واحدة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1717,
+   "slug": "article-1717",
+   "title": "💻 «وداعاً «كيرسر».. «سبيس إكس» تعيد تسميته «غروك بيلد» بعد إعادة بنائه من الصفر»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1716,
+   "slug": "article-1716",
+   "title": "🛡️ «برمجية «تي زد رات» الخبيثة تبث شاشة هاتفك سراً.. وتتنكر في تطبيق «كروم»»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1715,
+   "slug": "article-1715",
+   "title": "🤖 ««نيموترون 4» من «إنفيديا».. عائلة نماذج مفتوحة أسرع خمس مرات لوكلاء الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1714,
+   "slug": "article-1714",
+   "title": "🛰️ ««إنفيديا» و«سبيس إكس» تبنيان مركز بيانات ذكاء اصطناعي في الفضاء.. «كايبر غالاكسي» ينطلق في 2027»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r368-w368-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1713,
    "slug": "article-1713",
