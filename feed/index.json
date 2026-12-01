@@ -1,7 +1,47 @@
 {
- "count": 1575,
- "generated": "2026-12-01T01:58:09.394858Z",
+ "count": 1579,
+ "generated": "2026-12-01T02:26:36.027560Z",
  "articles": [
+  {
+   "id": 1579,
+   "slug": "article-1579",
+   "title": "🛡️ «وكالة الأمن السيبراني الأمريكية تحذر: أطر هجومية بالذكاء الاصطناعي تضرب مؤسسات حكومية وبنية تحتية»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1578,
+   "slug": "article-1578",
+   "title": "🌐 «اختراق «إيزي دي إن إس» يكشف مفاتيح «إيه دبليو إس» وكلمات مرور بريد بلا ملح: مئة ألف مستخدم أُبلغوا»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1577,
+   "slug": "article-1577",
+   "title": "🔑 «تحديث «غوغل أوثنتيكيتور» يتعطل فور فتحه على «آي أو إس 27» ويحبس رموز الدخول داخل التطبيق»",
+   "date": "2026-12-01",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1576,
+   "slug": "article-1576",
+   "title": "💳 «وكلاء ذكاء اصطناعي يسرقون 737 ألف بطاقة دفع: العملية كلفت 3 دولارات للهدف الواحد»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r346-w346-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1575,
    "slug": "article-1575",
