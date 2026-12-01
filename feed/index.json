@@ -1,7 +1,107 @@
 {
- "count": 1651,
- "generated": "2026-12-01T09:32:06.653636Z",
+ "count": 1661,
+ "generated": "2026-12-01T09:50:32.876917Z",
  "articles": [
+  {
+   "id": 1661,
+   "slug": "article-1661",
+   "title": "📱 ««شاومي 18 برو» يعود إلى الهند أخيراً.. شاشة خلفية ثانوية وكاميرا «لايكا» في أوائل 2027»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1660,
+   "slug": "article-1660",
+   "title": "📱 ««فيفو في 80 إف إي» يتسرب باللون الأحمر الحصري للهند.. ثلاث كاميرات 50 ميغابكسل بعدسات «زايس»»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1659,
+   "slug": "article-1659",
+   "title": "🔐 «أربعة تطبيقات مزيفة في متجر «مايكروسوفت» تسرق رموزك وتُضعف حماية ويندوز»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1658,
+   "slug": "article-1658",
+   "title": "🔍 ««غوغل» تريد تحويل بحثها إلى وكيل ذكاء اصطناعي شخصي.. يعرف اشتراكاتك وينجز مهامك»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1657,
+   "slug": "article-1657",
+   "title": "🔑 ««إيسويرد» بديل مفتوح المصدر لـ«كيكلوك» يجتاز اختبارات «أوبن آي دي» الرسمية بلا أي خطأ»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1656,
+   "slug": "article-1656",
+   "title": "🍓 ««راسبيري باي» يبني نسخة جديدة من نظامه كل يوم.. والمتصفحان يخرجان من الصورة»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1655,
+   "slug": "article-1655",
+   "title": "🖨️ «رمز استجابة على طابعة يقود إلى موقع إباحي.. «زيروكس» تستبدل ملصقات طابعاتها في بريطانيا»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1654,
+   "slug": "article-1654",
+   "title": "🛡️ «مكتب التحقيقات الفيدرالي يطلق «كونترشيفت».. حملة 90 يوماً لمواجهة قراصنة الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1653,
+   "slug": "article-1653",
+   "title": "📱 «ثلاثة أجهزة «ون بلس باد غو 2 آر» تظهر في قائمة «غوغل بلاي».. والإطلاق في الهند 9 ديسمبر»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1652,
+   "slug": "article-1652",
+   "title": "🚀 «صاروخ صيني ينطلق من البحر لأول مرة.. «ليجيان-1» يضع ثلاثة أقمار ملاحة في مدارها»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r361-w361-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1651,
    "slug": "article-1651",
