@@ -1,7 +1,107 @@
 {
- "count": 1661,
- "generated": "2026-12-01T09:50:32.876917Z",
+ "count": 1671,
+ "generated": "2026-12-01T10:18:56.105533Z",
  "articles": [
+  {
+   "id": 1671,
+   "slug": "article-1671",
+   "title": "🧠 «نماذج طلب منها أن «تنسى» ما زالت تتذكر.. دراسة «مايكروسوفت» تكشف ثغرة في «نسيان» الذكاء الاصطناعي»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1670,
+   "slug": "article-1670",
+   "title": "🏥 «هجوم سيبراني يشلّ «باسيفيك بلو كروس».. موقعها معطّل و1.7 مليون عضو مطالبون بالانتظار»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1669,
+   "slug": "article-1669",
+   "title": "📊 ««أنثروبيك» تقيس أثر الذكاء الاصطناعي على الوظائف.. هندسة البرمجيات الأكثر تأثراً»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1668,
+   "slug": "article-1668",
+   "title": "📱 «جهاز «أوبن إيه آي» السري مع «جوني آيف» يتعثر.. مشاكل برمجية قد تؤجل إطلاقه إلى ما بعد 2026»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1667,
+   "slug": "article-1667",
+   "title": "🤖 ««ديب سيك» وجامعة «تسينغهوا» يبنيان نماذج ذكاء اصطناعي تُحسّن نفسها بنفسها»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1666,
+   "slug": "article-1666",
+   "title": "🔑 ««غوغل» تعترف: إيقاف حساب مطور كان خطأ.. ولا علاقة لـ«جيميناي» بالأمر»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1665,
+   "slug": "article-1665",
+   "title": "⚡ «اختراق يطال أكبر منتج للكهرباء في اليابان.. «جيرا» تؤكد تسرب 428 عنصراً من بياناتها»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1664,
+   "slug": "article-1664",
+   "title": "🔌 «فلاشة تخترق «لينكس» وتمنح المهاجم صلاحيات الجذر دون تسجيل دخول.. ثغرة «يو إس بي 2 شيل»»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1663,
+   "slug": "article-1663",
+   "title": "🕵️ «برمجية تجسس جديدة تستهدف عائلات معتقلين في أذربيجان.. «بروتوپتيروس» تسرق الملفات وتسجّل الصوت»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1662,
+   "slug": "article-1662",
+   "title": "🎨 ««تينسنت» تطلق «هاي 3 دي 3.6».. نموذج يحوّل صورة واحدة إلى مجسّم ثلاثي الأبعاد جاهز للإنتاج»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r362-w362-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1661,
    "slug": "article-1661",
