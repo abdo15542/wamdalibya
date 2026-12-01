@@ -1,7 +1,67 @@
 {
- "count": 1645,
- "generated": "2026-12-01T08:28:07.377459Z",
+ "count": 1651,
+ "generated": "2026-12-01T09:32:06.653636Z",
  "articles": [
+  {
+   "id": 1651,
+   "slug": "article-1651",
+   "title": "🛡️ ««كلود ميثوس 5.2» يصل إلى سحابة الحكومة الأمريكية.. أقوى نموذج أمني لأنثروبيك للمدافعين فقط»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1650,
+   "slug": "article-1650",
+   "title": "🎵 ««آيبود نانو» 2012 يشغّل نظام آيفون حتى «آي أو إس 10».. لكن التحميلات سُحبت بعد تعطّل أجهزة»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1649,
+   "slug": "article-1649",
+   "title": "🔒 «روبوت محادثة يجيب دون أن يقرأ سؤالك.. «بيل-زيرو» المشفّر أبطأ 70 مرة وأغلى 600 مرة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1648,
+   "slug": "article-1648",
+   "title": "🎮 ««سويتش 2» الأوروبية تُصلح نفسها بمفك عادي.. «آي فيكست» ترفع تقييمها إلى 5 من 10»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1647,
+   "slug": "article-1647",
+   "title": "⚖️ «هجوم سيبراني يعيد محاكم شيكاغو إلى الورق.. ملفات باليد بعد تعطيل النظام»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1646,
+   "slug": "article-1646",
+   "title": "💰 ««سوكيت إيه آي» تجمع 27 مليون دولار.. حكومة الهند تقود جولتها بعدما رفضها المستثمرون»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r360-w360-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1645,
    "slug": "article-1645",
