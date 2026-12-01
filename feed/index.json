@@ -1,7 +1,37 @@
 {
- "count": 1621,
- "generated": "2026-12-01T06:28:07.100856Z",
+ "count": 1624,
+ "generated": "2026-12-01T06:48:33.200196Z",
  "articles": [
+  {
+   "id": 1624,
+   "slug": "article-1624",
+   "title": "🎮 «اختراق يوقف لعبة «رون سكيب»… والشركة تطلب من اللاعبين تغيير كلمات سرهم فوراً»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1623,
+   "slug": "article-1623",
+   "title": "🛰️ «ذكاء اصطناعي يراقب المباني من الفضاء… ويتنبأ بانهيارها قبل وقوعه»",
+   "date": "2026-12-01",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1622,
+   "slug": "article-1622",
+   "title": "❤️ ««آبل» تعيد اللون الأحمر بعد ثلاث سنوات… خمسة أجهزة جديدة لمكافحة الإيدز»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r355-w355-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1621,
    "slug": "article-1621",
