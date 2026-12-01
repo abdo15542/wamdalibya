@@ -1,7 +1,107 @@
 {
- "count": 1671,
- "generated": "2026-12-01T10:18:56.105533Z",
+ "count": 1681,
+ "generated": "2026-12-01T10:43:57.921916Z",
  "articles": [
+  {
+   "id": 1681,
+   "slug": "article-1681",
+   "title": "🏨 ««نيكست باكس» تُدخل الذكاء الاصطناعي إلى حجوزات الفنادق.. وكيل يربط فندقك بكل المنصات بأمر واحد»",
+   "date": "2026-12-01",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1680,
+   "slug": "article-1680",
+   "title": "🎬 ««دولفين إيه آي فيلم ستوديو».. منصة ذكاء اصطناعي تصنع فيلماً كاملاً من السيناريو حتى الشاشة»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1679,
+   "slug": "article-1679",
+   "title": "☁️ ««تشوريو كلاود».. منصة واحدة تحكم وكلاء الذكاء الاصطناعي وكل ما تلمسه أيديهم»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1678,
+   "slug": "article-1678",
+   "title": "📱 ««غرافين أو إس» يؤجل دعم «بكسل 11».. ميزة أمنية عادت أخيراً لكن الإصدار الرسمي ما زال ينتظر»",
+   "date": "2026-12-01",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1677,
+   "slug": "article-1677",
+   "title": "🛒 «وكلاء الذكاء الاصطناعي وصلوا إلى الدفع في «الجمعة السوداء».. طلبات الدفع قفزت 145% في يوم واحد»",
+   "date": "2026-12-01",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1676,
+   "slug": "article-1676",
+   "title": "🔐 «ثغرة 9.1 من 10 في «إرلانغ».. خادم مزيف يكمل مصافحة التشفير دون شهادة ويقرأ كل حركة المرور»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1675,
+   "slug": "article-1675",
+   "title": "💎 «ثغرة حرجة في سجل «روبي جيمز».. أي ناشر كان يستطيع تشغيل كود على السجل كله»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1674,
+   "slug": "article-1674",
+   "title": "🐰 «ثغرة 9.1 من 10 في «رابيت إم كيو».. أي شخص يصل إلى منفذ الإدارة يصنع رمز مدير بلا كلمة مرور»",
+   "date": "2026-12-01",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1673,
+   "slug": "article-1673",
+   "title": "📺 ««غريدي رات» يحوّل أجهزة التلفاز الرخيصة إلى منجم.. أكثر من 100 ألف جهاز تبيع إنترنت أصحابها دون علمهم»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1672,
+   "slug": "article-1672",
+   "title": "🪟 «تطبيق في متجر «مايكروسوفت» يزرع برمجية تحكم عن بعد.. «فينشي رات» يراقب ملفاتك وينفذ أوامر المهاجم»",
+   "date": "2026-12-01",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r363-w363-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1671,
    "slug": "article-1671",
