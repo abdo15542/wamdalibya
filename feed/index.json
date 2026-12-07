@@ -1,7 +1,97 @@
 {
- "count": 1729,
- "generated": "2026-12-01T13:35:14.281173Z",
+ "count": 1738,
+ "generated": "2026-12-07T23:21:46.650725Z",
  "articles": [
+  {
+   "id": 1738,
+   "slug": "article-1738",
+   "title": "🤖 ««أندرويد 18» التجريبي يصل إلى 22 هاتف «بكسل».. ذاكرة أذكى وتطبيقات أسرع واستقرار في فبراير»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1737,
+   "slug": "article-1737",
+   "title": "💻 ««أنيثينغ» تغلق أداة بناء التطبيقات بالذكاء الاصطناعي بعد عام من تقييم 100 مليون دولار.. والمستخدمون إلى «ريبليت»»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1736,
+   "slug": "article-1736",
+   "title": "🧬 ««سيل جيما» من «غوغل»: نموذج مفتوح يتنبأ باستجابة الخلايا للأدوية.. وساعد في ترويض خلايا سرطانية مقاومة في المختبر»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1735,
+   "slug": "article-1735",
+   "title": "🧪 «اختبار «ميني فرونتير لاب» من «ميتا»: أقوى وكيل برمجة ينجح في 3.4% فقط من مهام تدريب الذكاء الاصطناعي»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1734,
+   "slug": "article-1734",
+   "title": "🛡️ «ثغرة بدرجة 10 من 10 في «تيم فيور» تسمح بتنفيذ أوامر عن بُعد دون أي نقرة.. والتحديث العاجل متاح الآن»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1733,
+   "slug": "article-1733",
+   "title": "🛵 «اختراق «دورداش» يطال أكثر من 273 مليون حساب.. الأسماء والهواتف وعناوين التوصيل في البيانات المسروقة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1732,
+   "slug": "article-1732",
+   "title": "📊 «دراسة «هارفارد»: 2.9% فقط من الأمريكيين يدفعون مقابل الذكاء الاصطناعي.. والاحتفاظ بالمشتركين أضعف بكثير من البرمجيات»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1731,
+   "slug": "article-1731",
+   "title": "🎵 ««يوتيوب» يوقف دفع اشتراكات الأغاني المولّدة كلياً بالذكاء الاصطناعي.. وأداة جديدة تكشف تقليد الأصوات الغنائية»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1730,
+   "slug": "article-1730",
+   "title": "🔐 «وكالة الأمن القومي تدرس قيوداً على أبحاث التشفير بالذكاء الاصطناعي.. و«غوغل» و«أوبن إيه آي» و«أنثروبيك» توقف أبحاثها مؤقتاً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r372-w372-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1729,
    "slug": "article-1729",
