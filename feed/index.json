@@ -1,7 +1,107 @@
 {
- "count": 1868,
- "generated": "2026-12-08T16:06:37.729206Z",
+ "count": 1878,
+ "generated": "2026-12-08T16:40:11.076255Z",
  "articles": [
+  {
+   "id": 1878,
+   "slug": "article-1878",
+   "title": "🎮 ««فالف» توقف اللعب التعاوني العشوائي في «بورتال 2» بعد 15 عاماً.. تحذير من ثغرة قد تسمح بتشغيل برمجيات خبيثة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1877,
+   "slug": "article-1877",
+   "title": "🏆 ««بليزكون» يعود في نوفمبر 2028.. ولا معرض في 2027»",
+   "date": "2026-12-08",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1876,
+   "slug": "article-1876",
+   "title": "📦 «حاوية واحدة = مركز بيانات ذكاء اصطناعي كامل: 32 معالجاً رسومياً وجاهزة خلال 12 أسبوعاً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1875,
+   "slug": "article-1875",
+   "title": "💰 «صفقة 1.2 مليار دولار: «فولتر» أول مشترٍ كبير لرفوف الذكاء الاصطناعي من «إتش بي إي» و«إيه إم دي»»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1874,
+   "slug": "article-1874",
+   "title": "🇬🇧 «بريطانيا تستثمر 146.8 مليون جنيه في شرائح ذكاء اصطناعي محلية لمنافسة بطاقات الرسوميات»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1873,
+   "slug": "article-1873",
+   "title": "💻 «شريحة «ثندربيرد».. حاسوب خارق في شريحة واحدة بأكثر من 1500 نواة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1872,
+   "slug": "article-1872",
+   "title": "🕵️ «ذكاء اصطناعي يخترق 3 شركات في 5 أيام.. ويسرق 9 آلاف مفتاح تحقق بخطوة واحدة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1871,
+   "slug": "article-1871",
+   "title": "🛡️ ««إس إيه بي» تسدّ 5 ثغرات حرجة بدرجة 10 من 10.. بينها ثغرتان تسمحان بالدخول دون حساب»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1870,
+   "slug": "article-1870",
+   "title": "💹 «خمس ولايات أمريكية تطالب بتأجيل دخول «أنثروبيك» إلى مؤشرات الأسهم.. والسبب تقلّب «سبيس إكس»»",
+   "date": "2026-12-08",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1869,
+   "slug": "article-1869",
+   "title": "🤖 ««إنكلينغ».. أول نموذج مفتوح الأوزان من مختبر ميرا موراتي بسياق مليون رمز»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r386-w386-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1868,
    "slug": "article-1868",
