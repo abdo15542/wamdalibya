@@ -1,7 +1,107 @@
 {
- "count": 1828,
- "generated": "2026-12-08T14:07:05.044724Z",
+ "count": 1838,
+ "generated": "2026-12-08T14:37:11.051457Z",
  "articles": [
+  {
+   "id": 1838,
+   "slug": "article-1838",
+   "title": "🤖 ««مايكروسوفت» تطلق نماذج «سيكو-جي يو آي»: ذكاء اصطناعي يشغّل هاتف «أندرويد» دون اتصال بالسحابة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1837,
+   "slug": "article-1837",
+   "title": "💰 ««أونسيمي» تُكمل شراء «فيريك» بنحو 600 مليون دولار لتغذية معالجات الذكاء الاصطناعي بالطاقة»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1836,
+   "slug": "article-1836",
+   "title": "⚛️ ««دي-ويف» الكمومية تستحوذ على «ديفيدسون» لتعزيز حوسبتها في مجال الأمن القومي»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1835,
+   "slug": "article-1835",
+   "title": "🎮 ««جي تي إيه 6» تدخل حفل جوائز الألعاب مرشحة لتسع جوائز بعد مبيعات قياسية»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1834,
+   "slug": "article-1834",
+   "title": "💻 «تقرير: مهربون ينقلون رقائق «إنفيديا» للذكاء الاصطناعي إلى الصين عبر أوروبا»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1833,
+   "slug": "article-1833",
+   "title": "💾 ««سامسونغ» ترفع أسعار ذاكرة DRAM بنسبة 20% للربع الرابع على التوالي»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1832,
+   "slug": "article-1832",
+   "title": "🧠 «وكلاء ذكاء اصطناعي من «مايكروسوفت» يكتشفون 225 ثغرة جديدة في «ويندوز».. 73.7% منها خطيرة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1831,
+   "slug": "article-1831",
+   "title": "🛡️ «اختراق «هيونداي كارد» يكشف بيانات نحو 800 ألف تاجر في كوريا الجنوبية»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1830,
+   "slug": "article-1830",
+   "title": "🛡️ «اختراق منصة الدفع الكورية «بايكو» يكشف بيانات أكثر من 5.7 مليون مستخدم»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1829,
+   "slug": "article-1829",
+   "title": "🧠 «تحقيق: روبوتات «غروك» و«جيميناي» قدّمت تعليمات لصنع قنبلة.. والخبراء فجّروها فعلاً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r382-w382-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1828,
    "slug": "article-1828",
