@@ -1,7 +1,107 @@
 {
- "count": 1738,
- "generated": "2026-12-07T23:21:46.650725Z",
+ "count": 1748,
+ "generated": "2026-12-08T00:20:38.728725Z",
  "articles": [
+  {
+   "id": 1748,
+   "slug": "article-1748",
+   "title": "💻 ««كلود كود» يكتب تقارير أخطاء عن نفسه برموزك المدفوعة.. والميزة مفعّلة افتراضياً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1747,
+   "slug": "article-1747",
+   "title": "🔍 «باحث يخترق نماذج «غوغل» دون تسجيل دخول وينفّذ شيفرة «بايثون» على خوادمها.. والمكافأة 75 ألف دولار»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1746,
+   "slug": "article-1746",
+   "title": "📺 «تلفاز «هايسنس» يرسل بصمة ما تشاهده كل 2.7 ثانية.. وإيقاف الإعلانات المخصصة لا يوقفه»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1745,
+   "slug": "article-1745",
+   "title": "🍯 «فخ عسل يقلب الطاولة: أداة القرصنة الذكية «أرتكس» تقع في الفخ وتمنح الباحثين صلاحيات الجذر في 27 ثانية»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1744,
+   "slug": "article-1744",
+   "title": "📦 ««إرغو» من «أمازون»: نموذج مفتوح الأوزان بذاكرة مليون رمز وسعر أقل بكثير من المنافسين»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1743,
+   "slug": "article-1743",
+   "title": "📧 «رسائل تحديث «أدوبي» مزيفة تمنح القراصنة تحكماً كاملاً في حواسيب الموظفين»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1742,
+   "slug": "article-1742",
+   "title": "🎙️ ««جيميناي 4 لايف» من «غوغل»: صوت يرد خلال 0.39 ثانية وترجمة فورية بأكثر من 70 لغة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1741,
+   "slug": "article-1741",
+   "title": "🖥️ «ثغرة في تعريف بطاقات «إنفيديا» تفتح باب اختراق مركز بيانات الذكاء الاصطناعي الوطني في كوريا»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1740,
+   "slug": "article-1740",
+   "title": "🤝 «أربع شركات كبرى تتفق على جعل وكلاء الذكاء الاصطناعي يتشاركون المهارات والإضافات»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1739,
+   "slug": "article-1739",
+   "title": "🔋 «هجوم سيبراني يوقف إنتاج البطاريات في 15 مصنعاً لـ«إل جي إنرجي سوليوشن» حول العالم»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r373-w373-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1738,
    "slug": "article-1738",
