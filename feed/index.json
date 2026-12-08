@@ -1,7 +1,87 @@
 {
- "count": 1895,
- "generated": "2026-12-08T17:46:33.671104Z",
+ "count": 1903,
+ "generated": "2026-12-08T18:21:15.891259Z",
  "articles": [
+  {
+   "id": 1903,
+   "slug": "article-1903",
+   "title": "🔢 ««أنثروبيك» تثبت حدسية بوانكاريه بطريق مختلف.. وعالم من «إم آي تي» يتحقق من البرهانين حاسوبياً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1902,
+   "slug": "article-1902",
+   "title": "🔑 «ثغرتان بدرجة 9.3 في «بينج آي دي إم» تُستغلان في هجمات حقيقية.. والمهلة الفيدرالية انتهت أمس»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1901,
+   "slug": "article-1901",
+   "title": "🏥 «عصابة «ريد واير» تسرّب 3.4 مليون سجل من أبحاث جامعة روشستر الطبية.. والجامعة تحقق»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1900,
+   "slug": "article-1900",
+   "title": "🎙️ ««ناثينغ» تطلق سماعات «إير (نوت)» رسمياً: علبة الشحن تسجّل اجتماعاتك.. والسعر 199 دولاراً»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1899,
+   "slug": "article-1899",
+   "title": "🎧 ««رود» تكشف سماعات «إن تي إتش-50» اللاسلكية: عجلة صوت تقليدية وسعر 249 دولاراً»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1898,
+   "slug": "article-1898",
+   "title": "🔍 «غوغل تطلق تحديث ديسمبر 2026 لمكافحة البريد المزعج: يشمل كل اللغات.. وخسائر الروابط قد لا تعود»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1897,
+   "slug": "article-1897",
+   "title": "🏛️ ««الذكاء الاصطناعي يفلت من سيطرتنا».. رئيس «مايكروسوفت» يطالب الكونغرس بقانون يتيح للحكومة إيقاف النماذج الخطرة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1896,
+   "slug": "article-1896",
+   "title": "🍌 «غوغل تعود إلى سباق توليد الصور بنموذج «نانو بانانا 3»: طبقات قابلة للتعديل وخلفيات شفافة ودقة 8K»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r389-w389-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1895,
    "slug": "article-1895",
