@@ -1,7 +1,107 @@
 {
- "count": 1838,
- "generated": "2026-12-08T14:37:11.051457Z",
+ "count": 1848,
+ "generated": "2026-12-08T15:03:09.461944Z",
  "articles": [
+  {
+   "id": 1848,
+   "slug": "article-1848",
+   "title": "🕹️ «عودة محوّل «أنالوغ دي إيه سي»: ألعاب «غيم بوي» تعود إلى شاشات CRT بسعر 90 دولاراً»",
+   "date": "2026-12-08",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1847,
+   "slug": "article-1847",
+   "title": "📚 «كتب «كيندل» تحصل على تعليقات المؤلف داخل الصفحات.. كتعليق المخرج في الأفلام»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1846,
+   "slug": "article-1846",
+   "title": "🧰 «هاتف «لايت فون» البسيط يطلق متجر أدوات مجانياً بأكثر من 40 أداة مفتوحة المصدر»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1845,
+   "slug": "article-1845",
+   "title": "💻 «سعر جهاز «أيسر» المحمول للألعاب يقفز 150 دولاراً بعد نفاد الدفعة الأولى»",
+   "date": "2026-12-08",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1844,
+   "slug": "article-1844",
+   "title": "🎮 ««إكس بوكس» يتيح إنشاء الحساب بحساب «آبل» أو «غوغل».. دون حساب «مايكروسوفت»»",
+   "date": "2026-12-08",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1843,
+   "slug": "article-1843",
+   "title": "🛡️ «اختراق شركة خصوبة أسترالية يكشف بيانات بنكية وجوازات سفر لمرضى»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1842,
+   "slug": "article-1842",
+   "title": "📱 «تسريب: هاتف «إتش إم دي إكس آر 30» المتين ببطارية 6200 وشاشة 120 هرتز»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1841,
+   "slug": "article-1841",
+   "title": "⚖️ ««نيويورك تايمز» تقاضي شركة «ماسك»: «غروك» تدرّب على ملايين المقالات دون إذن»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1840,
+   "slug": "article-1840",
+   "title": "📱 ««ريد ماجيك 12 برو» بلون «سكاي فروست» الجديد.. الطلبات تفتح 14 ديسمبر مع شاحن مجاني»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1839,
+   "slug": "article-1839",
+   "title": "🏢 «أوروبا تصنّف «أمازون» و«مايكروسوفت» السحابيتين «حارستي بوابة».. وقواعد صارمة خلال 6 أشهر»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r383-w383-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1838,
    "slug": "article-1838",
