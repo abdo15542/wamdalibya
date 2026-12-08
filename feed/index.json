@@ -1,7 +1,107 @@
 {
- "count": 1858,
- "generated": "2026-12-08T15:29:18.896570Z",
+ "count": 1868,
+ "generated": "2026-12-08T16:06:37.729206Z",
  "articles": [
+  {
+   "id": 1868,
+   "slug": "article-1868",
+   "title": "🇪🇺 «أوروبا تطلق أول نموذج مفتوح بالكامل: «بريلود 9 بي» مع بياناته وشفرته وسجلات تدريبه»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1867,
+   "slug": "article-1867",
+   "title": "⚖️ «ملياردير يشتري شركة ذكاء اصطناعي قانونية بعد أن جرّبها: «أعجبتني فاشتريت الشركة»»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1866,
+   "slug": "article-1866",
+   "title": "💼 «الذكاء الاصطناعي وراء 28% من تسريحات نوفمبر في أمريكا.. والعدد يقفز 17 ضعفاً في شهر»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1865,
+   "slug": "article-1865",
+   "title": "🛡️ «ثغرة عمرها 21 عاماً في نواة «لينكس» تفتح جدار الحماية.. وخدمة محظورة تصبح مكشوفة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1864,
+   "slug": "article-1864",
+   "title": "📉 ««إنفيديا» تؤجل تقريرها الفصلي وتقرّ بضعف رقابة مالية.. والسهم يتراجع 8%»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1863,
+   "slug": "article-1863",
+   "title": "💰 ««كورويف» تجمع 3 مليارات دولار في يوم واحد.. لتمويل طلبات الذكاء الاصطناعي حتى 2027»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1862,
+   "slug": "article-1862",
+   "title": "🧠 ««ميوز» من «ميتا» يصل إلى أوروبا: وكيل ذكاء اصطناعي يحجز ويراسل ويتسوق نيابة عنك»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1861,
+   "slug": "article-1861",
+   "title": "🛠️ «عطل «غيت هاب» يوقف سير العمل والصفحات 40 دقيقة.. ثم يعود كل شيء إلى طبيعته»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1860,
+   "slug": "article-1860",
+   "title": "🤖 ««سبيريت 1.8»: روبوت يتعلّم من 500 ساعة ما كان يحتاج 5000 ساعة.. ومفتوح المصدر للجميع»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1859,
+   "slug": "article-1859",
+   "title": "💻 ««غوغل» تطلق «إيه 2 يو آي 1.0»: وكلاء الذكاء الاصطناعي يجيبون بشاشات تفاعلية بدلاً من النصوص»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r385-w385-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1858,
    "slug": "article-1858",
