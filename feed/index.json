@@ -1,7 +1,107 @@
 {
- "count": 1768,
- "generated": "2026-12-08T01:54:27.154093Z",
+ "count": 1778,
+ "generated": "2026-12-08T03:54:42.535816Z",
  "articles": [
+  {
+   "id": 1778,
+   "slug": "article-1778",
+   "title": "🧪 «في «نيوربس 2026»: «سامسونغ» تدرّب النماذج على بطاقات مختلفة معاً.. و«نيفر» تخفّض ذاكرة الاستدلال 70%»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1777,
+   "slug": "article-1777",
+   "title": "💼 ««فيكتور».. موظف ذكاء اصطناعي يجمع 100 مليون دولار ويصبح «يونيكورن» بقيمة ملياري دولار في 10 أشهر فقط»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1776,
+   "slug": "article-1776",
+   "title": "⚖️ «سيناتورة أمريكية تدعو لإيقاف تطوير أقوى نماذج الذكاء الاصطناعي.. ومنع بيع الرقائق للصين وفرض ضريبة 10%»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1775,
+   "slug": "article-1775",
+   "title": "🍫 ««نستله» تحقق في اختراق محتمل بعد مطالبة فدية بـ80 مليون دولار.. والمهلة تنتهي يوم 26 ديسمبر»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1774,
+   "slug": "article-1774",
+   "title": "🏛️ «اختراق يوقف نظام مدفوعات الخارجية الأمريكية حول العالم.. والثغرة عبر رسالة تصيّد»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1773,
+   "slug": "article-1773",
+   "title": "📈 «وول ستريت تدخل عصر التداول شبه المتواصل.. «ناسداك» تفتح أبوابها 23 ساعة في اليوم»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1772,
+   "slug": "article-1772",
+   "title": "🏭 ««تي إس إم سي» تضع حجر الأساس لمصنعها الخامس في أريزونا.. ورقم الـ365 مليار دولار يخفي خطأً حسابياً»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1771,
+   "slug": "article-1771",
+   "title": "🚗 «انهيار محادثات اندماج «تسلا» و«سبيس إكس».. الخلاف على التقييم يُسقط أكبر صفقة في التاريخ»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1770,
+   "slug": "article-1770",
+   "title": "🔗 ««أوبن إيه آي» و«إنفيديا» و«مايكروسوفت» و«نوشن» يطلقون «السياق القابل للتشغيل البيني».. مهارات وكيلك تنتقل معك أينما ذهبت»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1769,
+   "slug": "article-1769",
+   "title": "🛡️ «وكالة الأمن القومي الأمريكية تدرس قيوداً صارمة على أبحاث التشفير بالذكاء الاصطناعي.. و«غوغل» و«أوبن إيه آي» و«أنثروبيك» أوقفت العمل أصلاً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r376-w376-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1768,
    "slug": "article-1768",
