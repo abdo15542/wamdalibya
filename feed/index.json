@@ -1,7 +1,107 @@
 {
- "count": 1788,
- "generated": "2026-12-08T06:02:49.428561Z",
+ "count": 1798,
+ "generated": "2026-12-08T07:55:50.554681Z",
  "articles": [
+  {
+   "id": 1798,
+   "slug": "article-1798",
+   "title": "🔭 «تلسكوب «رومان» ينشر أول صوره: سديم «كارينا» بمليار بكسل.. وقلب مجرتنا بـ10 مليارات»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1797,
+   "slug": "article-1797",
+   "title": "📱 «تسريب «بيكسل 11a»: الترقية الوحيدة شريحة «تينسور جي 6».. والكاميرات والبطارية كما هي»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1796,
+   "slug": "article-1796",
+   "title": "🛡️ «ثغرة عمرها 9 سنوات في نواة «لينكس» تسمح بسرقة منفذ أي برنامج.. والتصحيح صدر»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1795,
+   "slug": "article-1795",
+   "title": "🌍 «مؤسسة «أوبن إيه آي» تخصص 100 مليون دولار للجمعيات الخيرية.. مهندسو ذكاء اصطناعي داخلها لعامين»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1794,
+   "slug": "article-1794",
+   "title": "📸 ««إنستغرام» يحجب الصور الواقعية المولدة بالذكاء الاصطناعي بلا وسم.. والمخالف المتكرر يفقد الوصول كله»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1793,
+   "slug": "article-1793",
+   "title": "🎵 ««يوتيوب» يقطع الأغاني المولدة بالذكاء الاصطناعي عن أرباح الاشتراكات.. وأداة تكشف تقليد صوتك»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1792,
+   "slug": "article-1792",
+   "title": "🤖 ««أمازون» تكشف «FAR-1»: نموذج روبوتات واحد يرى ويفهم ويتوقع.. ويعمل في 500 روبوت فعلاً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1791,
+   "slug": "article-1791",
+   "title": "🧩 ««أوبن إيه آي» تُغلق نسخ «تشات جي بي تي» المخصصة يوم الجمعة 11 ديسمبر.. والإضافات هي البديل»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1790,
+   "slug": "article-1790",
+   "title": "🔢 «رياضياتي في «أنثروبيك» يزعم حل حدسية abc بمساعدة «كلود».. والبراهين لم تُنشر بعد»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1789,
+   "slug": "article-1789",
+   "title": "🔗 «أربع شركات عملاقة تتفق على معيار واحد لوكلاء الذكاء الاصطناعي.. وذاكرتك لن تنتقل معك»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r378-w378-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1788,
    "slug": "article-1788",
