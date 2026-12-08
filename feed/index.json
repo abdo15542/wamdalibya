@@ -1,7 +1,107 @@
 {
- "count": 1818,
- "generated": "2026-12-08T11:53:53.019554Z",
+ "count": 1828,
+ "generated": "2026-12-08T14:07:05.044724Z",
  "articles": [
+  {
+   "id": 1828,
+   "slug": "article-1828",
+   "title": "🌍 «اختراق منصة صحية للأمم المتحدة يكشف بيانات 660 ألف لاجئ في 11 دولة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1827,
+   "slug": "article-1827",
+   "title": "🛡️ «اختراق يسرق مفاتيح توقيع «هاشيكورب».. والمستخدمون مطالبون بإيقاف التحديثات التلقائية»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1826,
+   "slug": "article-1826",
+   "title": "📱 ««شاومي 18» يصل 10 ديسمبر مع ساعة ونظارات ذكية.. وكاميرا 200 ميغابكسل»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1825,
+   "slug": "article-1825",
+   "title": "📱 «هاتف اقتصادي بشاشتين وبطارية 7000.. «آيتل إيه 300 بلس» يصل الهند بسعر 12999 روبية»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1824,
+   "slug": "article-1824",
+   "title": "📱 ««غالاكسي إس 27 ألترا» يجتاز هيئة الاتصالات الأمريكية.. اتصال بالأقمار الصناعية وشريحة «سنابدراغون» للجميع»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1823,
+   "slug": "article-1823",
+   "title": "🎮 ««آي كيو أو 16» يصل الهند في 7 يناير 2027.. والأسعار تُكشف يوم الإطلاق»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1822,
+   "slug": "article-1822",
+   "title": "📱 ««آبل» تفكر في متجر خاص لوكلاء الذكاء الاصطناعي.. تحمّل التطبيق فيثبّت وكيله معه»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1821,
+   "slug": "article-1821",
+   "title": "🧠 «رئيس ذكاء «مايكروسوفت» يعترف: نتأخر عن المنافسين شهرين أو ثلاثة.. عن قصد!»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1820,
+   "slug": "article-1820",
+   "title": "🛡️ «ثغرة حرجة في «إكستشينج» تُستغل الآن.. رسالة بريد واحدة تكفي لسرقة بريدك بالكامل»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1819,
+   "slug": "article-1819",
+   "title": "🧠 ««كوالكوم» تكشف عن معالج ذكاء اصطناعي مستقل للهواتف.. ونماذج بـ100 مليار معامل داخل جيبك بحلول 2028»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r381-w381-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1818,
    "slug": "article-1818",
