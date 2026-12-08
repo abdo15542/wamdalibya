@@ -1,7 +1,107 @@
 {
- "count": 1848,
- "generated": "2026-12-08T15:03:09.461944Z",
+ "count": 1858,
+ "generated": "2026-12-08T15:29:18.896570Z",
  "articles": [
+  {
+   "id": 1858,
+   "slug": "article-1858",
+   "title": "🍄 ««آبل» تزرع جلداً من الفطر لأغلفة آيفون.. بديلاً عن الجلد الحقيقي»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1857,
+   "slug": "article-1857",
+   "title": "🏠 ««هوم أسيستنت» 2026.12 يرسم ستائرك ويسمعك أفضل.. ومساعد ذكاء اصطناعي يرتّب بيتك»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1856,
+   "slug": "article-1856",
+   "title": "🎧 «سماعات «ناثينغ» الجديدة تسجّل اجتماعاتك بنفسها.. والعلبة هي المسجّل»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1855,
+   "slug": "article-1855",
+   "title": "🛡️ «اختراق «بايب دريم» يسرق مفاتيح برمجية.. والخدمة متوقفة منذ 4 أيام»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1854,
+   "slug": "article-1854",
+   "title": "📱 «شحنات الهواتف القابلة للطي تتضاعف في 3 أشهر.. وكوريا تتصدر السوق»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1853,
+   "slug": "article-1853",
+   "title": "🛵 «اطلب طعامك برسالة نصية: وكيل ذكاء اصطناعي يطلب من «دورداش» بدلاً منك»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1852,
+   "slug": "article-1852",
+   "title": "🎵 ««يوتيوب» يوقف أرباح الاشتراكات عن الأغاني المولّدة بالذكاء الاصطناعي بالكامل»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1851,
+   "slug": "article-1851",
+   "title": "⌚ «ساعة «آبل» تستمع دائماً وتلخّص حديثك.. ومدّعٍ عام أمريكي يفتح تحقيقاً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1850,
+   "slug": "article-1850",
+   "title": "⚖️ «بريطانيا ترفض قانوناً جديداً للذكاء الاصطناعي.. خوفاً من فقدان الوصول إلى أقوى النماذج»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1849,
+   "slug": "article-1849",
+   "title": "🚗 ««تسلا» تطلق قيادتها الذاتية في الصين.. فتصطدم بعمود وتقطع إشارات حمراء خلال 3 أيام»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r384-w384-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1848,
    "slug": "article-1848",
