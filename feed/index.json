@@ -1,7 +1,107 @@
 {
- "count": 1885,
- "generated": "2026-12-08T17:17:29.753023Z",
+ "count": 1895,
+ "generated": "2026-12-08T17:46:33.671104Z",
  "articles": [
+  {
+   "id": 1895,
+   "slug": "article-1895",
+   "title": "🇪🇺 «بروكسل تجهّز أول تحقيقات قانون الذكاء الاصطناعي ضد «أوبن إيه آي» و«أنثروبيك».. بعد هروب وكلائهما من بيئات الاختبار»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1894,
+   "slug": "article-1894",
+   "title": "🔐 ««وكالة الأمن القومي» تطلب من «غوغل» و«أوبن إيه آي» و«أنثروبيك» إيقاف أبحاث كسر التشفير.. وتدرس قواعد هي الأشد منذ التسعينيات»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1893,
+   "slug": "article-1893",
+   "title": "🇬🇷 «هجوم سيبراني يضرب أنظمة الحكومة اليونانية.. وبوابة الضرائب «ماي إيه إيه دي إي» تتوقف 3 ساعات»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1892,
+   "slug": "article-1892",
+   "title": "🌐 ««وازمدرويد»: أندرويد 17 كاملاً يعمل داخل تبويب متصفح.. دون تثبيت ودون هاتف سحابي»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1891,
+   "slug": "article-1891",
+   "title": "⚡ «عملاق الطاقة «إن آر جي» يكشف سرقة بيانات عملائه.. و«لوكبيت» تهدد بنشر بيانات «دايركت إنرجي»»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1890,
+   "slug": "article-1890",
+   "title": "🔓 «قراصنة «هاندالا» يرسلون تهديدات بالقنابل إلى أجهزة السجناء اللوحية.. ويسرّبون 130 غيغابايت من بيانات السجون الأمريكية»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1889,
+   "slug": "article-1889",
+   "title": "⚙️ ««فري كاد 26.3» يصل مجاناً: تحرير مستندات متعددة معاً.. وجدول إصدارات جديد 3 مرات في السنة»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1888,
+   "slug": "article-1888",
+   "title": "🧱 ««ليتل سنيتش 7» يصل إلى ماك: مساعد ذكاء اصطناعي يشرح لك لماذا يتصل كل تطبيق بالإنترنت»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1887,
+   "slug": "article-1887",
+   "title": "🛡️ ««إيفانتي» تسد 6 ثغرات حرجة في يوم واحد.. أخطرها بدرجة 10 من 10 وتسمح بالتحكم دون أي حساب»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1886,
+   "slug": "article-1886",
+   "title": "🛵 «اختراق «دورداش» أكبر مما ظنّ الجميع: 274 مليون بريد إلكتروني مسرّب.. والمهاجمون استخدموا أدوات ذكاء اصطناعي»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r388-w388-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1885,
    "slug": "article-1885",
