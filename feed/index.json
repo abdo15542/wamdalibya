@@ -1,7 +1,107 @@
 {
- "count": 1798,
- "generated": "2026-12-08T07:55:50.554681Z",
+ "count": 1808,
+ "generated": "2026-12-08T10:18:14.057801Z",
  "articles": [
+  {
+   "id": 1808,
+   "slug": "article-1808",
+   "title": "💬 ««واتساب» يوقف المحادثة المشبوهة قبل أن تخسر أموالك.. وتنبيه جديد ضد الاحتيال الاستثماري بالتعاون مع هيئة هندية»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1807,
+   "slug": "article-1807",
+   "title": "📸 ««صور غوغل» تطلق ملخص 2026: إحصاءاتك وقصص يكتبها «جيميني».. ويمكنك تعديل كل شيء قبل المشاركة»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1806,
+   "slug": "article-1806",
+   "title": "🛠️ ««غو» تصدر اليوم تحديثين أمنيين يصلحان 6 ثغرات خفية في المكتبة القياسية.. وتفاصيلها محجوبة حتى اللحظة»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1805,
+   "slug": "article-1805",
+   "title": "🏦 ««لويدز» أول بنك بريطاني يطلق محفظة رقمية خاصة على بلوكتشين عام.. والودائع تتحول إلى رموز»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1804,
+   "slug": "article-1804",
+   "title": "⚓ «هجوم سيبراني يوقف خمسة موانئ في جنوب أفريقيا.. و«ترانسنِت» تعلن القوة القاهرة وتستعيد التشغيل تدريجياً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1803,
+   "slug": "article-1803",
+   "title": "💻 «رئيس «إنفيديا» يعترف أمام الكونغرس: حواسيب تحمل رقائقنا تُهرَّب إلى الصين.. وسلسلة الإمداد معقدة»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1802,
+   "slug": "article-1802",
+   "title": "📉 «مخاطر ائتمان «سوفت بنك» تقفز لأعلى مستوى منذ 2009.. وتباطؤ إيرادات «أوبن إيه آي» هو السبب»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1801,
+   "slug": "article-1801",
+   "title": "💼 «الذكاء الاصطناعي يخلق 19 مليون وظيفة ويلغي 18 مليوناً بحلول 2032.. والتدريب هو التحدي الأكبر»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1800,
+   "slug": "article-1800",
+   "title": "📊 ««أوبن إيه آي» و«أنثروبيك» تكشفان «عداد سرعة» الذكاء الاصطناعي لأول مرة.. لكن لا أحد يعرف متى يضغط المكابح»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1799,
+   "slug": "article-1799",
+   "title": "🛡️ «بريطانيا تحظر حسابات التواصل الاجتماعي لمن هم دون 16 عاماً بدءاً من مايو 2027.. ويوتيوب وتيك توك في القائمة»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r379-w379-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1798,
    "slug": "article-1798",
