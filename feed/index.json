@@ -1,7 +1,107 @@
 {
- "count": 1748,
- "generated": "2026-12-08T00:20:38.728725Z",
+ "count": 1758,
+ "generated": "2026-12-08T00:52:38.820687Z",
  "articles": [
+  {
+   "id": 1758,
+   "slug": "article-1758",
+   "title": "💬 «إعلانات «تشات جي بي تي» تصبح أكثر وضوحاً.. وإيراداتها تقفز إلى 3 مليارات دولار»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1757,
+   "slug": "article-1757",
+   "title": "🧮 ««ديب مايند» يثبت حدسية رياضية من 1984 في 261 صفحة.. بمساعدة نموذج لم يُطلق بعد»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1756,
+   "slug": "article-1756",
+   "title": "🔍 ««غوغل ديسكوفر» يعلن الحرب على المحتوى الرديء المولّد بالذكاء الاصطناعي»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1755,
+   "slug": "article-1755",
+   "title": "🛰️ ««فالكون 9» يطلق 32 قمراً لـ«ون ويب» في أول دفعة لتجديد كوكبة الإنترنت الفضائي»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1754,
+   "slug": "article-1754",
+   "title": "🚀 «منصة «ستارشيب» في فلوريدا جاهزة للإطلاق.. و«39A» تدخل التاريخ من جديد»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1753,
+   "slug": "article-1753",
+   "title": "💾 ««مايكرون» تغادر تخزين الهواتف نهائياً.. وهاتفك القادم لن يرخص في 2027»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1752,
+   "slug": "article-1752",
+   "title": "📱 ««موتورولا سيغنتشر 27» يصل في 9 ديسمبر بشاشة سطوعها 12 ألف شمعة ومعالج 2 نانومتر»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1751,
+   "slug": "article-1751",
+   "title": "🤖 ««جيميناي روبوتيكس 2.5»: ذراع روبوتية تتعلم المهام الصعبة بنجاح يقفز حتى 100%»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1750,
+   "slug": "article-1750",
+   "title": "🔢 ««أوبن إيه آي» تزعم أن ذكاءها الاصطناعي حلّ لغزاً رياضياً عمره أكثر من قرن.. والتحقق ما زال معلقاً»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1749,
+   "slug": "article-1749",
+   "title": "🛡️ «نموذج ذكاء اصطناعي يكسر أصعب اختبار اختراق حكومي في 5 ساعات وبتكلفة 50 دولاراً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r374-w374-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1748,
    "slug": "article-1748",
