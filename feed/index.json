@@ -1,7 +1,107 @@
 {
- "count": 1808,
- "generated": "2026-12-08T10:18:14.057801Z",
+ "count": 1818,
+ "generated": "2026-12-08T11:53:53.019554Z",
  "articles": [
+  {
+   "id": 1818,
+   "slug": "article-1818",
+   "title": "🛡️ «تحديث «سامسونغ» الأمني لشهر ديسمبر يصلح 97 ثغرة.. بينها 6 حرجة و48 خاصة بأجهزتها»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1817,
+   "slug": "article-1817",
+   "title": "🔐 «نموذج «مينيماكس إم 4» يقيّد قدراته على فك التشفير.. ووكالة الأمن القومي الأمريكية قلقة من ذكاء اصطناعي يكسر الشيفرات»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1816,
+   "slug": "article-1816",
+   "title": "🔄 «جدول ديسمبر لتحديث «كولور أو إس 17»: أكثر من 50 هاتفاً ولوحياً من «أوبو» و«ون بلس» و«ريلمي»»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1815,
+   "slug": "article-1815",
+   "title": "⚠️ «باحث في «أنثروبيك» يستقيل بعد 7 أشهر: الذكاء الاصطناعي يبني نفسه دون خطة لمنع الكارثة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1814,
+   "slug": "article-1814",
+   "title": "⚡ ««ريلمي» تؤكد رسمياً «ريلمي 17 ألترا» وتطلق شعاراً جديداً: «امتلك لعبتك»»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1813,
+   "slug": "article-1813",
+   "title": "🔧 ««آيفون 20 برو» قد يعود إلى التيتانيوم المطبوع ثلاثي الأبعاد.. وصلابة أعلى 30% ومقاومة صدمات 80%»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1812,
+   "slug": "article-1812",
+   "title": "💰 «تسريب جديد عن أسعار «غالاكسي إس 27»: مفاجأة سارة.. هاتفان بلا زيادة رغم غلاء المكونات»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1811,
+   "slug": "article-1811",
+   "title": "📸 ««فيفو إس 70» يصل 14 ديسمبر بعدسة 64 ميغابكسل.. وفلاش زينون مع «غودوكس» للصور الشخصية»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1810,
+   "slug": "article-1810",
+   "title": "🎮 ««آي كيو أو 16» يصل ماليزيا اليوم.. وسعره يُكشف لأول مرة خارج الصين: من 5799 رينغيت»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1809,
+   "slug": "article-1809",
+   "title": "📱 «تسريب يكشف تصميم «غالاكسي إيه 58»: إطار مسطّح بلا «الجزيرة البارزة».. وسماكة أكبر لبطارية أكبر»",
+   "date": "2026-12-08",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r380-w380-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1808,
    "slug": "article-1808",
