@@ -1,7 +1,77 @@
 {
- "count": 1878,
- "generated": "2026-12-08T16:40:11.076255Z",
+ "count": 1885,
+ "generated": "2026-12-08T17:17:29.753023Z",
  "articles": [
+  {
+   "id": 1885,
+   "slug": "article-1885",
+   "title": "💬 ««ثريدز» تكشف أخيراً كيف يقرر الخوارزمية من يرى منشورك.. والردود تُحسب كمنشورات»",
+   "date": "2026-12-08",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1884,
+   "slug": "article-1884",
+   "title": "🧠 «أربعة فئران في الفضاء بواجهات دماغية لاسلكية.. الصين تختبر تأثير انعدام الجاذبية على النوم والمشاعر»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1883,
+   "slug": "article-1883",
+   "title": "🚀 ««سبيس إكس» تفوز بطلب 93 مليون دولار من القوة الفضائية.. لإطلاق أقمار بنتها منافستها «روكيت لاب»»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1882,
+   "slug": "article-1882",
+   "title": "🛰️ «الصين تبني قمر كازاخستان «كازسات-3 آر» وتطلقه.. أول قمر اتصالات صيني يُباع في آسيا الوسطى»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1881,
+   "slug": "article-1881",
+   "title": "🏦 ««بايوارد» مالكة «كراكن» تحصل على موافقة مشروطة لإنشاء بنك ائتمان وطني للأصول الرقمية»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1880,
+   "slug": "article-1880",
+   "title": "⚖️ ««أوبن إيه آي» تطلب إسقاط 41 دعوى في قضية «تامبلر ريدج».. وتنفي أي واجب قانوني لتحذير الشرطة»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1879,
+   "slug": "article-1879",
+   "title": "📡 ««تشاينا تيليكوم» تفتتح أول مركز بيانات ذكاء اصطناعي لها خارج الصين.. بقدرة تتجاوز 100 ميغاواط»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r387-w387-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1878,
    "slug": "article-1878",
