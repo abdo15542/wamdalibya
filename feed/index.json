@@ -1,7 +1,107 @@
 {
- "count": 1758,
- "generated": "2026-12-08T00:52:38.820687Z",
+ "count": 1768,
+ "generated": "2026-12-08T01:54:27.154093Z",
  "articles": [
+  {
+   "id": 1768,
+   "slug": "article-1768",
+   "title": "🇰🇷 ««أوبن إيه آي» تفتح أول متجر مؤقت لـ«تشات جي بي تي» في سيول.. و«دوتس» يخطط لأهداف العام الجديد»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1767,
+   "slug": "article-1767",
+   "title": "📊 «إعلانات إجابات الذكاء الاصطناعي تتضاعف إلى 22.9 مليار دولار في 2027»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1766,
+   "slug": "article-1766",
+   "title": "🚀 ««بلو أوريجين» تجمع أكثر من 10 مليارات دولار في أول تمويل خارجي.. وتقييمها يتجاوز 140 ملياراً»",
+   "date": "2026-12-08",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1765,
+   "slug": "article-1765",
+   "title": "🎙️ ««كوهير» تطلق «ترانسكرايب 2»: تفريغ صوتي مفتوح المصدر يتفوق على النماذج التجارية»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1764,
+   "slug": "article-1764",
+   "title": "🤖 ««هوم ليو»: كلب آلي من «كاواساكي» يرافق كبار السن في دار رعاية يابانية»",
+   "date": "2026-12-08",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1763,
+   "slug": "article-1763",
+   "title": "⚖️ «نائب الرئيس الأمريكي: رئيس «إنفيديا» ليس قيد التحقيق.. ويدعو الكونغرس لتشديد ضوابط الرقائق»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1762,
+   "slug": "article-1762",
+   "title": "🧪 «تجربة عشوائية على 400 باحث: «كلود كود» يفتح مشاريع أكثر.. لكن الأوراق لا تزيد»",
+   "date": "2026-12-08",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1761,
+   "slug": "article-1761",
+   "title": "💻 ««كوبايلوت فيوجن ماكس» يتصدر مؤشر وكلاء البرمجة.. وبثلث تكلفة منافسيه»",
+   "date": "2026-12-08",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1760,
+   "slug": "article-1760",
+   "title": "💾 ««مور ثريدز» الصينية تسلّم 20 ألف بطاقة ذكاء اصطناعي لمجمّع واحد.. الأكبر في تاريخها»",
+   "date": "2026-12-08",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1759,
+   "slug": "article-1759",
+   "title": "🛡️ «ثغرة حرجة بدرجة 9.8 في منصة «أباتشي سابمارين».. ولا إصلاح قادم أبداً»",
+   "date": "2026-12-08",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r375-w375-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1758,
    "slug": "article-1758",
