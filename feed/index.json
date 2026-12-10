@@ -1,7 +1,107 @@
 {
- "count": 1953,
- "generated": "2026-12-10T11:32:18.601790Z",
+ "count": 1963,
+ "generated": "2026-12-10T12:07:13.050407Z",
  "articles": [
+  {
+   "id": 1963,
+   "slug": "article-1963",
+   "title": "🌌 «لغز كوني جديد.. مجرة توقفت عن تكوين النجوم رغم امتلاكها وقوداً يكفي لإشعالها»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1962,
+   "slug": "article-1962",
+   "title": "🛡️ «سامسونغ تكشف عن هاتف عسكري للجنود.. وضع رؤية ليلية واتصال مزدوج»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1961,
+   "slug": "article-1961",
+   "title": "🖥️ «أباتشي تُصلح 14 ثغرة في خادم الويب الأشهر عالمياً.. إحداها حرجة وقد تسمح بتنفيذ شيفرة عن بُعد»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1960,
+   "slug": "article-1960",
+   "title": "🌐 «إنغينكس تُصلح 6 ثغرات.. إحداها قد تكشف ذاكرة الخادم دون تسجيل دخول»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1959,
+   "slug": "article-1959",
+   "title": "💰 «أول استثمار إماراتي لصندوق B Capital يذهب لشركة ذكاء اصطناعي وكيل في أبوظبي»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1958,
+   "slug": "article-1958",
+   "title": "🤖 «غوغل تفتح وكيل Gemini للأعمال للعالم — ويعمل بنماذج Claude وOpenAI أيضاً»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1957,
+   "slug": "article-1957",
+   "title": "📱 «شاومي 18 يصل رسمياً.. كاميرتان بدقة 200 ميغابكسل وبطارية 7250 مللي أمبير»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1956,
+   "slug": "article-1956",
+   "title": "☀️ «مسبار باركر يلمس الشمس للمرة الـ30 ويعود سليماً بعد 11 يوماً من الصمت»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1955,
+   "slug": "article-1955",
+   "title": "🛰️ «ناسا تختار Rocket Lab وImpulse Space لبناء أول كوكبة لطقس الفضاء»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1954,
+   "slug": "article-1954",
+   "title": "🚗 «مرسيدس-AMG C 53 الكهربائية: 680 حصاناً و666 كم بشحنة واحدة»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r395-w395-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1953,
    "slug": "article-1953",
