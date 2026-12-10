@@ -1,7 +1,57 @@
 {
- "count": 2063,
- "generated": "2026-12-10T18:48:00.793380Z",
+ "count": 2068,
+ "generated": "2026-12-10T19:31:13.101298Z",
  "articles": [
+  {
+   "id": 2068,
+   "slug": "article-2068",
+   "title": "🩺 «نموذج «رادار» مفتوح المصدر يرفع دقة تشخيص الأمراض النادرة من 28% إلى 49% في تجربة عشوائية!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2067,
+   "slug": "article-2067",
+   "title": "🧩 ««كوين-إس في جي» من «علي بابا»: صورة وفيديو ونص وصوت في ملف كود واحد يقرؤه المتصفح!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2066,
+   "slug": "article-2066",
+   "title": "🎨 ««أيديوغرام 4.6 ديف» بأوزان مفتوحة: عدّل صورك بدقة 4K على بطاقة رسوميات واحدة في جهازك!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2065,
+   "slug": "article-2065",
+   "title": "🛡️ «ثغرات خطيرة بلا إصلاح في مكتبة «أورجيسون».. 8 ملايين تحميل يومياً في خطر!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2064,
+   "slug": "article-2064",
+   "title": "🧬 ««ألفا فولد كينوم»: ذكاء اصطناعي يرسم خريطة إشارات الخلية ويقترب من «الخلية الافتراضية»!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r406-w406-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2063,
    "slug": "article-2063",
