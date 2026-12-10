@@ -1,7 +1,107 @@
 {
- "count": 1943,
- "generated": "2026-12-10T11:07:58.048394Z",
+ "count": 1953,
+ "generated": "2026-12-10T11:32:18.601790Z",
  "articles": [
+  {
+   "id": 1953,
+   "slug": "article-1953",
+   "title": "💻 «إتش بي تعيد «إليت باد» بعد 12 عاماً: أنحف حاسوب لوحي ويندوز للأعمال بشاشة OLED»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1952,
+   "slug": "article-1952",
+   "title": "🏭 «سيناتور جمهوري يقترح وقف بناء مراكز بيانات الذكاء الاصطناعي لمدة عام»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1951,
+   "slug": "article-1951",
+   "title": "🏛️ «هجمات ذكاء اصطناعي تشل أنظمة البطالة في 17 ولاية أمريكية.. و7 ولايات تغلق بواباتها»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1950,
+   "slug": "article-1950",
+   "title": "⚔️ «فورترا تعترف أخيراً: تعطيل «كوبالت سترايك» كان هجوماً سيبرانياً بمساعدة الذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1949,
+   "slug": "article-1949",
+   "title": "🔒 «ثغرة نواة لينكس CVE-2026-52910 تُستغل فعلياً.. وأمريكا تأمر بإصلاحها قبل 12 ديسمبر»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1948,
+   "slug": "article-1948",
+   "title": "📊 «كاغل تخصص 5 ملايين دولار لبناء اختبارات جديدة للذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1947,
+   "slug": "article-1947",
+   "title": "🛰️ ««ناسا» تُنهي مهمة المدار «أوديسي» حول المريخ بعد 25 عاماً.. اكتشف الجليد وربط الروفرات بالأرض»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1946,
+   "slug": "article-1946",
+   "title": "🎮 «أستروكيد تجمع 60 مليون دولار: اصنع لعبتك بوصف نصي بسيط»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1945,
+   "slug": "article-1945",
+   "title": "🚗 «أوبن إيه آي ومازدا: الذكاء الاصطناعي يعيد تصميم السيارات ويخفض مقاومة الهواء»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1944,
+   "slug": "article-1944",
+   "title": "🧬 «فالكاي تصل إلى تقييم 1.5 مليار دولار: ذكاء اصطناعي يسرّع تطوير الأدوية»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r394-w394-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1943,
    "slug": "article-1943",
