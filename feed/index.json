@@ -1,7 +1,107 @@
 {
- "count": 1923,
- "generated": "2026-12-10T09:52:23.265241Z",
+ "count": 1933,
+ "generated": "2026-12-10T10:28:21.199585Z",
  "articles": [
+  {
+   "id": 1933,
+   "slug": "article-1933",
+   "title": "🚀 «ناسا تعلن رقمين قياسيين على المريخ: بيرسيفيرانس أبعد مركبة في التاريخ.. وبلورات غريبة تطيل زمن صلاحية الكوكب للحياة»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1932,
+   "slug": "article-1932",
+   "title": "🧩 «كلود يطلق صفحة Explore: أدوات زملائك الجاهزة تصبح قابلة لإعادة الاستخدام بنقرة واحدة»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1931,
+   "slug": "article-1931",
+   "title": "🚗 «ريفيان تكشف سيارة D2 ذاتية القيادة لرحلات أوبر.. بلا سائق وبلا مقود، وتنطلق في 2028»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1930,
+   "slug": "article-1930",
+   "title": "🏦 «عملاق التقاعد الأمريكي برينسيبال يُطفئ جميع أنظمته بعد هجوم سيبراني.. و83 مليون عميل بلا وصول لحساباتهم»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1929,
+   "slug": "article-1929",
+   "title": "🛒 «وولورثس تغلق متاجرها الإلكترونية بعد هجوم سيبراني ثانٍ.. و14 مليون سجل عملاء في خطر»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1928,
+   "slug": "article-1928",
+   "title": "🔍 «شركة إكسا للبحث المخصص لوكلاء الذكاء الاصطناعي تجمع 500 مليون دولار بتقييم 7 مليارات»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1927,
+   "slug": "article-1927",
+   "title": "💻 «نموذج كيمي K3.1 Pro مفتوح الأوزان يضاهي كلود في اختبارات الأمن السيبراني البريطانية»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1926,
+   "slug": "article-1926",
+   "title": "🛡️ «أوبن إيه آي تضيف تدخلات جديدة في ChatGPT ضد المحادثات العنيفة»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1925,
+   "slug": "article-1925",
+   "title": "🧠 «ميتا تطلق نموذجاً موحداً يقرأ تسجيلات الدماغ من خمسة أجهزة مختلفة»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1924,
+   "slug": "article-1924",
+   "title": "🔒 «ثغرة حرجة في «إف 5» تُستغل فعلياً.. والوكالة الأمريكية تأمر بإصلاحها قبل 12 ديسمبر»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r392-w392-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1923,
    "slug": "article-1923",
