@@ -1,7 +1,107 @@
 {
- "count": 2023,
- "generated": "2026-12-10T15:33:25.424935Z",
+ "count": 2033,
+ "generated": "2026-12-10T16:20:17.120702Z",
  "articles": [
+  {
+   "id": 2033,
+   "slug": "article-2033",
+   "title": "⌨️ ««كلاودفلير» تطلق أداة الأوامر «cf» 1.0 رسمياً: أكثر من 2900 أمر للبشر ووكلاء الذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2032,
+   "slug": "article-2032",
+   "title": "⚖️ «محكمة ميلانو تُلزم «نورد في بي إن» بحجب مواقع قرصنة الدوري الإيطالي.. ولو غيّرت عناوينها»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2031,
+   "slug": "article-2031",
+   "title": "🧬 ««آبل» تطلق «سيمبل فولد 2»: نموذج يطوي البروتينات بمحوّلات عادية فقط.. ومفتوح المصدر»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2030,
+   "slug": "article-2030",
+   "title": "🧠 ««أنثروبيك»: بيانات التدريب الأولية قد تزرع السلوك المنحرف في النماذج.. والتدريب اللاحق لا يمحوه دائماً»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2029,
+   "slug": "article-2029",
+   "title": "📡 «لجنة الاتصالات الأمريكية تبدأ الاستماع حول «6G»: زيارات ميدانية في 2027.. بلا قواعد بعد»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2028,
+   "slug": "article-2028",
+   "title": "💻 ««إم إس آي» تؤكد وصولاً غير مصرّح به إلى نظام الأعضاء.. وبيانات العملاء قد تكون مكشوفة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2027,
+   "slug": "article-2027",
+   "title": "🤖 «مشتركو «إيه آي ألترا» يستخدمون «جيميني 4» داخل أدوات برمجة خارجية: بلا مفتاح برمجي»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2026,
+   "slug": "article-2026",
+   "title": "🇬🇧 «بريطانيا تنشر أول مسودة معايير سلامة للذكاء الاصطناعي المتقدم قبل محادثات مجموعة العشرين»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2025,
+   "slug": "article-2025",
+   "title": "🍏 «تحديث «آي أو إس 27.3» قادم خلال أيام: وضع ليلي ذكي في «سفاري» وفتح «آيفون ديو» بالوجه»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2024,
+   "slug": "article-2024",
+   "title": "📧 «تطبيق «صن فلاور» للبريد الإلكتروني بالذكاء الاصطناعي: صندوق وارد أهدأ يتعلم ما يهمك»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r402-w402-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2023,
    "slug": "article-2023",
