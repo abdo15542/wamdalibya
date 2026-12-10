@@ -1,7 +1,107 @@
 {
- "count": 2053,
- "generated": "2026-12-10T17:50:39.224367Z",
+ "count": 2063,
+ "generated": "2026-12-10T18:48:00.793380Z",
  "articles": [
+  {
+   "id": 2063,
+   "slug": "article-2063",
+   "title": "🔋 «تسريب جديد: «ون بلس توربو 7» العادي يحصل على بطارية 10 آلاف مللي أمبير!»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2062,
+   "slug": "article-2062",
+   "title": "🔐 ««أنثروبيك» تمنح كل وكيل ذكاء اصطناعي هوية خاصة: وداعاً للمفاتيح المشتركة!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2061,
+   "slug": "article-2061",
+   "title": "📸 «صور مسربة تكشف «إنفينكس نوت 70 برو»: جزيرة كاميرا أكبر وإطار معدني مسطح!»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2060,
+   "slug": "article-2060",
+   "title": "⚖️ «كاليفورنيا تقترح وضع سقف لقوة الحوسبة التي تستخدمها مختبرات الذكاء الاصطناعي!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2059,
+   "slug": "article-2059",
+   "title": "💬 ««كلود» يدخل «سلاك» رسمياً: زميل ذكاء اصطناعي يعمل داخل محادثات فريقك!»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2058,
+   "slug": "article-2058",
+   "title": "✈️ «عطل في نظام «أماديوس» يلغي أكثر من 110 رحلات في اليابان!»",
+   "date": "2026-12-10",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2057,
+   "slug": "article-2057",
+   "title": "🧠 ««ثيتا»: أول نموذج ذكاء اصطناعي يتدرّب على أوزان الشبكات العصبية نفسها!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2056,
+   "slug": "article-2056",
+   "title": "🖼️ ««شترستوك» تفتح مكتبتها الضخمة لتدريب الذكاء الاصطناعي: 1.5 مليار مادة و42 بيتابايت!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2055,
+   "slug": "article-2055",
+   "title": "🛡️ «عملاق التأمين ضد الهجمات السيبرانية يفصل أنظمته عن الإنترنت حول العالم!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2054,
+   "slug": "article-2054",
+   "title": "📱 ««شاومي» تجهّز أول هاتف بمعالج ذكاء اصطناعي مستقل من «كوالكوم»!»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r405-w405-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2053,
    "slug": "article-2053",
