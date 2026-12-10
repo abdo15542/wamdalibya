@@ -1,7 +1,87 @@
 {
- "count": 2106,
- "generated": "2026-12-10T22:34:30.765705Z",
+ "count": 2114,
+ "generated": "2026-12-10T23:15:58.998876Z",
  "articles": [
+  {
+   "id": 2114,
+   "slug": "article-2114",
+   "title": "🔭 لماذا توقفت بعض مجرات «عنكبوت الفضاء» عن تكوين النجوم في الكون المبكر؟",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2113,
+   "slug": "article-2113",
+   "title": "☄️ المذنب «3I/أطلس» يشبه أقدم نيازك نظامنا الشمسي.. وينفي فرضية أنه مصنوع!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2112,
+   "slug": "article-2112",
+   "title": "📈 «ناسداك» تطلق منصة «لاتيتيود» لتداول الأسهم المرمّزة بتسوية في اليوم نفسه!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2111,
+   "slug": "article-2111",
+   "title": "💻 «إتش بي» تكشف حواسيب ذكاء اصطناعي جديدة.. و«وولف» يعزل الوكلاء في صناديق رملية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2110,
+   "slug": "article-2110",
+   "title": "🔍 «غوغل» تعلّم كاشف «سينث آي دي» قراءة بصمات المحتوى.. وواجهة «فيريفاي» للصور متاحة للجميع!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2109,
+   "slug": "article-2109",
+   "title": "🤖 «كلود دويت» يخرج من التجربة أخيراً.. بلا قائمة انتظار وفي أكثر من 150 دولة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2108,
+   "slug": "article-2108",
+   "title": "🔐 سرقة مفتاح توقيع إصدارات «فيف تران» من داخل «غيت هاب»!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2107,
+   "slug": "article-2107",
+   "title": "🍫 «نستله» تؤكد اختراق بياناتها.. وعصابة فدية تطالب بـ80 مليون دولار!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r411-w411-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2106,
    "slug": "article-2106",
