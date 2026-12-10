@@ -1,7 +1,107 @@
 {
- "count": 2043,
- "generated": "2026-12-10T16:56:34.419105Z",
+ "count": 2053,
+ "generated": "2026-12-10T17:50:39.224367Z",
  "articles": [
+  {
+   "id": 2053,
+   "slug": "article-2053",
+   "title": "🔐 ««بروتون» تطلق «لومو كود».. وكيل برمجة مفتوح المصدر يحمي خصوصيتك!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2052,
+   "slug": "article-2052",
+   "title": "📈 ««برودكوم»: إيرادات الذكاء الاصطناعي تقفز 245% إلى 22.3 مليار دولار!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2051,
+   "slug": "article-2051",
+   "title": "🍏 «آبل تتيح تمويل الآيفون بالتقسيط.. وتقيّد هاتفك إن تأخرت بالدفع!»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2050,
+   "slug": "article-2050",
+   "title": "⚠️ «منصة «أنثينغ» تغلق محررها غداً.. انقل تطبيقاتك قبل 11 ديسمبر!»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2049,
+   "slug": "article-2049",
+   "title": "📄 ««ليبر أوفيس» يقترب من 6 ملايين تحميل شهرياً.. رقم قياسي!»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2048,
+   "slug": "article-2048",
+   "title": "🩺 «ذكاء اصطناعي يتنبأ بخطر الوفاة من صورة وجه واحدة!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2047,
+   "slug": "article-2047",
+   "title": "💾 «أسعار ذاكرة «ناند» تهوي 20.46% في أسبوع واحد!»",
+   "date": "2026-12-10",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2046,
+   "slug": "article-2046",
+   "title": "💻 ««هرقل» تجمع 41 مليون دولار لبناء برمجيات الشركات بالذكاء الاصطناعي!»",
+   "date": "2026-12-10",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2045,
+   "slug": "article-2045",
+   "title": "🧮 ««أتوم كومبيوتنغ» تجمع 355 مليون دولار لبناء حواسيب كمومية تتحمل الأخطاء!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2044,
+   "slug": "article-2044",
+   "title": "💰 ««بيستن» تجمع 3 مليارات دولار بتقييم 30 مليار دولار!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r404-w404-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2043,
    "slug": "article-2043",
