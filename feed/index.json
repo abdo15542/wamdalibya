@@ -1,7 +1,107 @@
 {
- "count": 1933,
- "generated": "2026-12-10T10:28:21.199585Z",
+ "count": 1943,
+ "generated": "2026-12-10T11:07:58.048394Z",
  "articles": [
+  {
+   "id": 1943,
+   "slug": "article-1943",
+   "title": "🎮 «لعبة Twin Peaks الرسمية تُعلن أخيراً: العميل كوبر يعود في مغامرة رعب بوليسية بأسلوب التسعينيات»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1942,
+   "slug": "article-1942",
+   "title": "📱 «موتورولا تطلق Signature 27: كاميرا 200 ميغابكسل وبطارية 7000 مللي أمبير بسعر يبدأ من 135 ألف روبية»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1941,
+   "slug": "article-1941",
+   "title": "🌕 «إيطاليا وناسا توقّعان اتفاقاً تاريخياً لبناء أول مسكن دائم على سطح القمر»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1940,
+   "slug": "article-1940",
+   "title": "🛰️ «بعد 8 سنوات في الفضاء.. بيبيكولومبو تنقسم إلى مركبتين حول عطارد لأول مرة في التاريخ»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1939,
+   "slug": "article-1939",
+   "title": "💷 «اختراق أكبر منصة استثمار بريطانية: أسماء وأرقام تأمين وأرصدة محافظ مسروقة.. والأموال آمنة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1938,
+   "slug": "article-1938",
+   "title": "🏢 «ميونيخ ري تُطفئ كل أنظمتها حول العالم بعد هجمات سيبرانية.. والعودة تتم على مراحل وقد تطول»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1937,
+   "slug": "article-1937",
+   "title": "🔒 «سيسكو تؤكد استغلال ثغرة في بوابة بريدها: رسالة واحدة تمنح المهاجم صلاحيات الجذر.. والتحديث لا يحتاج إعادة تشغيل»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1936,
+   "slug": "article-1936",
+   "title": "🔍 «في تحوّل تاريخي: الـCIA تشارك أسراراً عن ذكاء الصين الاصطناعي مع أوبن إيه آي وغوغل وميتا»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1935,
+   "slug": "article-1935",
+   "title": "⚖️ «اتهام جديد يطال رئيس أنثروبيك شخصياً: «وافق على تحميل مكتبة LibGen المقرصنة»»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1934,
+   "slug": "article-1934",
+   "title": "🛡️ «أمريكا تعيد كتابة قواعد مخاطر الذكاء الاصطناعي: إطار جديد للذكاء الفائق والتعليقات مفتوحة حتى فبراير»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r393-w393-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1933,
    "slug": "article-1933",
