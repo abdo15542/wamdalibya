@@ -1,7 +1,107 @@
 {
- "count": 2068,
- "generated": "2026-12-10T19:31:13.101298Z",
+ "count": 2078,
+ "generated": "2026-12-10T20:10:10.882838Z",
  "articles": [
+  {
+   "id": 2078,
+   "slug": "article-2078",
+   "title": "🌕 «روبوت يطير داخل كهوف القمر! «لوكس» يغوص أكثر من كيلومتر تحت السطح بخيط من الضوء»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2077,
+   "slug": "article-2077",
+   "title": "⚡ ««سبيس إكس» تحصل على الضوء الأخضر لأضخم مركز ذكاء اصطناعي: «كولوسوس 3» بـ50 مليار دولار في أريزونا!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2076,
+   "slug": "article-2076",
+   "title": "💰 ««تي إس إم سي» تسجل أعلى إيراد في تاريخ نوفمبر: 561.9 مليار دولار تايواني بدفع من رقائق الذكاء الاصطناعي!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2075,
+   "slug": "article-2075",
+   "title": "🧠 ««ميتا» تطلق نموذجاً واحداً يقرأ 5 أنواع من مسح الدماغ.. تدرّب على 113 ألف ساعة!»",
+   "date": "2026-12-10",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2074,
+   "slug": "article-2074",
+   "title": "🎨 ««ميدجورني V9» يصل أخيراً: أوامر أطول 4 مرات وتكبير 4K.. لكن الصورة الواحدة صارت أغلى!»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2073,
+   "slug": "article-2073",
+   "title": "⏱️ «ساعات ذرية في الفضاء تصطاد موجات الجاذبية! تحذير مبكر قبل 3 أسابيع من اندماج الثقوب السوداء»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2072,
+   "slug": "article-2072",
+   "title": "☀️ «لأول مرة في التاريخ! شاهد الرياح الشمسية بأبعادها الثلاثة.. فيلم يرسم العواصف الفضائية»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2071,
+   "slug": "article-2071",
+   "title": "🔐 ««أبل» تمهل سلطات الشهادات 95 يوماً! تخلّوا عن مفاتيح P-256 أو توقفت المواقع على آيفون وماك»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2070,
+   "slug": "article-2070",
+   "title": "👓 «نظارات «سامسونغ» الذكية وصلت أخيراً! تبدأ من 395 دولاراً.. والترجمة الفورية أمام عينيك»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2069,
+   "slug": "article-2069",
+   "title": "🏆 ««تايم» تختار رئيس «أنثروبيك» داريو أمودي شخصية العام 2026!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r407-w407-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2068,
    "slug": "article-2068",
