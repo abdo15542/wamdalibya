@@ -1,7 +1,107 @@
 {
- "count": 2088,
- "generated": "2026-12-10T21:43:13.155225Z",
+ "count": 2098,
+ "generated": "2026-12-10T22:01:21.516155Z",
  "articles": [
+  {
+   "id": 2098,
+   "slug": "article-2098",
+   "title": "🌐 ««جيميني» في كروم صار يطبّق مهاراتك تلقائياً.. أرفق ملفاتك وتحدّث معه ليبنيها لك!»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2097,
+   "slug": "article-2097",
+   "title": "📓 ««جيميني 4» يصل إلى «نوتبوك»: هلوسات أقل 93% وإجابات أسرع 33%!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2096,
+   "slug": "article-2096",
+   "title": "📡 ««زاينار» تجمع 190 مليون دولار: شبكات الجيل الخامس والواي فاي تتحول إلى عيون للروبوتات!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2095,
+   "slug": "article-2095",
+   "title": "🔐 ««أنثروبيك» تمنع «كلود» من كسر التشفير نهائياً.. حتى للباحثين الأمنيين المعتمدين!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2094,
+   "slug": "article-2094",
+   "title": "🤖 «وصفة «بريدج» تعلّم الروبوتات من المشاهدة: مهمة جديدة دون إعادة تدريب!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2093,
+   "slug": "article-2093",
+   "title": "🎵 ««ماجنتا ريل تايم 3» من غوغل: ذكاء اصطناعي يعزف معك مباشرة.. على جهازك دون إنترنت!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2092,
+   "slug": "article-2092",
+   "title": "💰 «آخر فرصة.. 21 ديسمبر موعدك الأخير للمطالبة بتعويض «سيري» من آبل!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2091,
+   "slug": "article-2091",
+   "title": "🏠 «خصمان يتعاونان.. «أوبن إيه آي» و«أنثروبيك» تموّلان 2500 منزل في سان فرانسيسكو!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2090,
+   "slug": "article-2090",
+   "title": "🔧 «مايكروسوفت تصلح 1326 ثغرة دفعة واحدة.. وثغرة بريد بلا إصلاح حتى الآن!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2089,
+   "slug": "article-2089",
+   "title": "🛡️ «ثغرة «نيميس آي آي إس» تضرب 2261 خادماً خلال يوم من التصحيح.. والتصحيح وحده لا يكفي!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r409-w409-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2088,
    "slug": "article-2088",
