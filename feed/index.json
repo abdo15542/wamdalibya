@@ -1,7 +1,107 @@
 {
- "count": 2013,
- "generated": "2026-12-10T14:52:14.077041Z",
+ "count": 2023,
+ "generated": "2026-12-10T15:33:25.424935Z",
  "articles": [
+  {
+   "id": 2023,
+   "slug": "article-2023",
+   "title": "💰 «شركة «أمكا» تجمع 960 مليون دولار لإعادة هندسة قطع الدفاع والفضاء النادرة»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2022,
+   "slug": "article-2022",
+   "title": "⚠️ «عطل يضرب «تشات جي بي تي» و«كودكس» على الويب صباح اليوم.. و«أوبن إيه آي» تعلن إصلاحه خلال ساعة»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2021,
+   "slug": "article-2021",
+   "title": "🛰️ «قارب شارد يُلغي إطلاق «سبيس إكس» السري في آخر 28 ثانية.. والمحاولة الجديدة غداً»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2020,
+   "slug": "article-2020",
+   "title": "⌚ ««هواوي» تطلق أنحف ساعاتها «ووتش إير» عالمياً بـ380 جنيهاً.. و«فري بودز 7» في الطريق»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2019,
+   "slug": "article-2019",
+   "title": "🔭 «ثقب أسود عمره 750 مليون سنة يختبئ داخل غاز كثيف.. وتلسكوب «جيمس ويب» يكشف طبقاته»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2018,
+   "slug": "article-2018",
+   "title": "📱 ««هواوي» تطلق «بورا إكس ماكس» عالمياً من إسطنبول: شاشتان عريضتان وسعر يبدأ من 1849 يورو»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2017,
+   "slug": "article-2017",
+   "title": "🛡️ «فدية «إمبيرادور» تُسكت برامج الحماية من 30 شركة ببرنامج تشغيل موقّع من مايكروسوفت»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2016,
+   "slug": "article-2016",
+   "title": "🇬🇧 «بريطانيا تحظر دفع الفدية على القطاع العام.. وتُلزم الشركات الكبرى بالإبلاغ عن الهجمات»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2015,
+   "slug": "article-2015",
+   "title": "🏦 «بنك أمريكي يعترف بسرقة أرقام الضمان الاجتماعي لعملائه بعد خداع موظف»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2014,
+   "slug": "article-2014",
+   "title": "🔐 «باحث أمني يخترق أنظمة حدود ست دول.. ويصل إلى ملايين طلبات الجوازات والتأشيرات»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r401-w401-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2013,
    "slug": "article-2013",
