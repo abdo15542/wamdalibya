@@ -1,7 +1,107 @@
 {
- "count": 1903,
- "generated": "2026-12-08T18:21:15.891259Z",
+ "count": 1913,
+ "generated": "2026-12-10T02:19:11.448991Z",
  "articles": [
+  {
+   "id": 1913,
+   "slug": "article-1913",
+   "title": "📈 ««برودكوم» تفاجئ السوق: مبيعات رقائق الذكاء الاصطناعي تقفز 245% إلى 22.3 مليار دولار»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1912,
+   "slug": "article-1912",
+   "title": "🏛️ «وزارة العدل الأمريكية تتهم مسؤولاً جديداً في قضية تهريب خوادم «إنفيديا» إلى الصين بقيمة 2.5 مليار دولار»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1911,
+   "slug": "article-1911",
+   "title": "🔭 «تلسكوب جيمس ويب يرصد ثلاثة أقمار حديثة الولادة حول كوكب عملاق في سديم أوريون»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1910,
+   "slug": "article-1910",
+   "title": "🛰️ ««يوروبا كليبر» تصوّر الأرض بالأشعة تحت الحمراء أثناء تحليقها نحو قمر المشتري»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1909,
+   "slug": "article-1909",
+   "title": "📮 «اختراق البريد الأسترالي يكشف بيانات 5 ملايين عميل و335 ألف موظف»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1908,
+   "slug": "article-1908",
+   "title": "⚖️ «بريطانيا تحقق مع «ميتا»: هل تمنع وكلاء الذكاء الاصطناعي المنافسين من «واتساب» لصالح «ميوز»؟»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1907,
+   "slug": "article-1907",
+   "title": "💧 «كم تستهلك إجابة «تشات جي بي تي» من الماء والكهرباء؟ «أوبن إيه آي» تنشر أول قياس حقيقي»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1906,
+   "slug": "article-1906",
+   "title": "💰 «سامسونغ تشتري «موديكسوس» بـ14.5 مليار دولار: أكبر صفقة في تاريخها لدخول تبريد مراكز بيانات الذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1905,
+   "slug": "article-1905",
+   "title": "🤖 «غوغل تطلق وكيل «جيميني» للأعمال عالمياً: يعمل داخل «وورك سبيس» ويشغّل نماذج المنافسين»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1904,
+   "slug": "article-1904",
+   "title": "🔒 «ثغرة «نيمس آي آي إس» تُستغل خلال ساعات من كشفها: 35 ألف محاولة اختراق و«سيسا» تضيفها إلى قائمة الثغرات المستغلة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r390-w390-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1903,
    "slug": "article-1903",
