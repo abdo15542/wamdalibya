@@ -1,7 +1,107 @@
 {
- "count": 2033,
- "generated": "2026-12-10T16:20:17.120702Z",
+ "count": 2043,
+ "generated": "2026-12-10T16:56:34.419105Z",
  "articles": [
+  {
+   "id": 2043,
+   "slug": "article-2043",
+   "title": "🛰️ «روبوت يعرف مكانه دون «جي بي إس»: يطابق ما يراه بصور الأقمار الصناعية»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2042,
+   "slug": "article-2042",
+   "title": "🦠 «حاسوب من بكتيريا حية يحل مسائل يعجز عنها السيليكون»",
+   "date": "2026-12-10",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2041,
+   "slug": "article-2041",
+   "title": "🕹️ ««تنسنت» تستثمر 448 مليون يورو في «يوبيسوفت» لإنقاذها من ديونها»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2040,
+   "slug": "article-2040",
+   "title": "🎮 «لأول مرة: «إيه إم دي» تتفوق على «إنفيديا» في إيرادات كروت الشاشة على أمازون»",
+   "date": "2026-12-10",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2039,
+   "slug": "article-2039",
+   "title": "🛡️ «باحثون يخرجون «كلود كاوورك» من عزله: من حزمة خبيثة إلى التحكم الكامل في الجهاز»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2038,
+   "slug": "article-2038",
+   "title": "🔒 «عملية «تشيك ميت» تُسقط عصابة الفدية «كايوس»: 4 اعتقالات و670 ضحية»",
+   "date": "2026-12-10",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2037,
+   "slug": "article-2037",
+   "title": "🚨 «اختراق «إف بي آي» أكبر مما أُعلن: أكثر من 100 ألف متضرر وملفات تصاريح أمنية مسروقة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2036,
+   "slug": "article-2036",
+   "title": "🌐 ««كلاودفلير» تسحب خدمة «1.1.1.1» من بلجيكا في 2 يناير بعد أمر قضائي»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2035,
+   "slug": "article-2035",
+   "title": "🔬 «جيف دين يجمع 1.2 مليار دولار في أكبر جولة تأسيسية بتاريخ الذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2034,
+   "slug": "article-2034",
+   "title": "💰 ««روغو»: ذكاء اصطناعي لبنوك وول ستريت يجمع 400 مليون دولار بتقييم 3.75 مليار»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r403-w403-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2033,
    "slug": "article-2033",
