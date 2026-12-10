@@ -1,7 +1,107 @@
 {
- "count": 1973,
- "generated": "2026-12-10T12:49:37.244274Z",
+ "count": 1983,
+ "generated": "2026-12-10T13:18:08.732034Z",
  "articles": [
+  {
+   "id": 1983,
+   "slug": "article-1983",
+   "title": "🌕 ««ناسا» تجهّز صاروخ «أرتميس 3» لاختبار التزوّد بالوقود.. والانطلاق إلى المنصة في 28 ديسمبر»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1982,
+   "slug": "article-1982",
+   "title": "🛡️ «هجوم سلسلة إمداد يسمّم إشعارات إضافات «إكستند ثيمز» ويزرع حسابات مدير مخفية في ووردبريس»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1981,
+   "slug": "article-1981",
+   "title": "🔒 «أربع ثغرات متسلسلة تسمح بالهروب من عزل «جي فيزور» والوصول إلى جذر المضيف»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1980,
+   "slug": "article-1980",
+   "title": "🎵 ««سبوتيفاي» تسرّح 400 موظف وتغلق مكتب هولندا.. أكبر خفض وظائف منذ 2023»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1979,
+   "slug": "article-1979",
+   "title": "📱 ««تشات جي بي تي» يتصدّر تطبيقات آيفون المجانية في 2026.. و«جيميني» يقفز من المركز العاشر إلى الثاني»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1978,
+   "slug": "article-1978",
+   "title": "🛰️ «صاروخ «فالكون 9» ينطلق اليوم بمهمة تجسس سرية.. والمعزّز يعود للهبوط بعد أقل من 8 دقائق»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1977,
+   "slug": "article-1977",
+   "title": "🎨 ««فوتوشوب» و«إكسبريس» و«أكروبات» تدخل «تشات جي بي تي».. عدّل صورك وملفات PDF دون مغادرة المحادثة»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1976,
+   "slug": "article-1976",
+   "title": "🏭 «برمجية «تيرن تاغ».. عاشر برمجية خبيثة للتحكم الصناعي تضرب مئات أجهزة التحكم دون ثغرة أو كلمة مرور»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1975,
+   "slug": "article-1975",
+   "title": "🚀 ««سبيس إكس» تحصل على موافقة لبناء مجمع حوسبة فائقة بـ50 مليار دولار في أريزونا»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1974,
+   "slug": "article-1974",
+   "title": "💰 ««ديب سيك» تستهدف تقييم 250 مليار دولار في طرحها العام.. وتقدّم أوراق الإدراج في شنغهاي مطلع فبراير»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r397-w397-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1973,
    "slug": "article-1973",
