@@ -1,7 +1,107 @@
 {
- "count": 2078,
- "generated": "2026-12-10T20:10:10.882838Z",
+ "count": 2088,
+ "generated": "2026-12-10T21:08:18.359868Z",
  "articles": [
+  {
+   "id": 2088,
+   "slug": "article-2088",
+   "title": "💬 ««نانوكلو» V2: وكيل ذكاء اصطناعي يطلب إذنك قبل كل خطوة حساسة!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2087,
+   "slug": "article-2087",
+   "title": "🔧 «يد روبوتية بلا مسامير في دبي: «هايبرهاندز» تكشف F1 بدرجات حرية 37!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2086,
+   "slug": "article-2086",
+   "title": "🧪 ««آيسبرغ 2.0» من معهد MIT يكشف هوية الجزيئات المجهولة بدقة تصل إلى 92%!»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2085,
+   "slug": "article-2085",
+   "title": "🤖 «روبوت يتعلم تجميع الإلكترونيات من عرض واحد: «ريفلكشن» تكشف نموذج RM-1»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2084,
+   "slug": "article-2084",
+   "title": "🎮 ««جيميني 4 كاربون» يتعلم من الممارسة كالبشر: 80% من تحسّن اللاعبين!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2083,
+   "slug": "article-2083",
+   "title": "🚗 ««ويرايد» تكشف «جينيسيس 2.0»: سيارات ذاتية القيادة تتعلم من عوالم افتراضية!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2082,
+   "slug": "article-2082",
+   "title": "🧠 «نموذج «ثيتا» يتعلم من 50 ألف نموذج ذكاء اصطناعي.. ويضغط الشبكات إلى نصف حجمها!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2081,
+   "slug": "article-2081",
+   "title": "⚡ ««كلود كود» يتحول إلى كود آلي جاهز: يبدأ في 0.16 ثانية ويستهلك ذاكرة أقل!»",
+   "date": "2026-12-10",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2080,
+   "slug": "article-2080",
+   "title": "🎙️ ««غوغل» تطلق نموذجين جديدين لتحويل الكلام إلى نص: 8 ساعات متواصلة و93 لغة!»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2079,
+   "slug": "article-2079",
+   "title": "🏢 «شركة جديدة تنقل «كلود» إلى داخل أكبر الشركات في العالم!»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r408-w408-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2078,
    "slug": "article-2078",
