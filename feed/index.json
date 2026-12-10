@@ -1,7 +1,107 @@
 {
- "count": 1963,
- "generated": "2026-12-10T12:07:13.050407Z",
+ "count": 1973,
+ "generated": "2026-12-10T12:49:37.244274Z",
  "articles": [
+  {
+   "id": 1973,
+   "slug": "article-1973",
+   "title": "📲 ««ناثينغ فون (3)» يحصل على دعم «إير دروب».. شارك ملفاتك مع الآيفون بلا تطبيقات»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1972,
+   "slug": "article-1972",
+   "title": "🔐 «ثغرة «آي آي إس تو بليد» في خوادم ويندوز تسرّب مفاتيح الحماية.. والتحديث وحده لا يكفي»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1971,
+   "slug": "article-1971",
+   "title": "🗺️ «نموذج «فيغا» من «نيانتيك»: خريطة ثلاثية الأبعاد للعالم الحقيقي تبني مدينة كاملة في عطلة نهاية أسبوع»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1970,
+   "slug": "article-1970",
+   "title": "💬 «واتساب يطلق الملصقات الصوتية للجميع.. حوّل فيديوهاتك إلى ملصقات تتكلم»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1969,
+   "slug": "article-1969",
+   "title": "📱 «شحنات الهواتف العالمية تهبط دون مليار وحدة في 2027.. ومتوسط السعر يقفز إلى 636 دولاراً»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1968,
+   "slug": "article-1968",
+   "title": "💻 ««إنفيديا» ترد على تسريب عصابة الفدية: البيانات من مورّد خارجي وليست من عملائنا»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1967,
+   "slug": "article-1967",
+   "title": "🍫 ««نستله» تؤكد رسمياً اختراق بياناتها: موظفون وعملاء وشركاء في التسريب»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1966,
+   "slug": "article-1966",
+   "title": "✈️ «اختراق مطار «تشانغي»: بيانات جوازات 1.7 مليون مسافر في أيدي القراصنة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1965,
+   "slug": "article-1965",
+   "title": "🤖 ««بلاك فورست لابز» تستحوذ على «ميمك روبوتيكس» في أكبر صفقة روبوتات في أوروبا»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1964,
+   "slug": "article-1964",
+   "title": "🏗️ «صفقة ذكاء اصطناعي بـ44.6 مليار دولار في خطر: «إنسكيل» توقف بناء أكبر مركز بيانات لـ«أنثروبيك»»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r396-w396-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1963,
    "slug": "article-1963",
