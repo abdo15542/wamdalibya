@@ -1,7 +1,87 @@
 {
- "count": 2098,
- "generated": "2026-12-10T22:01:21.516155Z",
+ "count": 2106,
+ "generated": "2026-12-10T22:34:30.765705Z",
  "articles": [
+  {
+   "id": 2106,
+   "slug": "article-2106",
+   "title": "🕳️ ««تشاندرا» يؤكد أقرب ثنائي ثقوب سوداء فائقة الكتلة في الكون الفتي!»",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2105,
+   "slug": "article-2105",
+   "title": "🔭 «مرصد روبين يكتشف أكثر من 6200 جرم جديد في النظام الشمسي خلال شهر واحد!»",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2104,
+   "slug": "article-2104",
+   "title": "⚖️ ««نيويورك تايمز» تقاضي وحدة الذكاء الاصطناعي في «سبيس إكس»: «غروك» تدرّب على ملايين المقالات دون إذن!»",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2103,
+   "slug": "article-2103",
+   "title": "💡 «تحديث «فيليبس هيو 6.7» يجلب مشاهد للمصابيح الفردية وكاميرات «هيو سيكيور» إلى «آبل هوم»!»",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2102,
+   "slug": "article-2102",
+   "title": "🔧 «تحديث برنامج تشخيص محركات «ديوتز» يتحوّل إلى سارق بيانات!»",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2101,
+   "slug": "article-2101",
+   "title": "🦠 «برمجية «ميلوفي» الخبيثة تعود بعد ثلاث سنوات.. بوحدات قابلة للتحميل وجذرية نواة أخفى!»",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2100,
+   "slug": "article-2100",
+   "title": "⚛️ ««كوانتم ريفت»: ثغرة 9.8 في «كودا كوانتم» من إنفيديا تنفّذ أوامر دون أي نقرة!»",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2099,
+   "slug": "article-2099",
+   "title": "🛡️ «ثغرتان جديدتان في نواة لينكس تمنحان مستخدماً عادياً صلاحيات الجذر!»",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r410-w410-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2098,
    "slug": "article-2098",
