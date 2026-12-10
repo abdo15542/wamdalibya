@@ -1,7 +1,107 @@
 {
- "count": 1993,
- "generated": "2026-12-10T13:43:31.357576Z",
+ "count": 2003,
+ "generated": "2026-12-10T14:17:34.355751Z",
  "articles": [
+  {
+   "id": 2003,
+   "slug": "article-2003",
+   "title": "🐊 «تمساح صغير بحجم قطة عاش في أيداهو قبل 100 مليون سنة.. ويكشف روابط قديمة بين القارات»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2002,
+   "slug": "article-2002",
+   "title": "🦴 «جمجمة عمرها 270 مليون سنة تكشف أقدم دليل على سماع الحيوانات البرية للصوت.. وتعيد أصل الأذن الحديثة 25 مليون سنة»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2001,
+   "slug": "article-2001",
+   "title": "🎬 ««سينثيسيا» تطلق كاشفاً مجانياً يكشف إن كان الفيديو صُنع بمنصتها.. لكنه لا يكشف كل فيديوهات الذكاء الاصطناعي»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2000,
+   "slug": "article-2000",
+   "title": "🌐 «كروم 159 يصلح 273 ثغرة أمنية.. 6 منها حرجة في الرسوميات والصوت»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1999,
+   "slug": "article-1999",
+   "title": "☁️ «ثغرة 9.8 في «أزور» سرقت مفاتيح شركات طاقة.. ومايكروسوفت تحذّر: بدّلوا كلمات السر فوراً»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1998,
+   "slug": "article-1998",
+   "title": "🐧 «ثغرة عمرها 26 عاماً في قلب لينكس تمنح المهاجم صلاحيات الجذر.. والتحديث متاح الآن»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1997,
+   "slug": "article-1997",
+   "title": "💡 «شركة ناشئة تحسب بالضوء بدل الكهرباء: شريحة «سيريس» تعد بكفاءة طاقة أعلى 100 مرة وتجمع 65 مليون دولار»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1996,
+   "slug": "article-1996",
+   "title": "💬 ««ميوز» من «ميتا» يدخل محادثاتك على فيسبوك وماسنجر.. والوكيل تجاوز 10 ملايين مستخدم»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1995,
+   "slug": "article-1995",
+   "title": "🔥 ««ميتا» تطلق «ميوز إمبر 1.1»: أذكى من منافسيه وأرخص بخُمس التكلفة.. ومجاني حتى 15 ديسمبر»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1994,
+   "slug": "article-1994",
+   "title": "🚗 «ثلاث شركات سيارات صينية ترد على تشديد أمريكا: شرائح قيادتنا الذاتية حصلت على التصنيف الأمريكي والإنتاج طبيعي»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r399-w399-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1993,
    "slug": "article-1993",
