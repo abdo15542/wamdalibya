@@ -1,7 +1,107 @@
 {
- "count": 1913,
- "generated": "2026-12-10T02:19:11.448991Z",
+ "count": 1923,
+ "generated": "2026-12-10T09:52:23.265241Z",
  "articles": [
+  {
+   "id": 1923,
+   "slug": "article-1923",
+   "title": "🎧 «سبوتيفاي يلغي حدّ الساعات عن 10 آلاف كتاب صوتي.. استمع بلا توقف»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1922,
+   "slug": "article-1922",
+   "title": "🛡️ «بالو ألتو تحذّر: محاولات استغلال ثغرة في جدران الحماية قد تُعطّل الشبكات»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1921,
+   "slug": "article-1921",
+   "title": "🇦🇺 «من اليوم: أستراليا تُلزم الشركات بالإفصاح عندما يقرر الذكاء الاصطناعي مصيرك»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1920,
+   "slug": "article-1920",
+   "title": "🎬 «يوتيوب يدعم الفيديو المكاني من آيفون أخيراً: ارفع فيديوهاتك ثلاثية الأبعاد دون تحويل»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1919,
+   "slug": "article-1919",
+   "title": "🧾 «كويك بوكس يدخل «كلود»: محاسبة شركتك كاملة داخل محادثة ذكاء اصطناعي»",
+   "date": "2026-12-10",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1918,
+   "slug": "article-1918",
+   "title": "☁️ «هاشي كورب توقف خدمة «تيرافورم» السحابية بعد وصول غير مصرّح به.. والعودة بلا موعد»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1917,
+   "slug": "article-1917",
+   "title": "🔭 «طالب دكتوراه يطلب من الذكاء الاصطناعي إيجاد الكوكب التاسع.. فيكتشف كوكباً قزماً مختبئاً منذ 16 عاماً!»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1916,
+   "slug": "article-1916",
+   "title": "📉 ««إنفيديا» تقدّم تقريرها المتأخر أخيراً.. وهوانغ يتنازل عن 189 مليون دولار ويقبل راتب دولار واحد»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1915,
+   "slug": "article-1915",
+   "title": "🎨 «كانفا تطلق «كورا»: مساعد ذكاء اصطناعي واحد يبني مشاريع تصميم كاملة»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1914,
+   "slug": "article-1914",
+   "title": "🔒 «ثغرة «فورتي نت» تُستغل في هجمات حقيقية: تجاوز المصادقة دون كلمة مرور و3 آلاف جهاز مكشوف»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r391-w391-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1913,
    "slug": "article-1913",
