@@ -1,7 +1,107 @@
 {
- "count": 1983,
- "generated": "2026-12-10T13:18:08.732034Z",
+ "count": 1993,
+ "generated": "2026-12-10T13:43:31.357576Z",
  "articles": [
+  {
+   "id": 1993,
+   "slug": "article-1993",
+   "title": "🛰️ «الصين تطلق 6 أقمار استشعار عن بُعد دفعة واحدة.. المهمة رقم 684 لصواريخ لونغ مارش»",
+   "date": "2026-12-10",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1992,
+   "slug": "article-1992",
+   "title": "📲 «ثغرة في «واتساب» تكشف عنوان هاتفك.. «سيسا» تضيفها إلى قائمة الثغرات المستغلة»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1991,
+   "slug": "article-1991",
+   "title": "🛡️ «بعد يوم واحد من الإصلاح.. قراصنة يستهدفون «إيفانتي» بثغرة الدرجة القصوى 10 من 10»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1990,
+   "slug": "article-1990",
+   "title": "🚗 «ريفيان تحدد موعد الليدار في سيارة «آر 2».. التسليم للعملاء في النصف الأول من 2027»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1989,
+   "slug": "article-1989",
+   "title": "⚡ «قمر ناسا يكشفها من الفضاء: محطة كهرباء مركز «كولوسوس 2» تطلق أكاسيد نيتروجين بمعدل 19 ضعف التصريح»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1988,
+   "slug": "article-1988",
+   "title": "🤖 «وكيل مالي يفهم دخلك وأهدافك: «أولكا» تجمع 45 مليون دولار لتوسيع مساعدها «دهروفا»»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1987,
+   "slug": "article-1987",
+   "title": "🏭 «بعد الآيفون.. «فوكسكون» تدرس تصنيع خوادم الذكاء الاصطناعي في الهند»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1986,
+   "slug": "article-1986",
+   "title": "💰 «أول ربح في تاريخها: «فون بي» الهندية تربح 201 كرور روبية وتستحوذ على شركة الإقراض التابعة لـ«فليبكارت» قبل طرحها العام»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1985,
+   "slug": "article-1985",
+   "title": "📱 «نظام «آي أو إس 27» يعمل على هاتف أندرويد.. مشروع مفتوح المصدر يشغّل نظام آيفون داخل تطبيق»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 1984,
+   "slug": "article-1984",
+   "title": "📞 ««دوتس» يتصل نيابة عنك: «تشات جي بي تي» يبدأ اختبار المكالمات الهاتفية للشركات والمطاعم»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r398-w398-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 1983,
    "slug": "article-1983",
