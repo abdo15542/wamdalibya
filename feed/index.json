@@ -1,7 +1,107 @@
 {
- "count": 2003,
- "generated": "2026-12-10T14:17:34.355751Z",
+ "count": 2013,
+ "generated": "2026-12-10T14:52:14.077041Z",
  "articles": [
+  {
+   "id": 2013,
+   "slug": "article-2013",
+   "title": "⚛️ «لأول مرة في التاريخ: فيزيائيون يربطون إلكترونًا حرًا بفوتون في حالة تشابك كمي»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2012,
+   "slug": "article-2012",
+   "title": "📱 ««لافا» تطلق هاتفين اقتصاديين ببطارية عملاقة ومساعد ذكاء اصطناعي يتكلم أكثر من 60 لغة»",
+   "date": "2026-12-10",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2011,
+   "slug": "article-2011",
+   "title": "☁️ «تأكيد اختراق «لاتيتود»: 5 خوادم مخترقة وسرقة عملات رقمية بنحو مليون دولار!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2010,
+   "slug": "article-2010",
+   "title": "⚠️ ««كابتشا» مزيفة تحوّل وكيل الذكاء الاصطناعي إلى لصّ بيانات!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2009,
+   "slug": "article-2009",
+   "title": "🛒 «اختراق «بانينغز»: بيانات 70 ألف عميل ومورّد في أيدي القراصنة!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2008,
+   "slug": "article-2008",
+   "title": "🤖 «وكيل ذكاء اصطناعي يخترق مؤسسة مالية 54 ساعة.. ويحصي 15.6 مليون سجل!»",
+   "date": "2026-12-10",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2007,
+   "slug": "article-2007",
+   "title": "🧮 «غوغل تضع أول حاسوب كمومي لها داخل جامعة: معهد MIT يستضيف النظام في مختبر جديد عام 2028»",
+   "date": "2026-12-10",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2006,
+   "slug": "article-2006",
+   "title": "🤖 «مختبر جديد يطلق بـ30 مليون دولار: فهم ما يدور داخل عقل الروبوت قبل أن يتحرك»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2005,
+   "slug": "article-2005",
+   "title": "🛸 «برمجيات الدرونز تجمع 150 مليون دولار.. وتقييم يقارب 1.75 مليار دولار»",
+   "date": "2026-12-10",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2004,
+   "slug": "article-2004",
+   "title": "💻 «شركة ناشئة من خريجي بالانتير تجمع 100 مليون دولار: الذكاء الاصطناعي يفهم برمجيات الشركات القديمة قبل كتابة سطر واحد»",
+   "date": "2026-12-10",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r400-w400-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2003,
    "slug": "article-2003",
