@@ -1,7 +1,107 @@
 {
- "count": 2298,
- "generated": "2026-12-11T14:45:01.179380Z",
+ "count": 2308,
+ "generated": "2026-12-11T15:12:01.539806Z",
  "articles": [
+  {
+   "id": 2308,
+   "slug": "article-2308",
+   "title": "⚖️ قانون جديد: إن أضرّ وكيلك الذكي بأحد، فالشركة تدفع!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2307,
+   "slug": "article-2307",
+   "title": "🎨 صورة وفيديو وصوت في ملف كود واحد: تجربة «كوين» الغريبة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2306,
+   "slug": "article-2306",
+   "title": "🛡️ ثغرتان تُستغلان الآن في أدوات حماية الذكاء: حدّث فوراً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2305,
+   "slug": "article-2305",
+   "title": "⚖️ «غيتي» تخسر استئنافها: أوزان النموذج ليست نسخة من صورك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2304,
+   "slug": "article-2304",
+   "title": "🚗 سيارات بلا سائق تقلل مطالبات الإصابات 95%: أرقام التأمين تتكلم!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2303,
+   "slug": "article-2303",
+   "title": "🛡️ شركة من كل عشر فقط تدافع بالذكاء المتقدم: والقراصنة أسرع!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2302,
+   "slug": "article-2302",
+   "title": "💻 نموذج برمجة «مايكروسوفت» يعادل الأقوى بعُشر التكلفة: 52 سنتاً للمهمة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2301,
+   "slug": "article-2301",
+   "title": "✍️ نموذج يكتب 128 كلمة دفعة واحدة: صانعة الصور تدخل عالم النص!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2300,
+   "slug": "article-2300",
+   "title": "🐼 «ديب سيك» تستهدف 250 مليار دولار: طرح أسهم ضخم في شنغهاي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2299,
+   "slug": "article-2299",
+   "title": "📱 «آيفون 21» قد يخفي إشعاراتك عن الجالس بجانبك: جزيرة خصوصية جديدة!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r431-w431-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2298,
    "slug": "article-2298",
