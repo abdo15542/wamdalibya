@@ -1,7 +1,107 @@
 {
- "count": 2458,
- "generated": "2026-12-11T21:02:49.534116Z",
+ "count": 2468,
+ "generated": "2026-12-11T21:20:17.911631Z",
  "articles": [
+  {
+   "id": 2468,
+   "slug": "article-2468",
+   "title": "🛰️ مركبتان تنفصلان عند عطارد بعد رحلة 8 سنوات!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2467,
+   "slug": "article-2467",
+   "title": "🎈 تلسكوب على بالون يراقب كواكب عملاقة ملتهبة!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2466,
+   "slug": "article-2466",
+   "title": "🖥️ لغة برمجة للحواسيب الخارقة تكمل 20 عاماً!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2465,
+   "slug": "article-2465",
+   "title": "⌨️ محرر نصوص بمؤشرات متعددة أخيراً دون إضافات!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2464,
+   "slug": "article-2464",
+   "title": "🎲 محرك ألعاب مجاني يوفّر ذاكرة بطاقتك الرسومية!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2463,
+   "slug": "article-2463",
+   "title": "✈️ بيانات نصف مليون مسافر تُسرق من مزوّد دفع!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2462,
+   "slug": "article-2462",
+   "title": "🎮 «بيوشوك» تعود بلعبتين بعد 13 عاماً من الصمت!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2461,
+   "slug": "article-2461",
+   "title": "🔓 اتصال «آمن» لا يتحقق من هوية الخادم أصلاً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2460,
+   "slug": "article-2460",
+   "title": "⚠️ نموذج ذكاء غير منشور يرفع تقييم المخاطر الكارثية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2459,
+   "slug": "article-2459",
+   "title": "🚌 خمس ثغرات في «ناقل رسائل» لينكس دفعة واحدة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r447-w447-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2458,
    "slug": "article-2458",
