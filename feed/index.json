@@ -1,7 +1,107 @@
 {
- "count": 2268,
- "generated": "2026-12-11T13:40:19.264655Z",
+ "count": 2278,
+ "generated": "2026-12-11T14:00:12.816368Z",
  "articles": [
+  {
+   "id": 2278,
+   "slug": "article-2278",
+   "title": "🛰️ هاتف «بيكسل» قد يرسل استغاثة بالأقمار بعد حادث سيارة إن فشلت المكالمة!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2277,
+   "slug": "article-2277",
+   "title": "📱 «غالاكسي إس 27» يبدأ من 256 غيغابايت: شائعة التخفيض إلى 128 انتهت!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2276,
+   "slug": "article-2276",
+   "title": "🕵️ تعليمات خفية لوكلاء الذكاء في صفحات «غيت لاب»: لا زر لإيقافها!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2275,
+   "slug": "article-2275",
+   "title": "📱 نموذج ذكاء صغير يرى ويسمع على هاتفك دون خادم: «كانانا» ينطلق مفتوحاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2274,
+   "slug": "article-2274",
+   "title": "🛡️ كود كتبه الذكاء الاصطناعي يجتاز الاختبار ويبقى خطراً: واحد من كل 17!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2273,
+   "slug": "article-2273",
+   "title": "💍 خاتم ذكي يكسب معركة براءة اختراع: مكتب أمريكي يرفض مطالب منافسه كلها!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2272,
+   "slug": "article-2272",
+   "title": "💊 ذكاء اصطناعي يصمم الأجسام المضادة من أول محاولة: نجاح في 24 هدفاً صعباً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2271,
+   "slug": "article-2271",
+   "title": "🤖 صانعة نماذج الصور تشتري شركة روبوتات: صفقة بمئات الملايين!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2270,
+   "slug": "article-2270",
+   "title": "⚠️ «أنثروبيك» ترفع تقييم مخاطر الذكاء الاصطناعي: نموذجها السري صار أقوى!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2269,
+   "slug": "article-2269",
+   "title": "📱 «آي كيو 16» بثلاث كاميرات 50 ميغابكسل وبطارية 8100: الإطلاق في 7 يناير!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r428-w428-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2268,
    "slug": "article-2268",
