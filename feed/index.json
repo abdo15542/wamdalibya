@@ -1,7 +1,107 @@
 {
- "count": 2228,
- "generated": "2026-12-11T12:20:05.636197Z",
+ "count": 2238,
+ "generated": "2026-12-11T12:39:19.399408Z",
  "articles": [
+  {
+   "id": 2238,
+   "slug": "article-2238",
+   "title": "✅ «كلود» يراجع الكود ويوافق عليه: يبدأ بالمراقبة الصامتة أولاً!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2237,
+   "slug": "article-2237",
+   "title": "₿ شركة ألعاب تبيع كل «بيتكوين» لديها: 329 مليون دولار وخسارة واضحة!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2236,
+   "slug": "article-2236",
+   "title": "🎮 بعد خمس سنوات صمت: لعبة «حرب النجوم» الأسطورية تعود بنسخة جديدة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2235,
+   "slug": "article-2235",
+   "title": "💬 «تيك توك» يختبر إظهار التعليقات في البحث: تعليقك قد يجلب متابعين!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2234,
+   "slug": "article-2234",
+   "title": "🔋 بطارية المستقبل تدخل الروبوتات قبل السيارات: «سامسونغ» تراهن!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2233,
+   "slug": "article-2233",
+   "title": "✈️ روبوتات بلا سائق تحمل الحقائب في مطار «هيثرو» بلندن!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2232,
+   "slug": "article-2232",
+   "title": "💬 سألوا 490 ألف مستخدم للذكاء الاصطناعي: نفعنا.. لكنه يضر غيرنا!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2231,
+   "slug": "article-2231",
+   "title": "🧮 وكيل ذكاء اصطناعي يبرهن الرياضيات: نموذج يبني وآخر يحاول الهدم!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2230,
+   "slug": "article-2230",
+   "title": "📱 تحديث «أندرويد» لشهر ديسمبر: 7 مزايا للهاتف والسيارة والعائلة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2229,
+   "slug": "article-2229",
+   "title": "🎬 «سامسونغ» تحوّل صورتك إلى فيديو: ميزة خفية بثمانية أساليب!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r424-w424-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2228,
    "slug": "article-2228",
