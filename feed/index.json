@@ -1,7 +1,107 @@
 {
- "count": 2278,
- "generated": "2026-12-11T14:00:12.816368Z",
+ "count": 2288,
+ "generated": "2026-12-11T14:27:18.390840Z",
  "articles": [
+  {
+   "id": 2288,
+   "slug": "article-2288",
+   "title": "🛡️ ثغرة في جدران «بان أو إس» النارية تُستغل الآن: حدّث فوراً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2287,
+   "slug": "article-2287",
+   "title": "📱 «بيكسل 11» يقاوم حواسيب الكم من لحظة تشغيله الأولى!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2286,
+   "slug": "article-2286",
+   "title": "🎥 ذكاء يشاهد البث المباشر ويفهمه في أقل من عُشر ثانية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2285,
+   "slug": "article-2285",
+   "title": "💻 نموذج صغير يكتب ويراجع نفسه: أسرع بمرتين في البرمجة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2284,
+   "slug": "article-2284",
+   "title": "🏢 درّب نموذجك واملكه: «بالانتير» تفتح باب الذكاء السيادي للشركات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2283,
+   "slug": "article-2283",
+   "title": "🌊 غواصة هندية تصل إلى 503 أمتار: خطوة نحو أعماق 6000 متر!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2282,
+   "slug": "article-2282",
+   "title": "🛡️ أداة جديدة تخبرك أي ثغرة تعمل الآن ومكشوفة للإنترنت!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2281,
+   "slug": "article-2281",
+   "title": "🏭 ذكاء اصطناعي داخل المصنع لا في السحابة: شريحة تعالج 64 بث فيديو!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2280,
+   "slug": "article-2280",
+   "title": "📱 الهند تتراجع: «واتساب» لن يتوقف إن أخرجت شريحة هاتفك!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2279,
+   "slug": "article-2279",
+   "title": "🔐 «ميني ماكس» تكبح نموذجها «إم 4»: صار أقوى في كسر التشفير مما توقعت!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r429-w429-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2278,
    "slug": "article-2278",
