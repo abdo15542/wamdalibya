@@ -1,7 +1,107 @@
 {
- "count": 2348,
- "generated": "2026-12-11T16:47:15.608032Z",
+ "count": 2358,
+ "generated": "2026-12-11T17:03:35.009720Z",
  "articles": [
+  {
+   "id": 2358,
+   "slug": "article-2358",
+   "title": "🎬 «إيديتس» تمنحك 10 غيغابايت مجاناً: واشتراك 200 غيغابايت بخمسة دولارات!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2357,
+   "slug": "article-2357",
+   "title": "🔄 مليون سيارة ببطارية تُبدَّل لا تُشحن: اتفاق صيني ضخم!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2356,
+   "slug": "article-2356",
+   "title": "🔋 بطارية «بي إم دبليو» الجديدة: طاقة أكثر 20% ومدى وشحن أسرع 30%!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2355,
+   "slug": "article-2355",
+   "title": "💡 مشبك عصبي يعمل بالضوء: روبوت صغير يصحح مساره بنفسه!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2354,
+   "slug": "article-2354",
+   "title": "🧠 وكلاء ذكاء يصممون شريحة تشبه الدماغ: فحص كامل في أقل من 3 ساعات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2353,
+   "slug": "article-2353",
+   "title": "🤖 روبوت المصنع يتعلم من مرة واحدة: أخطأ مرتين فقط في 883 خطوة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2352,
+   "slug": "article-2352",
+   "title": "🔋 «فيفو إس 70» ببطارية 8000: إطلاق في 14 ديسمبر وبصمة تعمل بالماء!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2351,
+   "slug": "article-2351",
+   "title": "🔥 «شاومي» تختبر هاتفاً بشريحتين: واحدة للذكاء وحده!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2350,
+   "slug": "article-2350",
+   "title": "👁️ شبكية اصطناعية للروبوتات: ترى وتخزن في شريحة واحدة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2349,
+   "slug": "article-2349",
+   "title": "🤟 تطبيق يترجم لغة الإشارة إلى كلام: الكاميرا تفهم والهاتف ينطق!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r436-w436-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2348,
    "slug": "article-2348",
