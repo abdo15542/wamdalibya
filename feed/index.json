@@ -1,7 +1,107 @@
 {
- "count": 2308,
- "generated": "2026-12-11T15:12:01.539806Z",
+ "count": 2318,
+ "generated": "2026-12-11T15:42:02.148482Z",
  "articles": [
+  {
+   "id": 2318,
+   "slug": "article-2318",
+   "title": "⌚ أنحف ساعة من «هواوي»: 6.9 ملم و27 غراماً فقط!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2317,
+   "slug": "article-2317",
+   "title": "🛒 وكيل التسوق يدفع عنك داخل المحادثة: بموافقتك أولاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2316,
+   "slug": "article-2316",
+   "title": "💾 ذاكرة الذكاء على أقراص رخيصة: التكلفة تنخفض 99%!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2315,
+   "slug": "article-2315",
+   "title": "🎮 نسخة خفيفة من لعبة المعركة الملكية: غيغابايت واحد فقط!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2314,
+   "slug": "article-2314",
+   "title": "📞 فلاتر جديدة لسجل مكالماتك: مزعجة ومفقودة وجهات اتصال!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2313,
+   "slug": "article-2313",
+   "title": "🚨 تحديث طارئ لخوادم «مايكروسوفت»: ثغرة تُستغل الآن!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2312,
+   "slug": "article-2312",
+   "title": "📱 «إنفينيكس هوت 70 برو» بشاشة مكعبة صغيرة وبطارية 6000!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2311,
+   "slug": "article-2311",
+   "title": "🔒 «تشات جي بي تي» قد ينهي محادثتك ويقفل حسابك 24 ساعة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2310,
+   "slug": "article-2310",
+   "title": "🛡️ هجمات ذكاء اصطناعي بلا بشر: تحذير جديد من «كاسبرسكي»!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2309,
+   "slug": "article-2309",
+   "title": "💻 «كوبايلوت» يكتب برنامجاً لاستدعاء أدواته: خطوات كثيرة دفعة واحدة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r432-w432-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2308,
    "slug": "article-2308",
