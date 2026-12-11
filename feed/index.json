@@ -1,7 +1,107 @@
 {
- "count": 2258,
- "generated": "2026-12-11T13:20:47.006525Z",
+ "count": 2268,
+ "generated": "2026-12-11T13:40:19.264655Z",
  "articles": [
+  {
+   "id": 2268,
+   "slug": "article-2268",
+   "title": "🏦 نماذج بنكية أرسلت أرقاماً حساسة لمنصات إعلانية قبل أن تضغط «إرسال»!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2267,
+   "slug": "article-2267",
+   "title": "📱 «سيكو-غي يو آي» من «مايكروسوفت»: ذكاء يتحكم بهاتف «أندرويد» دون إنترنت!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2266,
+   "slug": "article-2266",
+   "title": "💻 «إتش بي» تعزل كل وكيل ذكاء اصطناعي في صندوقه: حواسيب أعمال جديدة لعام 2027!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2265,
+   "slug": "article-2265",
+   "title": "🔐 «سولانا» تجمع 60 شركة ضد الحواسيب الكمية: حماية الأصول بحلول مارس 2027!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2264,
+   "slug": "article-2264",
+   "title": "🛒 وكيل يشتري لك ووكيل يبيع: مبتكر «سيري» يضع قواعد التسوق بالذكاء الاصطناعي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2263,
+   "slug": "article-2263",
+   "title": "🛡️ تحديث «أباتشي» يصلح 14 ثغرة: واحدة حرجة قد تسمح بتنفيذ كود عن بُعد!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2262,
+   "slug": "article-2262",
+   "title": "🚙 أمريكا تقترب من حظر السيارات الصينية المتصلة: مجلس النواب أقرّ القانون!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2261,
+   "slug": "article-2261",
+   "title": "☄️ شهب «الجيمينيد» تبلغ ذروتها ليلة الأحد: 50 شهاباً في الساعة بلا أي أدوات!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2260,
+   "slug": "article-2260",
+   "title": "🚗 ذاكرة «ميكرون» الجديدة للسيارات: أسرع بـ80% وتتجاوز 2 تيرابايت في الثانية!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2259,
+   "slug": "article-2259",
+   "title": "🛰️ «كيبر غالاكسي»: حاسوب فائق في المدار بـ72 معالج رسوميات يعمل بالشمس!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r427-w427-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2258,
    "slug": "article-2258",
