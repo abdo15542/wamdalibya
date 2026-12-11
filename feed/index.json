@@ -1,7 +1,67 @@
 {
- "count": 2114,
- "generated": "2026-12-10T23:15:58.998876Z",
+ "count": 2120,
+ "generated": "2026-12-10T23:52:20.319499Z",
  "articles": [
+  {
+   "id": 2120,
+   "slug": "article-2120",
+   "title": "🔌 «جيميني 4» يصل رسمياً إلى «أوبن كلاو» ووكلاء البرمجة.. ضمن اشتراك «ألترا»!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2119,
+   "slug": "article-2119",
+   "title": "🗄️ «كليك هاوس» تقدّم «بوستغريس» بلا فقدان بيانات.. بنسخة احتياطية واحدة فقط!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2118,
+   "slug": "article-2118",
+   "title": "🐍 «بايثون 3.16» تحذف «بايو» نهائياً: نهاية النسخة النقية من مكتبة الإدخال والإخراج!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2117,
+   "slug": "article-2117",
+   "title": "🎧 «ترانسكرايب ساي 2» من «تيذر»: تفريغ صوتي مفتوح يتفوق على «إنفيديا» في 25 لغة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2116,
+   "slug": "article-2116",
+   "title": "🦀 «نانوكلو»: مساعد ذكاء اصطناعي مفتوح المصدر يعمل دائماً.. ويرد عليك من واتساب!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2115,
+   "slug": "article-2115",
+   "title": "🤖 وكيل «جيميني» يصل إلى كل الشركات.. و«مينيز» مساعدون متخصصون بهوية خاصة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r412-w412-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2114,
    "slug": "article-2114",
