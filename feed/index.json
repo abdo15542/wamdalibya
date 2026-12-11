@@ -1,7 +1,87 @@
 {
- "count": 2140,
- "generated": "2026-12-11T01:16:41.735431Z",
+ "count": 2148,
+ "generated": "2026-12-11T03:30:48.974905Z",
  "articles": [
+  {
+   "id": 2148,
+   "slug": "article-2148",
+   "title": "🤖 «آنت غروب» تدمج فريقي مساعديها «لينغ قوانغ» و«آباو».. رهان واحد على الوكيل الشخصي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2147,
+   "slug": "article-2147",
+   "title": "💬 «واتساب» يفتح الباب لوكلاء ذكاء اصطناعي من خارج الشركة.. لكن محادثاتك معهم بلا تشفير!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2146,
+   "slug": "article-2146",
+   "title": "🍏 بعد شهر من النفاد.. «آيفون ديو» القابل للطي متوفر أخيراً في 99% من متاجر «آبل» الأمريكية!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2145,
+   "slug": "article-2145",
+   "title": "💾 «الدورة الفائقة» للذاكرة تتصدع: أسعار رقائق الهواتف تهبط لأول مرة منذ عامين.. وتريليون دولار يتبخر!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2144,
+   "slug": "article-2144",
+   "title": "🔐 فضيحة «غيت لاب»: كتلة مخفية في كل صفحة تأمر وكلاء الذكاء الاصطناعي.. والمسؤولون لا يستطيعون إيقافها!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2143,
+   "slug": "article-2143",
+   "title": "🏦 البنك المركزي الهندي يضع قواعد للذكاء الاصطناعي في البنوك: مجلس الإدارة مسؤول.. والإنسان يتدخل أولاً!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2142,
+   "slug": "article-2142",
+   "title": "🛡️ دراسة صادمة: 82% من الشركات الكبرى ترى القراصنة أقوى بالذكاء الاصطناعي.. و10% فقط تستعين به للدفاع!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2141,
+   "slug": "article-2141",
+   "title": "📦 «دي إتش إل» تؤكد اختراق بياناتها: حسابان داخليان فقط فتحا الباب للمهاجمين!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r415-w415-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2140,
    "slug": "article-2140",
