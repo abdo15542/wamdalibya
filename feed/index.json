@@ -1,7 +1,107 @@
 {
- "count": 2398,
- "generated": "2026-12-11T18:52:13.353838Z",
+ "count": 2408,
+ "generated": "2026-12-11T19:10:14.557543Z",
  "articles": [
+  {
+   "id": 2408,
+   "slug": "article-2408",
+   "title": "🎮 لعبة محقق عالم مفتوح: 35 مليون تسجيل والتحميل المسبق بدأ!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2407,
+   "slug": "article-2407",
+   "title": "🔋 رغوة خاصة تحمي بطاريات «بي إم دبليو» وتخفف وزنها!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2406,
+   "slug": "article-2406",
+   "title": "💻 ثغرة خادم تطوير تخفي شيفرة خبيثة داخل بيانات بطاريات!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2405,
+   "slug": "article-2405",
+   "title": "🔥 ثغرة تسجيل دخول تعيد تشغيل جدار الحماية مراراً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2404,
+   "slug": "article-2404",
+   "title": "🚨 ثغرتان تُستغلان الآن في «إف 5» وحواجز ذكاء اصطناعي!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2403,
+   "slug": "article-2403",
+   "title": "🛡️ تجاوز دخول في «فورتي مانجر» يُستغل الآن بلا كلمة مرور!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2402,
+   "slug": "article-2402",
+   "title": "📧 ثغرة في بوابة بريد «سيسكو» تمنح المهاجم صلاحيات الجذر!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2401,
+   "slug": "article-2401",
+   "title": "🧠 نموذج مفتوح ينافس أقوى نماذج الاختراق المقيدة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2400,
+   "slug": "article-2400",
+   "title": "🐍 مكتبة بايثون تُنزَّل 238 مليون مرة شهرياً بلا إصلاح لثغراتها!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2399,
+   "slug": "article-2399",
+   "title": "🏛️ هجوم سيبراني يوقف جوازات وهويات دولة كاملة يوماً كاملاً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r441-w441-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2398,
    "slug": "article-2398",
