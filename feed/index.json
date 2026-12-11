@@ -1,7 +1,107 @@
 {
- "count": 2438,
- "generated": "2026-12-11T20:25:03.960929Z",
+ "count": 2448,
+ "generated": "2026-12-11T20:45:32.358556Z",
  "articles": [
+  {
+   "id": 2448,
+   "slug": "article-2448",
+   "title": "🌐 «جيميني» في «كروم» يطبق مهاراتك المحفوظة تلقائياً!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2447,
+   "slug": "article-2447",
+   "title": "🐛 نموذج «جي بي تي-6 سايبر» وجد 81 ثغرة خطيرة في «فايرفوكس»!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2446,
+   "slug": "article-2446",
+   "title": "🕵️ «آلة زمن الوكيل» تعيد تشغيل ما فعله الذكاء خطوة بخطوة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2445,
+   "slug": "article-2445",
+   "title": "📞 مكالمة تنتقل من البرج إلى القمر الصناعي دون أن تنقطع!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2444,
+   "slug": "article-2444",
+   "title": "🎨 «كورا» في «كانفا»: وكيل واحد يبني مشروعك كاملاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2443,
+   "slug": "article-2443",
+   "title": "🛡️ «إتش بي» تحبس كل وكيل ذكاء في صندوق افتراضي خاص!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2442,
+   "slug": "article-2442",
+   "title": "🚀 «أمازون» تحجز أكثر من 70 إطلاقاً على صاروخ لم يطر بعد!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2441,
+   "slug": "article-2441",
+   "title": "📶 ذكاء «إريكسون» يعمل على 60 ألف محطة اتصالات حول العالم!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2440,
+   "slug": "article-2440",
+   "title": "🛰️ أوروبا تبني بديلها الفضائي: اختبارات 2027 وإطلاق 2028!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2439,
+   "slug": "article-2439",
+   "title": "🎨 «فوتوشوب» و«أكروبات» داخل وكيل ذكاء واحد!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r445-w445-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2438,
    "slug": "article-2438",
