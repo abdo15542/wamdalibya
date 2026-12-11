@@ -1,7 +1,107 @@
 {
- "count": 2408,
- "generated": "2026-12-11T19:10:14.557543Z",
+ "count": 2418,
+ "generated": "2026-12-11T19:34:06.796760Z",
  "articles": [
+  {
+   "id": 2418,
+   "slug": "article-2418",
+   "title": "🎬 «كلينغ 4.5» يولّد فيديو 45 ثانية دفعة واحدة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2417,
+   "slug": "article-2417",
+   "title": "📲 الهند تخفف ربط «واتساب» بالشريحة: لا إغلاق مفاجئ!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2416,
+   "slug": "article-2416",
+   "title": "🏗️ مهاجم ينتحل عامل بناء ويستلم أسرار البرمجيات!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2415,
+   "slug": "article-2415",
+   "title": "🚨 12 ثغرة في «نت سكيلر» وبعضها بلا تسجيل دخول!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2414,
+   "slug": "article-2414",
+   "title": "🛡️ 82٪ يرون الذكاء يقوّي المهاجمين و10٪ فقط يدافعون به!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2413,
+   "slug": "article-2413",
+   "title": "🎧 سماعات «موتورولا» المقبلة بكاميرا في كل سماعة!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2412,
+   "slug": "article-2412",
+   "title": "🔥 «كلاودفلير» تفتح محرك ذكاء أسرع بـ44٪ ثم تتركه!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2411,
+   "slug": "article-2411",
+   "title": "⚽ كأس العالم 2030 و2034 على «نتفليكس» بأربعة مليارات!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2410,
+   "slug": "article-2410",
+   "title": "⚡ ثلثا مراكز بيانات تكساس بلا عميل واحد!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2409,
+   "slug": "article-2409",
+   "title": "⚠️ تحذير: هجوم سيبراني كبير كل أسبوع في العام المقبل!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r442-w442-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2408,
    "slug": "article-2408",
