@@ -1,7 +1,107 @@
 {
- "count": 2198,
- "generated": "2026-12-11T07:36:49.951701Z",
+ "count": 2208,
+ "generated": "2026-12-11T11:28:28.610667Z",
  "articles": [
+  {
+   "id": 2208,
+   "slug": "article-2208",
+   "title": "🔋 مصنع رقائق بقيمة 141 مليون دولار: الهند تراهن على كربيد السيليكون!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2207,
+   "slug": "article-2207",
+   "title": "📊 «غرافانا» تطلق نموذجين: واحد يراقب أنظمتك وآخر يحاكم وكلاءك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2206,
+   "slug": "article-2206",
+   "title": "👓 «نظارات شاومي الذكية برو» تصل: كاميرا 50 ميغابكسل ودفع ببصمة العين!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2205,
+   "slug": "article-2205",
+   "title": "🔬 «أوتوسيم» يكتب محاكاة الفيزياء بنفسه: معادلات مكشوفة لا صندوق أسود!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2204,
+   "slug": "article-2204",
+   "title": "🏦 «جيني» يدخل البنوك: ذكاء اصطناعي يجيب من بيانات البنك نفسه لا من خياله!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2203,
+   "slug": "article-2203",
+   "title": "🛒 مؤسس «سيري» يبني وكيل تسوق يفاوض عنك: وكيل للبائع ووكيل للمشتري!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2202,
+   "slug": "article-2202",
+   "title": "⌚ «شاومي واتش 6» تصل: تيتانيوم وتخطيط قلب وبطارية 21 يوماً!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2201,
+   "slug": "article-2201",
+   "title": "🏆 «جي تي إيه 6» تحصد لعبة العام: ثماني جوائز في ليلة واحدة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2200,
+   "slug": "article-2200",
+   "title": "📱 الهند تتراجع خطوة: «واتساب» لن يُقفل فجأة إن غابت شريحتك عن الهاتف!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2199,
+   "slug": "article-2199",
+   "title": "📞 «سامسونغ» تسجّل مكالمات «واتساب» و«تيليغرام»: زر أحمر داخل المكالمة نفسها!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r421-w421-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2198,
    "slug": "article-2198",
