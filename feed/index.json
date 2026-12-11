@@ -1,7 +1,107 @@
 {
- "count": 2238,
- "generated": "2026-12-11T12:39:19.399408Z",
+ "count": 2248,
+ "generated": "2026-12-11T12:59:16.506241Z",
  "articles": [
+  {
+   "id": 2248,
+   "slug": "article-2248",
+   "title": "🏥 «مطابقة» في الإمارات: ذكاء اصطناعي يتحقق من هويتك في فحص الإقامة خلال 90 ثانية!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2247,
+   "slug": "article-2247",
+   "title": "🌊 «بايوشوك» تعود بلعبتين: نسخة جديدة كاملة وجزء رابع قيد التطوير!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2246,
+   "slug": "article-2246",
+   "title": "🤖 روبوتات «هونر» في دبي: خدمة عملاء ومساعدة منزلية وهاتف رائد يصل 21 ديسمبر!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2245,
+   "slug": "article-2245",
+   "title": "🎮 ليدي غاغا تدخل «ذا ويتشر 4»: حاكمة تخفي سراً مرعباً والإصدار في 2028!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2244,
+   "slug": "article-2244",
+   "title": "🖱️ «ديكستر-1»: نموذج صغير مفتوح يحرّك فأرة حاسوبك وهو يشاهد الشاشة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2243,
+   "slug": "article-2243",
+   "title": "🛰️ «بلو أوريجن» تجمع أكثر من 10 مليارات دولار لأول مرة من مستثمرين خارجيين!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2242,
+   "slug": "article-2242",
+   "title": "💡 «لوسيديان» تجمع 44 مليون دولار: وصلات ضوئية أسرع داخل مراكز بيانات الذكاء الاصطناعي!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2241,
+   "slug": "article-2241",
+   "title": "🚀 انهار اندماج «تسلا» و«سبيس إكس»: الخلاف على السعر أوقف أكبر صفقة في التاريخ!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2240,
+   "slug": "article-2240",
+   "title": "🎮 «بلاي غراوند» من «غوغل» يتوسع إلى أكثر من 30 دولة: صف لعبتك بالكلمات والعبها فوراً!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2239,
+   "slug": "article-2239",
+   "title": "🎬 «إيديتس بلس» يصل: 200 غيغابايت سحابية لتحرير الفيديو بـ4.99 دولار شهرياً!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r425-w425-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2238,
    "slug": "article-2238",
