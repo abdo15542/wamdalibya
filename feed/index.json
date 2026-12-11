@@ -1,7 +1,107 @@
 {
- "count": 2130,
- "generated": "2026-12-11T00:34:18.940159Z",
+ "count": 2140,
+ "generated": "2026-12-11T01:16:41.735431Z",
  "articles": [
+  {
+   "id": 2140,
+   "slug": "article-2140",
+   "title": "🔐 اختراق يهزّ البنتاغون: جهة أجنبية تخترق شبكتي «القيادة السيبرانية» الأمريكية!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2139,
+   "slug": "article-2139",
+   "title": "🇨🇳 موجة صينية جديدة: «ميني ماكس إم 4» و«كوين 4» و«لينغ» المجانية تضيّق الفجوة مع أمريكا!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2138,
+   "slug": "article-2138",
+   "title": "🎙️ «مايكروسوفت» تطلق «إم إيه آي ترانسكرايب 2.5»: ساعة صوت إلى نص في 6 ثوانٍ بـ10 سنتات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2137,
+   "slug": "article-2137",
+   "title": "🔥 «ميتا» تخفّض سعر «ميوز إمبر 1.1» بنسبة 30%: وكيل أرخص ومجاني حتى 15 ديسمبر!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2136,
+   "slug": "article-2136",
+   "title": "🌇 «أوبن إيه آي» تُطفئ «جي بي تي-5» و«أو 3» اليوم: 6 نماذج تغادر الواجهة البرمجية نهائياً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2135,
+   "slug": "article-2135",
+   "title": "🏢 «علي بابا» تدمج 4 فرق في وحدة واحدة: ذكاء اصطناعي للمؤسسات بقيادة شاب في الثلاثينيات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2134,
+   "slug": "article-2134",
+   "title": "🧬 «جي بي تي-6.2 أسترا» يحلّل الجزيئات كالخبراء: يرسم البروتينات في ساعات بدل أسابيع!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2133,
+   "slug": "article-2133",
+   "title": "⚖️ قانون أمريكي جديد: مطوّر الذكاء الاصطناعي يدفع ثمن أخطاء وكيله.. «لا ثغرة في القانون»!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2132,
+   "slug": "article-2132",
+   "title": "🛡️ «إنفيديا» تقلب الطاولة: لن تبيع رقائقها بعد اليوم.. بل تؤجّر الأنظمة كاملة وتحتفظ بملكيتها!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2131,
+   "slug": "article-2131",
+   "title": "💰 «إنفيديا» تغلق باب الصين: توقف شحنات «إتش 200» نهائياً ولا تراخيص لخليفتها!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r414-w414-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2130,
    "slug": "article-2130",
