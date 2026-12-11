@@ -1,7 +1,107 @@
 {
- "count": 2188,
- "generated": "2026-12-11T07:20:25.291747Z",
+ "count": 2198,
+ "generated": "2026-12-11T07:36:49.951701Z",
  "articles": [
+  {
+   "id": 2198,
+   "slug": "article-2198",
+   "title": "💻 حاسوب «إتش بي» القادم يكشف موعد معالجات «إيه إم دي» الجديدة: صيف 2027!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2197,
+   "slug": "article-2197",
+   "title": "🎨 «يوتيوب» يعيد أيقوناته القديمة: غيّر شكل التطبيق على هاتفك!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2196,
+   "slug": "article-2196",
+   "title": "🔭 أكثر من ألف متطوع صاروا مؤلفين علميين مع «ناسا»: هوايتك قد تنشر بحثاً!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2195,
+   "slug": "article-2195",
+   "title": "🌐 أكبر أعطال الإنترنت في 2026: ثلاث شركات تجاوزت مليون بلاغ في يوم واحد!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2194,
+   "slug": "article-2194",
+   "title": "📺 «إنستغرام» يصل إلى تلفازك: المقاطع القصيرة على الشاشة الكبيرة!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2193,
+   "slug": "article-2193",
+   "title": "🔋 هاتف ببطارية 10000 وشاشة خلفية تعمل باللمس: «بي 20 باور» يظهر في دبي!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2192,
+   "slug": "article-2192",
+   "title": "📱 تحديث تجريبي جديد لهواتف «بيكسل»: إصلاحات استقرار بلا أي ميزة جديدة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2191,
+   "slug": "article-2191",
+   "title": "🛡️ برنامج تجسس ينجو من التحديثات وإعادة التشغيل: هاتف سياسي اختُرق خمس مرات!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2190,
+   "slug": "article-2190",
+   "title": "📱 «إيتل A300x» يصل: هاتف اقتصادي بشاشة 90 هرتز وبطارية تدوم 41 يوماً انتظاراً!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2189,
+   "slug": "article-2189",
+   "title": "🎬 «يوتيوب» يختار غلاف الفيديو عنك: ثلاث صور مختلفة لثلاثة مشاهدين!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r420-w420-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2188,
    "slug": "article-2188",
