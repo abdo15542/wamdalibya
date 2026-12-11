@@ -1,7 +1,107 @@
 {
- "count": 2168,
- "generated": "2026-12-11T05:08:41.571798Z",
+ "count": 2178,
+ "generated": "2026-12-11T07:05:42.448289Z",
  "articles": [
+  {
+   "id": 2178,
+   "slug": "article-2178",
+   "title": "💸 «سامسونغ» ترفع أسعار هواتفها الاقتصادية: حتى 1500 روبية إضافية!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2177,
+   "slug": "article-2177",
+   "title": "📱 تحديث «أندرويد» لشهر ديسمبر: 21 ثغرة تُصلح، و3 منها خطيرة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2176,
+   "slug": "article-2176",
+   "title": "🏫 حاسوب «غوغل» الكمومي يخرج من مختبرها إلى جامعة: أول صفقة من نوعها!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2175,
+   "slug": "article-2175",
+   "title": "📚 «جيميناي نوت بوك» بعقل جديد: أخطاء مختلقة أقل بنسبة 93%!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2174,
+   "slug": "article-2174",
+   "title": "🎬 «فلوكس 3.1 فيديو»: أعطه صوراً ومقاطع وصوتاً.. فيصنع فيديو متسقاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2173,
+   "slug": "article-2173",
+   "title": "💻 «ماي كود 2.1» من «مايكروسوفت» يعادل الأقوى.. بعُشر التكلفة فقط!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2172,
+   "slug": "article-2172",
+   "title": "🎨 «ميدجيرني 9» يرسم أثناء الكتابة: صورة تتشكل أمامك قبل أن تنتهي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2171,
+   "slug": "article-2171",
+   "title": "🏗️ «إن سكيل» توقف بناء مركز بيانات «أنثروبيك» الضخم.. والتمويل هو السبب!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2170,
+   "slug": "article-2170",
+   "title": "⚛️ «آي بي إم» تراهن على الكموم: 30 مليار دولار سنوياً خلال عقد واحد!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2169,
+   "slug": "article-2169",
+   "title": "🛡️ ثغرة خطيرة في «فورتي مانجر» تُستغل الآن: المهاجم يدخل دون كلمة مرور!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r418-w418-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2168,
    "slug": "article-2168",
