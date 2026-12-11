@@ -1,7 +1,107 @@
 {
- "count": 2148,
- "generated": "2026-12-11T03:30:48.974905Z",
+ "count": 2158,
+ "generated": "2026-12-11T04:24:20.285159Z",
  "articles": [
+  {
+   "id": 2158,
+   "slug": "article-2158",
+   "title": "🐼 «كراود سترايك»: مشغّل واحد وأداة مجانية اخترقا 290 مؤسسة في 60 دولة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2157,
+   "slug": "article-2157",
+   "title": "🛂 «جواز سفر» لكل نسخة من وكيل الذكاء الاصطناعي.. «أمازون» و«هايلاند» تختبران حوكمة جديدة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2156,
+   "slug": "article-2156",
+   "title": "🔌 «غوغل» تضيف 7 تطبيقات جديدة إلى «جيميناي».. و«أبل هيلث» قادمة قريباً!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2155,
+   "slug": "article-2155",
+   "title": "⚖️ تقرير جديد: وكيل الذكاء الاصطناعي لا يُقاس بإجابة جميلة.. بل بإنجاز المهمة كاملة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2154,
+   "slug": "article-2154",
+   "title": "🇨🇳 الصين تضع الذكاء الاصطناعي في قلب خطتها الاقتصادية.. والوظائف أولاً!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2153,
+   "slug": "article-2153",
+   "title": "⚖️ مكتب محاماة أمريكي يطلق «كابيتال كاونسل»: الذكاء الاصطناعي يعمل أولاً.. والمحامي يقود!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2152,
+   "slug": "article-2152",
+   "title": "🎨 «تينسنت» تطلق «هاي 3 دي بولي جين 3.0»: مجسّم ثلاثي الأبعاد جاهز للألعاب في 15 ثانية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2151,
+   "slug": "article-2151",
+   "title": "🤖 «شاومي» تكشف «ميميمو»: ذكاء اصطناعي أقوى بزيادة 0.74% فقط في الحجم!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2150,
+   "slug": "article-2150",
+   "title": "💾 «إس كيه هاينكس» تبني مصنعاً ضخماً في ماليزيا.. خطوة جديدة بعيداً عن الصين!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2149,
+   "slug": "article-2149",
+   "title": "🛡️ «مايكروسوفت» تُصدر إصلاحاً طارئاً لثغرة خطيرة في خوادم الويب.. والقراصنة يستغلونها الآن!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r416-w416-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2148,
    "slug": "article-2148",
