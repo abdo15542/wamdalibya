@@ -1,7 +1,107 @@
 {
- "count": 2208,
- "generated": "2026-12-11T11:28:28.610667Z",
+ "count": 2218,
+ "generated": "2026-12-11T11:56:49.206619Z",
  "articles": [
+  {
+   "id": 2218,
+   "slug": "article-2218",
+   "title": "🍏 «آيفون إير 3» قد لا يأتي أبداً: الهاتف الأنحف يخسر معركة المبيعات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2217,
+   "slug": "article-2217",
+   "title": "📱 «مايكروسوفت» تعلّم نموذجاً صغيراً استخدام هاتفك: ينقر ويكتب ويتنقل بنفسه!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2216,
+   "slug": "article-2216",
+   "title": "💾 قرص «سامسونغ» المغناطيسي يلتصق بظهر هاتفك: 4 تيرابايت وسرعة 4000 ميغابايت!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2215,
+   "slug": "article-2215",
+   "title": "🔐 «أنثروبيك» تمنع «كلود» من كسر التشفير: حتى الباحثين المعتمدين!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2214,
+   "slug": "article-2214",
+   "title": "🛡️ ثغرة في «تيم سيتي» تسرق أسرار بناء البرامج: حدّث قبل 13 ديسمبر!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2213,
+   "slug": "article-2213",
+   "title": "🔍 محرك بحث لا يستخدمه البشر: «إكسا» تجمع 500 مليون دولار بتقييم 7 مليارات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2212,
+   "slug": "article-2212",
+   "title": "🏢 الإمارات تُخضع مراكز البيانات للترخيص: هيئة اتصالات جديدة بصلاحيات أوسع!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2211,
+   "slug": "article-2211",
+   "title": "📦 «أوبن إيه آي» تفتح أول شركة لها داخل الصين: جهاز ذكاء اصطناعي للجيب يُجمَّع هناك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2210,
+   "slug": "article-2210",
+   "title": "🤖 مساعد «إنستينكت» يحصل على تطبيقه الخاص.. و«ميتا» تغلق باب «واتساب» في وجهه!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2209,
+   "slug": "article-2209",
+   "title": "🧠 «كوالكوم» تضيف عقلاً ثانياً لهاتفك: شريحة ذكاء اصطناعي منفصلة في 2027!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r422-w422-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2208,
    "slug": "article-2208",
