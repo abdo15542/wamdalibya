@@ -1,7 +1,107 @@
 {
- "count": 2288,
- "generated": "2026-12-11T14:27:18.390840Z",
+ "count": 2298,
+ "generated": "2026-12-11T14:45:01.179380Z",
  "articles": [
+  {
+   "id": 2298,
+   "slug": "article-2298",
+   "title": "❄️ تبريد مراكز بيانات بلا ماء: آلة واحدة تغني عن خمسة مبردات!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2297,
+   "slug": "article-2297",
+   "title": "⌚ ساعة «غالاكسي» تعمل مع «آيفون» أخيراً: مطور واحد كسر الجدار بالذكاء الاصطناعي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2296,
+   "slug": "article-2296",
+   "title": "🌐 أكبر أعطال 2026: «مايكروسوفت» أولاً بـ3.95 مليون بلاغ في يوم واحد!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2295,
+   "slug": "article-2295",
+   "title": "⌚ «غروك بوت» يصل إلى ساعة «آبل»: اتصل بوكيلك من معصمك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2294,
+   "slug": "article-2294",
+   "title": "🏗️ ثلثا مراكز بيانات الذكاء في تكساس بلا عميل: 286 مشروعاً ينتظر!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2293,
+   "slug": "article-2293",
+   "title": "📞 وكيل «تشات جي بي تي» سيتصل هاتفياً نيابة عنك: وسيعرّف بنفسه كذكاء اصطناعي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2292,
+   "slug": "article-2292",
+   "title": "🛡️ ست ثغرات حرجة في «نت سكيلر»: حدّث الآن قبل أن يستغلها مهاجم!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2291,
+   "slug": "article-2291",
+   "title": "🕵️ ثغرة استُغلت قبل إصلاحها بشهرين: برمجية خبيثة تنجو حتى من تحديث الجهاز!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2290,
+   "slug": "article-2290",
+   "title": "💼 وكيل «ميتا» يتصل بأدوات عملك: تصميم ومحاسبة ودعم في مكان واحد!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2289,
+   "slug": "article-2289",
+   "title": "🛡️ بيل غيتس يحذر: هجوم سيبراني كبير كل أسبوع في العام المقبل!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r430-w430-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2288,
    "slug": "article-2288",
