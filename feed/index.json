@@ -1,7 +1,107 @@
 {
- "count": 2368,
- "generated": "2026-12-11T17:23:30.510823Z",
+ "count": 2378,
+ "generated": "2026-12-11T17:51:49.958089Z",
  "articles": [
+  {
+   "id": 2378,
+   "slug": "article-2378",
+   "title": "🎓 اختراق منصة تعليم صينية: أرقام هواتف وبيانات طلبات سُرقت!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2377,
+   "slug": "article-2377",
+   "title": "🛡️ ثغرة «نيميسيس» تضرب آلاف الخوادم: التحديث وحده قد لا يكفي!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2376,
+   "slug": "article-2376",
+   "title": "🚙 سيارة هجينة تمشي 141 كيلومتراً بالكهرباء وحده: بطارية 32.4 كيلوواط!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2375,
+   "slug": "article-2375",
+   "title": "🔋 بطاريات شاحنات تُشحن في برد 20 تحت الصفر: علامة صينية جديدة!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2374,
+   "slug": "article-2374",
+   "title": "🏛️ إغلاق خوادم مزود واحد يعطّل مدفوعات ولايات أمريكية ورواتبها!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2373,
+   "slug": "article-2373",
+   "title": "🛍️ أدر تطبيق متجرك بمحادثة ذكاء اصطناعي: اطلب التغيير بلغة عادية!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2372,
+   "slug": "article-2372",
+   "title": "🏭 «أوبن إيه آي» تفتح أول شركة لها في الصين: جهازها القادم يُصنع هناك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2371,
+   "slug": "article-2371",
+   "title": "🎨 «نانو بنانا 3» يفكك صورتك إلى طبقات: عدّل عنصراً واحداً واترك الباقي!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2370,
+   "slug": "article-2370",
+   "title": "💧 برمجية خبيثة تستهدف محطات المياه: تتلاعب بوحدات التحكم الصناعية!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2369,
+   "slug": "article-2369",
+   "title": "📱 نظام «آيفون» يعمل داخل هاتف «أندرويد»: تطبيق مجاني بلا كسر حماية!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r438-w438-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2368,
    "slug": "article-2368",
