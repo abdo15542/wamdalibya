@@ -1,7 +1,107 @@
 {
- "count": 2318,
- "generated": "2026-12-11T15:42:02.148482Z",
+ "count": 2328,
+ "generated": "2026-12-11T15:59:28.721176Z",
  "articles": [
+  {
+   "id": 2328,
+   "slug": "article-2328",
+   "title": "🏢 929 مليون دولار لمركز بيانات في سنغافورة: سباق الذكاء يتسع!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2327,
+   "slug": "article-2327",
+   "title": "❄️ أوروبا تعاقب قراصنة الثلاجات: 700 متجر أتلف طعامه!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2326,
+   "slug": "article-2326",
+   "title": "🌙 «ناسا» تجهز نقل قاعدة القمر: عقد 45.8 مليون دولار لفحص مركبات الشحن!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2325,
+   "slug": "article-2325",
+   "title": "👻 برمجية خبيثة تخفي أوامرها في معاملات «إيثيريوم»: وقرأت بحث من كشفها!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2324,
+   "slug": "article-2324",
+   "title": "🏭 قاعدة بيانات بلا كلمة مرور في أنظمة المصانع: ثغرة 9.8 من 10!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2323,
+   "slug": "article-2323",
+   "title": "🔋 «غالاكسي زد فولد 9» أنحف وبطارية أكبر: حتى 5050 مللي أمبير!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2322,
+   "slug": "article-2322",
+   "title": "🛰️ 450 مليون يورو لعيون فضائية فوق أوروبا: أقمار «بيليكان» بكامل طاقتها!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2321,
+   "slug": "article-2321",
+   "title": "🏊 سوار «فيتبيت إير» يقيس نبضك أثناء السباحة: و12 رياضة جديدة!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2320,
+   "slug": "article-2320",
+   "title": "🛒 اشترِ من إعلان «يوتيوب» مباشرة: الدفع دون مغادرة الفيديو!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2319,
+   "slug": "article-2319",
+   "title": "📱 «آيفون ديو» يطوى مليون مرة وشاشته تعمل: ما يعادل 27 عاماً!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r433-w433-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2318,
    "slug": "article-2318",
