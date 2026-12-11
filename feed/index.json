@@ -1,7 +1,107 @@
 {
- "count": 2248,
- "generated": "2026-12-11T12:59:16.506241Z",
+ "count": 2258,
+ "generated": "2026-12-11T13:20:47.006525Z",
  "articles": [
+  {
+   "id": 2258,
+   "slug": "article-2258",
+   "title": "📱 تسريب «إنفينيكس نوت 70 برو»: بطارية 7000 وشاشة 144 هرتز!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2257,
+   "slug": "article-2257",
+   "title": "🍏 أربعة هواتف «برو» في 2027؟ «آبل» قد تقسم «آيفون 20 برو» إلى تصميمين!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2256,
+   "slug": "article-2256",
+   "title": "❄️ مروحة تبريد بلا كابل لهاتفك: «ون بلس» تكشف نظام «ويند غود آرمور»!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2255,
+   "slug": "article-2255",
+   "title": "🏥 «ميدجيمينا 2» من «غوغل»: ذكاء طبي يعمل على هاتفك دون إنترنت!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2254,
+   "slug": "article-2254",
+   "title": "🔥 «دون فاير»: لعبة خيال ملونة تلعبها وحدك أو مع صديقين في 2027!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2253,
+   "slug": "article-2253",
+   "title": "🌌 «تيلز أوف ذا أبيس» تعود من جديد: إعادة صنع كاملة في 2027!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2252,
+   "slug": "article-2252",
+   "title": "🐉 تجربة «مونستر هنتر وايلدز: أسندنس» مجاناً الآن حتى 15 ديسمبر!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2251,
+   "slug": "article-2251",
+   "title": "🦸 «إنجاستس 3» تُعلن أخيراً: سوبرمان الطاغية يعود في 27 أبريل المقبل!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2250,
+   "slug": "article-2250",
+   "title": "⚖️ بعد عشر سنوات: لعبة «إيس أتورني» جديدة كلياً من مبتكر السلسلة نفسه!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2249,
+   "slug": "article-2249",
+   "title": "⌚ «غروك بوت» يصل إلى ساعة «أبل»: اتصل بوكيلك الذكي من معصمك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r426-w426-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2248,
    "slug": "article-2248",
