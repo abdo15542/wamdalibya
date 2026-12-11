@@ -1,7 +1,107 @@
 {
- "count": 2218,
- "generated": "2026-12-11T11:56:49.206619Z",
+ "count": 2228,
+ "generated": "2026-12-11T12:20:05.636197Z",
  "articles": [
+  {
+   "id": 2228,
+   "slug": "article-2228",
+   "title": "📱 تطبيق «الروبية الرقمية»: بنك هندي يطلق عملة مركزه الرقمية!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2227,
+   "slug": "article-2227",
+   "title": "🏦 متجر تطبيقات للبنوك: ذكاء اصطناعي يرى شاشتك ويعمل معك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2226,
+   "slug": "article-2226",
+   "title": "💸 تبرع بألف دولار وصل 60 فقط: خطأ «غيت هاب» استمر عامين!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2225,
+   "slug": "article-2225",
+   "title": "🤖 «لوبستر إيه آي 3»: وكيل ذكاء اصطناعي تتحكم فيه من هاتفك!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2224,
+   "slug": "article-2224",
+   "title": "💶 اليورو الرقمي يقترب: اتفاق أوروبي والدفع دون إنترنت!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2223,
+   "slug": "article-2223",
+   "title": "🔭 خريطة نجوم بالذكاء الاصطناعي: وجّه هاتفك واسأل السماء!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2222,
+   "slug": "article-2222",
+   "title": "🎮 «ديسكورد فينيكس»: التطبيق أعيد بناؤه ليستهلك ذاكرة أقل!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2221,
+   "slug": "article-2221",
+   "title": "💬 تطبيق «بولكادوت» للرسائل: محادثة مشفرة ودفع بلا رقم هاتف!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2220,
+   "slug": "article-2220",
+   "title": "🇦🇪 «ألغولايرز» تنطلق في الإمارات: اسأل حساباتك بالعربية!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2219,
+   "slug": "article-2219",
+   "title": "🕵️ اختراق مكتب التحقيقات الأمريكي: بيانات 100 ألف شخص سُرقت!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r423-w423-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2218,
    "slug": "article-2218",
