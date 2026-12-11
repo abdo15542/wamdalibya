@@ -1,7 +1,107 @@
 {
- "count": 2448,
- "generated": "2026-12-11T20:45:32.358556Z",
+ "count": 2458,
+ "generated": "2026-12-11T21:02:49.534116Z",
  "articles": [
+  {
+   "id": 2458,
+   "slug": "article-2458",
+   "title": "🧬 ذكاء «ألفافولد» يرسم خريطة إشارات الخلية بـ150 مليون توقع!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2457,
+   "slug": "article-2457",
+   "title": "📱 نظام آيفون يعمل كتطبيق داخل أندرويد!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2456,
+   "slug": "article-2456",
+   "title": "🇩🇰 بديل دنماركي لفيسبوك حقق هدف عامين في يومين!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2455,
+   "slug": "article-2455",
+   "title": "🔓 ثغرتا «سامبا» تتيحان سرقة جلسة مشاركة ملفاتك!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2454,
+   "slug": "article-2454",
+   "title": "🗄️ «تروناس 27» يصل بتخزين سحابي مدمج ومشاركة من المتصفح!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2453,
+   "slug": "article-2453",
+   "title": "🐍 ثغرات خطيرة بلا إصلاح في مكتبة يستخدمها الملايين!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2452,
+   "slug": "article-2452",
+   "title": "⚠️ كود ذكاء يجتاز الاختبارات لكنه غير آمن: واحد من كل 17!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2451,
+   "slug": "article-2451",
+   "title": "🕵️ تعليمات خفية للوكلاء داخل صفحات «غيت لاب» دون علمك!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2450,
+   "slug": "article-2450",
+   "title": "⚡ نموذج صغير يفكر بالتوازي: أسرع مرتين وبنفس الجودة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2449,
+   "slug": "article-2449",
+   "title": "🎙️ «جيميني» يفرّغ 8 ساعات صوت دفعة واحدة وبـ93 لغة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r446-w446-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2448,
    "slug": "article-2448",
