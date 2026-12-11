@@ -1,7 +1,107 @@
 {
- "count": 2388,
- "generated": "2026-12-11T18:35:57.116122Z",
+ "count": 2398,
+ "generated": "2026-12-11T18:52:13.353838Z",
  "articles": [
+  {
+   "id": 2398,
+   "slug": "article-2398",
+   "title": "🤖 روبوت بطول 174 سنتيمتراً يُسلَّم لأول عميل صناعي بسعر 130 ألفاً!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2397,
+   "slug": "article-2397",
+   "title": "🤖 صندوق 150 مليون دولار لتسريع الروبوتات البشرية!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2396,
+   "slug": "article-2396",
+   "title": "🤖 روبوت بائع في متاجر الاتصالات: يستقبل ويرشح ويسجل الأعطال!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2395,
+   "slug": "article-2395",
+   "title": "🤖 روبوت يمشي على قدمين ويعمل على خط إنتاج حقيقي!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2394,
+   "slug": "article-2394",
+   "title": "🌐 أكثر من 10 آلاف موقع يفتح نسخة خاصة لوكلاء الذكاء!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2393,
+   "slug": "article-2393",
+   "title": "🏦 شركة «اشتر الآن وادفع لاحقاً» تحصل على بنكها الخاص!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2392,
+   "slug": "article-2392",
+   "title": "🔎 بحث واحد يفهم النص والصورة والصوت والفيديو معاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2391,
+   "slug": "article-2391",
+   "title": "🧠 نموذج قرار يجيب في 100 ملي ثانية ويرى 32 صورة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2390,
+   "slug": "article-2390",
+   "title": "💻 إضافة محرر خبيثة نسخت 4300 مستودع داخلي!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2389,
+   "slug": "article-2389",
+   "title": "✈️ اختراق مزوّد دفع يطال بيانات 500 ألف مسافر!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r440-w440-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2388,
    "slug": "article-2388",
