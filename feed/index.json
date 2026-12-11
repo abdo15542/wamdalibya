@@ -1,7 +1,107 @@
 {
- "count": 2328,
- "generated": "2026-12-11T15:59:28.721176Z",
+ "count": 2338,
+ "generated": "2026-12-11T16:20:41.732289Z",
  "articles": [
+  {
+   "id": 2338,
+   "slug": "article-2338",
+   "title": "🔋 «شاومي 17 تي» ببطارية 6500: تسريب يكشف كاميرات ثلاثية 50 ميغابكسل!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2337,
+   "slug": "article-2337",
+   "title": "🏥 ملاحظات طبية بالذكاء في الإمارات: الطبيب يتكلم والملف يُكتب وحده!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2336,
+   "slug": "article-2336",
+   "title": "🩺 ذكاء يقرأ شريحة الورم: يحدد من تحتاج علاجاً كيميائياً بدقة أكبر!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2335,
+   "slug": "article-2335",
+   "title": "⚔️ «باث أوف إكزايل 2» صارت مجانية للجميع: الإصدار الكامل وصل اليوم!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2334,
+   "slug": "article-2334",
+   "title": "🎮 «سيمبسون» و«سبايرو» و«فورزا» معاً: ليلة إعلانات ألعاب ضخمة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2333,
+   "slug": "article-2333",
+   "title": "🤖 300 ألف بطارية لروبوتات التنظيف: تعمل حتى عند انقطاع الكهرباء!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2332,
+   "slug": "article-2332",
+   "title": "📸 صور هاتفك كما هي أخيراً: «إنستغرام» يقبل أبعاد 3:4 دون قص!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2331,
+   "slug": "article-2331",
+   "title": "📱 هاتف يفتح نفسه بنفسه: «سامسونغ» تدرس مفصلة بمحرك لهواتفها القابلة للطي!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2330,
+   "slug": "article-2330",
+   "title": "🎬 «إنستغرام» يمزج ذوقك مع صديقك: خلاصة ريلز واحدة لكما معاً!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2329,
+   "slug": "article-2329",
+   "title": "🚀 قارب أجّلها يوماً: مهمة التجسس السرية انطلقت أخيراً والمعزّز هبط سالماً!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r434-w434-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2328,
    "slug": "article-2328",
