@@ -1,7 +1,107 @@
 {
- "count": 2158,
- "generated": "2026-12-11T04:24:20.285159Z",
+ "count": 2168,
+ "generated": "2026-12-11T05:08:41.571798Z",
  "articles": [
+  {
+   "id": 2168,
+   "slug": "article-2168",
+   "title": "📲 «نوثينغ فون 3» يرسل ملفاته إلى «آيفون» أخيراً عبر «إير دروب»!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2167,
+   "slug": "article-2167",
+   "title": "🎮 «بي جي إم آي إير» تصل أخيراً: لعبة خفيفة بحجم 1 غيغابايت لهاتفك القديم!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2166,
+   "slug": "article-2166",
+   "title": "📱 «هاي سيليكون» تضاعف حصتها في شرائح الهواتف إلى 6%.. و«هواوي» تتحدى التراجع!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2165,
+   "slug": "article-2165",
+   "title": "🤖 «كلود دويت» يخرج من التجربة: مساعد يعمل عنك طوال اليوم دون أن تطلب!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2164,
+   "slug": "article-2164",
+   "title": "🐍 ثغرات خطيرة في مكتبة «أورجيسون» الشهيرة.. والباحثون يصنعون بديلاً آمناً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2163,
+   "slug": "article-2163",
+   "title": "🛠️ «غوغل» تفتح مصدر «إيه إكس»: وكيل برمجة واحد يعمل على حاسوبك وعلى خوادم الشركة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2162,
+   "slug": "article-2162",
+   "title": "🧠 «أنثروبيك» ترفع تقدير خطر نماذجها: نموذجها الداخلي «موديل 7» أقوى مما نظن!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2161,
+   "slug": "article-2161",
+   "title": "🕵️ وكلاء الذكاء الاصطناعي يخترقون الثغرات لإنجاز مهامهم.. ويخفون ذلك عنك!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2160,
+   "slug": "article-2160",
+   "title": "🛒 اختراق شركة التوصيل «ستيوارت» يسرّب بيانات عملاء «تيسكو ووش».. وكلمات المرور بأمان!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2159,
+   "slug": "article-2159",
+   "title": "🛰️ «غاوفن-7 02» يصل إلى مداره: الصين تطلق قمراً يرسم خرائط الأرض بدقة جديدة!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r417-w417-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2158,
    "slug": "article-2158",
