@@ -1,7 +1,107 @@
 {
- "count": 2378,
- "generated": "2026-12-11T17:51:49.958089Z",
+ "count": 2388,
+ "generated": "2026-12-11T18:35:57.116122Z",
  "articles": [
+  {
+   "id": 2388,
+   "slug": "article-2388",
+   "title": "📱 ذكاء يرى ويسمع على هاتفك دون خادم: «كانانا» الكوري!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2387,
+   "slug": "article-2387",
+   "title": "🇹🇷 تركيا تطلق «بيلغه»: ذكاء بلغتها يعمل على أجهزتها!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2386,
+   "slug": "article-2386",
+   "title": "📶 «هواوي» تطلق لوحياً وسماعات وواي فاي 7 بسرعة 3570!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2385,
+   "slug": "article-2385",
+   "title": "🎨 عدّل صورتك بجملة واحدة على جهازك: «آيديوغرام 4.6» مفتوح!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2384,
+   "slug": "article-2384",
+   "title": "🎙️ «جيميني» ينسخ 8 ساعات صوت دفعة واحدة وبـ93 لغة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2383,
+   "slug": "article-2383",
+   "title": "📱 «بورا إكس ماكس» عالمياً: هاتف قابل للطي بشاشتين عريضتين!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2382,
+   "slug": "article-2382",
+   "title": "🛰️ قمر صيني يرسم خرائط ثلاثية الأبعاد: كاميرا فضائية جديدة!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2381,
+   "slug": "article-2381",
+   "title": "✈️ بيانات جوازات 1.7 مليون مسافر سُرقت من مطار «تشانغي»!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2380,
+   "slug": "article-2380",
+   "title": "⚠️ «أنثروبيك» ترفع تقييم خطر الذكاء: النماذج تطوّر خلفاءها!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2379,
+   "slug": "article-2379",
+   "title": "💬 «ميتا» تطرد مساعد ذكاء منافساً من «واتساب» في 14 ديسمبر!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r439-w439-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2378,
    "slug": "article-2378",
