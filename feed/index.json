@@ -1,7 +1,107 @@
 {
- "count": 2120,
- "generated": "2026-12-10T23:52:20.319499Z",
+ "count": 2130,
+ "generated": "2026-12-11T00:34:18.940159Z",
  "articles": [
+  {
+   "id": 2130,
+   "slug": "article-2130",
+   "title": "🖼️ «غيت هاب» تحوّل مراجعة الكود إلى صور.. «بروجيكشنز» يرسم ما غيّره التعديل بدل سطوره!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2129,
+   "slug": "article-2129",
+   "title": "🎵 «سبوتيفاي» يحرّر الباقة المجانية أخيراً.. شغّل أي أغنية تريدها دون خلط عشوائي!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2128,
+   "slug": "article-2128",
+   "title": "📺 «تيليغرام» يطلق «القصص المباشرة».. ابثّ مباشرة من قصتك وتفاعل مع جمهورك لحظة بلحظة!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2127,
+   "slug": "article-2127",
+   "title": "🚀 «هيرا» الأوروبية تقود نفسها بنفسها في الفضاء العميق.. أول مناورة ذاتية بلا أوامر من الأرض!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2126,
+   "slug": "article-2126",
+   "title": "▶️ اشترِ من إعلان «يوتيوب» مباشرة: «غوغل» تجلب الدفع بـ«غوغل باي» إلى إعلانات الفيديو!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2125,
+   "slug": "article-2125",
+   "title": "🏆 «ميوز» يكتسح أوروبا: التطبيق المجاني الأول في متجر «أبل» في كل دول الاتحاد الـ27!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2124,
+   "slug": "article-2124",
+   "title": "💰 إنفاق مراكز بيانات الذكاء الاصطناعي يقفز 95%: أكبر 4 سحب أمريكية أنفقت 208.7 مليار دولار في ربع واحد!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2123,
+   "slug": "article-2123",
+   "title": "🎨 «أدوبي» تدخل «ميوز»: فوتوشوب ولايتروم وأكروبات يعملون داخل وكيل «ميتا»!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2122,
+   "slug": "article-2122",
+   "title": "📱 «أمازون» تعود إلى جيبك: أجهزة ذكاء اصطناعي محمولة تعمل بـ«أليكسا» تبدأ في 2027!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2121,
+   "slug": "article-2121",
+   "title": "🤖 مهندس في «غوغل» يستقيل علناً بعد 14 عاماً: الشركة كسرت وعدها وسباق الذكاء الاصطناعي «متهوّر»!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r413-w413-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2120,
    "slug": "article-2120",
