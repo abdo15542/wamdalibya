@@ -1,7 +1,107 @@
 {
- "count": 2338,
- "generated": "2026-12-11T16:20:41.732289Z",
+ "count": 2348,
+ "generated": "2026-12-11T16:47:15.608032Z",
  "articles": [
+  {
+   "id": 2348,
+   "slug": "article-2348",
+   "title": "🤖 روبوت يرسم ويلعب الشطرنج بلا تدريب: مهارات جاهزة مفتوحة المصدر!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2347,
+   "slug": "article-2347",
+   "title": "🎬 فيديو يولد أثناء المشاهدة: 24 إطاراً وتعليمات كل 0.7 ثانية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2346,
+   "slug": "article-2346",
+   "title": "🚦 ست ثغرات في أجهزة النقل: ملف تعريف مزوّر يفتح الباب دون كلمة سر!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2345,
+   "slug": "article-2345",
+   "title": "⚽ «تيك توك» منصة كأس العالم للسيدات: أول 10 دقائق من كل مباراة مباشرة!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2344,
+   "slug": "article-2344",
+   "title": "⚡ ذكاء يخفف ازدحام الكهرباء 31%: قرار في أجزاء من الثانية!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2343,
+   "slug": "article-2343",
+   "title": "📺 سبع أيقونات جديدة لـ«يوتيوب»: تلفاز قديم وشعار كلاسيكي على شاشتك!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2342,
+   "slug": "article-2342",
+   "title": "🏦 بنك مركزي يفرض الإنسان على الذكاء: حقك في موظف حقيقي محفوظ!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2341,
+   "slug": "article-2341",
+   "title": "🌕 بدلة قمر أخف بنصف الوزن: رحلات قصيرة قرب مركبة الهبوط في 2028!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2340,
+   "slug": "article-2340",
+   "title": "🛡️ ثلاث ثغرات حرجة في مكتب دعم الشركات: حساب عادي قد يسيطر على الخادم!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2339,
+   "slug": "article-2339",
+   "title": "👓 نظارات «غوغل» الذكية وصلت السوق: كاميرا 12 ميغابكسل وبطارية 9 ساعات!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r435-w435-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2338,
    "slug": "article-2338",
