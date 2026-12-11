@@ -1,7 +1,107 @@
 {
- "count": 2358,
- "generated": "2026-12-11T17:03:35.009720Z",
+ "count": 2368,
+ "generated": "2026-12-11T17:23:30.510823Z",
  "articles": [
+  {
+   "id": 2368,
+   "slug": "article-2368",
+   "title": "🎮 «ويتش فاير» تنهي الوصول المبكر: الإطلاق الكامل في فبراير 2027!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2367,
+   "slug": "article-2367",
+   "title": "🎮 توسعة «سيلك سونغ» تصل اليوم مجاناً: بحر الحزن يفتح أبوابه!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2366,
+   "slug": "article-2366",
+   "title": "⛏️ 765 مليون دولار لليثيوم أستراليا: سباق بطاريات السيارات يشتد!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2365,
+   "slug": "article-2365",
+   "title": "🔋 بطارية صلبة بمدى 1205 كيلومترات: صانع سادس ينضم للسباق!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2364,
+   "slug": "article-2364",
+   "title": "🚗 «فولكس فاغن» تصمم شرائح سياراتها بنفسها: «لامدا 51» تنطلق!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2363,
+   "slug": "article-2363",
+   "title": "📲 «كويك شير» يصل إلى 12 علامة أندرويد: أرسل ملفاتك إلى «آيفون» مباشرة!",
+   "date": "2026-12-11",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2362,
+   "slug": "article-2362",
+   "title": "🧲 يد روبوت تشعر بانزلاق ما تمسكه: تصحح قبضتها في 67 ملي ثانية!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2361,
+   "slug": "article-2361",
+   "title": "🤖 روبوت يتعلم بيديه في أقل من ساعة: نجاح 100% في مهام دقيقة!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2360,
+   "slug": "article-2360",
+   "title": "💄 منصة تجميل كورية تسرب بيانات 1.72 مليون: صور الاستشارات أيضاً!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2359,
+   "slug": "article-2359",
+   "title": "🔓 اختراق «أفانت» يطال نحو 11 مليون شخص: بيانات بنكية بأيدي القراصنة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r437-w437-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2358,
    "slug": "article-2358",
