@@ -1,7 +1,107 @@
 {
- "count": 2418,
- "generated": "2026-12-11T19:34:06.796760Z",
+ "count": 2428,
+ "generated": "2026-12-11T20:01:52.611304Z",
  "articles": [
+  {
+   "id": 2428,
+   "slug": "article-2428",
+   "title": "📱 هاتف «فيفو» ببطارية 8000 مللي أمبير!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2427,
+   "slug": "article-2427",
+   "title": "🏗️ سرقة ملفات سرية من شركة رافعات أمريكية!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2426,
+   "slug": "article-2426",
+   "title": "💥 تفكيك عصابة «كيوس» واعتقال أربعة مشتبهين!",
+   "date": "2026-12-11",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2425,
+   "slug": "article-2425",
+   "title": "🏭 كلمة مرور فارغة تهدد أنظمة الطاقة والمصانع!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2424,
+   "slug": "article-2424",
+   "title": "⚠️ تحديث طارئ لثغرة خوادم «مايكروسوفت» المستغَلة!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2423,
+   "slug": "article-2423",
+   "title": "📦 روبوت توصيل يمشي على الطريق والرصيف معاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2422,
+   "slug": "article-2422",
+   "title": "🛡️ خادم مكشوف يفضح اختراق 238 جدار حماية!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2421,
+   "slug": "article-2421",
+   "title": "🤖 روبوتات توصيل في دبي تحمل 25 كيلوغراماً!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2420,
+   "slug": "article-2420",
+   "title": "🧊 عقوبات أوروبية بعد اختراق ثلاجات 700 متجر!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2419,
+   "slug": "article-2419",
+   "title": "🚀 قمر تجسس سري يدور عكس دوران الأرض!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r443-w443-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2418,
    "slug": "article-2418",
