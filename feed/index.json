@@ -1,7 +1,107 @@
 {
- "count": 2428,
- "generated": "2026-12-11T20:01:52.611304Z",
+ "count": 2438,
+ "generated": "2026-12-11T20:25:03.960929Z",
  "articles": [
+  {
+   "id": 2438,
+   "slug": "article-2438",
+   "title": "🕷️ «بلوم كاسل» يختبئ حتى بعد إعادة تشغيل الجهاز!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2437,
+   "slug": "article-2437",
+   "title": "🌕 صخور القمر ساعة عمرها 3.5 مليار سنة!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2436,
+   "slug": "article-2436",
+   "title": "🛰️ مسبار «إيماب» يرسم حافة فقاعة الشمس المتموجة!",
+   "date": "2026-12-11",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2435,
+   "slug": "article-2435",
+   "title": "🔋 بطارية «سامسونغ» تفوز بجائزة رئاسية: مقاومة أقل بـ30%!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2434,
+   "slug": "article-2434",
+   "title": "🚨 بيع بيانات 11 مليون برتغالي؟ تحقيق رسمي بلا دليل بعد!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2433,
+   "slug": "article-2433",
+   "title": "🔎 نموذج بحث صغير يهزم النماذج العملاقة بنصف الزمن!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2432,
+   "slug": "article-2432",
+   "title": "🤖 روبوت جندي صيني يحيي ويزحف.. لكنه ليس جاهزاً للمعركة!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2431,
+   "slug": "article-2431",
+   "title": "🐧 ثغرات نواة «لينكس» تمنح المهاجم صلاحيات الجذر!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2430,
+   "slug": "article-2430",
+   "title": "🎮 اختراق «فاناتيك» يسرق بيانات أكثر من 305 آلاف مستخدم!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2429,
+   "slug": "article-2429",
+   "title": "🤖 «جي بي تي-6.3 أسترا» يرى الحركة ويسمع الصوت معاً!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r444-w444-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2428,
    "slug": "article-2428",
