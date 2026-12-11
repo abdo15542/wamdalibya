@@ -1,7 +1,107 @@
 {
- "count": 2178,
- "generated": "2026-12-11T07:05:42.448289Z",
+ "count": 2188,
+ "generated": "2026-12-11T07:20:25.291747Z",
  "articles": [
+  {
+   "id": 2188,
+   "slug": "article-2188",
+   "title": "🏠 «هوم فيو 27.3» يصل: «شات جي بي تي» و«كلود» على شاشة منزلك الذكي!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2187,
+   "slug": "article-2187",
+   "title": "📚 «يوتيوب» يفتح قسماً للكتب: قائمتك للقراءة ونوادي الكتب في مكان واحد!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2186,
+   "slug": "article-2186",
+   "title": "🛡️ ثغرة في «موفابل تايب» تُستغل الآن: المهاجم ينفذ أوامره دون تسجيل دخول!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2185,
+   "slug": "article-2185",
+   "title": "🔋 بطاريات الصوديوم تدخل الموانئ: مركبة ذاتية القيادة تعمل 24 ساعة دون توقف!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2184,
+   "slug": "article-2184",
+   "title": "🛡️ رئيسا «جي بي مورغان» و«مايكروسوفت» يحذران: الذكاء الاصطناعي قد يكسر تشفير البنوك!",
+   "date": "2026-12-11",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2183,
+   "slug": "article-2183",
+   "title": "🛡️ رئيس «إنفيديا» يعتذر أمام الكونغرس: رقائقنا حُوّلت إلى الصين فعلاً!",
+   "date": "2026-12-11",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2182,
+   "slug": "article-2182",
+   "title": "📲 «واتساب» يختبر جدولة الحالة: منشورك يخرج بعد 27 يوماً دون إنترنت!",
+   "date": "2026-12-11",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2181,
+   "slug": "article-2181",
+   "title": "☀️ شركة طاقة شمسية تبيع الهواتف بالتقسيط: هاتفك الجديد بـ26 دفعة أسبوعية!",
+   "date": "2026-12-11",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2180,
+   "slug": "article-2180",
+   "title": "🎮 «إير إكس برو» يصل بسعر 179 دولاراً: جهاز ألعاب محمول بقوة هاتف رائد!",
+   "date": "2026-12-11",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2179,
+   "slug": "article-2179",
+   "title": "🤖 «كانانا-2» يرى ويسمع على هاتفك دون خادم: ذكاء صغير يتفوق على الكبار!",
+   "date": "2026-12-11",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r419-w419-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2178,
    "slug": "article-2178",
