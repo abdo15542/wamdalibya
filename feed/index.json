@@ -1,7 +1,107 @@
 {
- "count": 2598,
- "generated": "2026-12-12T05:56:38.297018Z",
+ "count": 2608,
+ "generated": "2026-12-12T06:11:00.362736Z",
  "articles": [
+  {
+   "id": 2608,
+   "slug": "article-2608",
+   "title": "🦾 شريحة «تسلا» الأقوى للروبوت أولاً والسيارات تنتظر!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2607,
+   "slug": "article-2607",
+   "title": "🔋 بطارية 10,000 في جسم نحيف وشاشة لمس على ظهر الهاتف!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2606,
+   "slug": "article-2606",
+   "title": "🤖 الروبوتات ستلتهم ذاكرة العالم: طلب يتضاعف عشرين مرة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2605,
+   "slug": "article-2605",
+   "title": "👁️ «موتورولا» تضيف عين «مايكروسوفت» إلى هواتفها!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2604,
+   "slug": "article-2604",
+   "title": "🍎 «أبل» تبني وكيلاً يتحكم بتطبيقاتك ويتصفح ويبرمج عنك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2603,
+   "slug": "article-2603",
+   "title": "✨ نموذج مفتوح بمليون رمز سياق يعمل على مكتبك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2602,
+   "slug": "article-2602",
+   "title": "⭐ «غوغل» تجعل مصادرك المفضلة تتصدر نتائج البحث!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2601,
+   "slug": "article-2601",
+   "title": "🪞 وجه ثانٍ لحسابك: «إنستغرام» يختبر شبكة صور خاصة بأصدقائك المقربين!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2600,
+   "slug": "article-2600",
+   "title": "🎛️ «إنستغرام» يدعك تعدّل خوارزمية الريلز بنفسك!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2599,
+   "slug": "article-2599",
+   "title": "🌌 «ميتا» تفكر في جهاز يشبه الهاتف حول مساعدها الذكي!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r461-w461-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2598,
    "slug": "article-2598",
@@ -35,10 +135,10 @@
   {
    "id": 2595,
    "slug": "article-2595",
-   "title": "💸 نموذج برمجة يعادل الكبار بعُشر التكلفة!",
+   "title": "🌐 زر تثبيت تطبيق الويب يخرج من القائمة أخيراً!",
    "date": "2026-12-12",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r460-w460-07.jpg",
    "fb_url": ""
   },
