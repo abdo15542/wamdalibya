@@ -1,7 +1,107 @@
 {
- "count": 2947,
- "generated": "2026-12-12T19:15:01.629540Z",
+ "count": 2957,
+ "generated": "2026-12-12T19:38:48.165447Z",
  "articles": [
+  {
+   "id": 2957,
+   "slug": "article-2957",
+   "title": "🚗 قيادة «تسلا» المساعدة تتجه إلى أربع دول في أمريكا الجنوبية!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2956,
+   "slug": "article-2956",
+   "title": "🚕 سيارة كهربائية للأجرة بسعر مستهدف 6.5 لاك روبية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2955,
+   "slug": "article-2955",
+   "title": "🔋 مادة خفية في كل بطارية: توسع أكبر بـ35 بالمئة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2954,
+   "slug": "article-2954",
+   "title": "🦾 عرض واحد يكفي: روبوت مصنع يتعلم التجميع في نصف يوم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2953,
+   "slug": "article-2953",
+   "title": "🤖 روبوت يتعلم من شيفرة يكتبها الذكاء لا من شبكة عصبية فقط!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2952,
+   "slug": "article-2952",
+   "title": "🗺️ 100 مليون دولار لخريطة ما قبل الشيفرة في الشركات العملاقة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2951,
+   "slug": "article-2951",
+   "title": "👀 ذكاء يراقب كيف تعمل شركتك ليجد ما يجب أتمتته!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2950,
+   "slug": "article-2950",
+   "title": "🏭 41 مليون دولار لبرمجيات تبنيها المحادثة لا المبرمجون!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2949,
+   "slug": "article-2949",
+   "title": "🇸🇦 ذكاء سيادي سعودي: بياناتك تبقى داخل المملكة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2948,
+   "slug": "article-2948",
+   "title": "🪪 هوية رقمية لسبعة عشر مليوناً ونصف: اتفاق بقيمة 100 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r496-w496-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2947,
    "slug": "article-2947",
