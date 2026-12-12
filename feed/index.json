@@ -1,7 +1,107 @@
 {
- "count": 2847,
- "generated": "2026-12-12T15:20:20.179183Z",
+ "count": 2857,
+ "generated": "2026-12-12T15:40:19.641837Z",
  "articles": [
+  {
+   "id": 2857,
+   "slug": "article-2857",
+   "title": "🌾 وجبات خفيفة بالدخن تصل 6 ملايين مستهلك!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2856,
+   "slug": "article-2856",
+   "title": "✈️ مساعد سفر بالذكاء داخل واتساب فقط!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2855,
+   "slug": "article-2855",
+   "title": "🍵 شاي بالفواكه والزهور يجمع تمويلاً تأسيسياً!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2854,
+   "slug": "article-2854",
+   "title": "🚕 تطبيق مشاوير بلا عمولة يجمع 3 ملايين دولار!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2853,
+   "slug": "article-2853",
+   "title": "📞 هاتف يتصل بلا شبكة ولا واي فاي!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2852,
+   "slug": "article-2852",
+   "title": "📱 هاتفان رخيصان ببطارية 7000 وذكاء يتكلم 60 لغة!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2851,
+   "slug": "article-2851",
+   "title": "🩺 50 مليون دولار لعيادات عائلية تصل 450 مدينة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2850,
+   "slug": "article-2850",
+   "title": "🏦 100 مليون دولار لبنك يبنيه الذكاء من الأساس!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2849,
+   "slug": "article-2849",
+   "title": "💳 100 مليون دولار ثانية لشركة مدفوعات وقروض!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2848,
+   "slug": "article-2848",
+   "title": "🔋 أنابيب كربون من الميثان تصنع بطاريات محلية!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r486-w486-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2847,
    "slug": "article-2847",
