@@ -1,7 +1,107 @@
 {
- "count": 2668,
- "generated": "2026-12-12T08:03:49.624602Z",
+ "count": 2678,
+ "generated": "2026-12-12T08:18:04.008193Z",
  "articles": [
+  {
+   "id": 2678,
+   "slug": "article-2678",
+   "title": "🏰 ابنِ آلات الحصار مع أصدقائك دون أن تنفجر!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2677,
+   "slug": "article-2677",
+   "title": "❄️ تبريد مراكز البيانات يجمع 320 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2676,
+   "slug": "article-2676",
+   "title": "✈️ اختراق يطال شركتي طيران إضافيتين!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2675,
+   "slug": "article-2675",
+   "title": "⏳ لعبة عادت بعد عشر سنوات من الصمت!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2674,
+   "slug": "article-2674",
+   "title": "🃏 مغنٍّ مشهور يصنع لعبة بطاقات غربية!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2673,
+   "slug": "article-2673",
+   "title": "👹 مبتكر «رزدنت إيفل» يعود بلعبة رعب شيطانية!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2672,
+   "slug": "article-2672",
+   "title": "🏹 لعبة جديدة لبطل «سيد الخواتم» الرامي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2671,
+   "slug": "article-2671",
+   "title": "🤖 روبوتات عملاقة تعود بلعب جماعي مشترك!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2670,
+   "slug": "article-2670",
+   "title": "🎮 هاتف ألعاب بمروحة تبريد تنفصل عنه!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2669,
+   "slug": "article-2669",
+   "title": "🏛️ لعبة غامضة داخل نصب تذكاري من الأحلام!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r468-w468-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2668,
    "slug": "article-2668",
@@ -45,10 +145,10 @@
   {
    "id": 2664,
    "slug": "article-2664",
-   "title": "🛡️ تسريب بيانات رواتب في شركة محاسبة كبرى!",
+   "title": "⭐ منشورات «ثريدز» لخمسين صديقاً فقط!",
    "date": "2026-12-12",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-06.jpg",
    "fb_url": ""
   },
