@@ -1,7 +1,107 @@
 {
- "count": 2827,
- "generated": "2026-12-12T12:59:14.700583Z",
+ "count": 2837,
+ "generated": "2026-12-12T13:39:53.132994Z",
  "articles": [
+  {
+   "id": 2837,
+   "slug": "article-2837",
+   "title": "⏪ أداة تعيد وكيل الذكاء إلى ما قبل الخطأ!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2836,
+   "slug": "article-2836",
+   "title": "🧠 ذكاء يقيم داخل شركتك ولا يغادر جدرانها!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2835,
+   "slug": "article-2835",
+   "title": "🐼 أداة تتبع خطوات وكيل الذكاء وتقيّم أداءه!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2834,
+   "slug": "article-2834",
+   "title": "📣 وكلاء ذكاء يديرون تسويق شركتك بمراجعة بشرية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2833,
+   "slug": "article-2833",
+   "title": "✏️ محرر تصميم مجاني يفتح ملفات «فيغما» ويعمل دون إنترنت!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2832,
+   "slug": "article-2832",
+   "title": "🔓 تسريب بيانات 570 ألف عميل وبينها رموز دخول المباني!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2831,
+   "slug": "article-2831",
+   "title": "📱 85 ثغرة في أندرويد 17: تحقق من تاريخ التحديث!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2830,
+   "slug": "article-2830",
+   "title": "🗄️ منصة بيانات واحدة للبشر ووكلاء الذكاء معاً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2829,
+   "slug": "article-2829",
+   "title": "🚨 مليون يورو لكشف مواقع الاحتيال قبل تحويل المال!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2828,
+   "slug": "article-2828",
+   "title": "🧪 تجارب فاشلة تتحول إلى وقود لذكاء العلوم بـ12.5 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r484-w484-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2827,
    "slug": "article-2827",
