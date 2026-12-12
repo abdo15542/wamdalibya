@@ -1,7 +1,107 @@
 {
- "count": 2528,
- "generated": "2026-12-12T04:07:17.273183Z",
+ "count": 2538,
+ "generated": "2026-12-12T04:20:53.033479Z",
  "articles": [
+  {
+   "id": 2538,
+   "slug": "article-2538",
+   "title": "🌐 هل يرى الوكيل صفحة الويب فعلاً؟ اختبار ألف موقع!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2537,
+   "slug": "article-2537",
+   "title": "🔐 وكيل يفتش تشفير شبكتك من الداخل!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2536,
+   "slug": "article-2536",
+   "title": "⛏️ وكيل برمجة يعمل وأنت نائم على حاسوب صغير!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2535,
+   "slug": "article-2535",
+   "title": "📚 قارئ كتب بحجم الهاتف يصل قبل موعده!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2534,
+   "slug": "article-2534",
+   "title": "⚖️ نموذج يقرر ولا يتكلم: إجابات في 100 ميلي ثانية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2533,
+   "slug": "article-2533",
+   "title": "🛡️ قواعد أمنية جديدة للذكاء الذي يتنبأ!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2532,
+   "slug": "article-2532",
+   "title": "🖥️ ضمان تشغيل مراكز الذكاء بنسبة 99.9 بالمئة!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2531,
+   "slug": "article-2531",
+   "title": "📱 ميزة تشغيل حاسوبك من هاتفك تتوقف نهائياً!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2530,
+   "slug": "article-2530",
+   "title": "🚆 ذكاء يحرس القطارات وشبكات الكهرباء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2529,
+   "slug": "article-2529",
+   "title": "🔧 وكلاء ذكاء ينقلون 127 مشروعاً إلى بطاقات منافسة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r454-w454-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2528,
    "slug": "article-2528",
