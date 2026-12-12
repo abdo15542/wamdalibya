@@ -1,7 +1,107 @@
 {
- "count": 2488,
- "generated": "2026-12-12T03:07:55.661706Z",
+ "count": 2498,
+ "generated": "2026-12-12T03:23:08.604397Z",
  "articles": [
+  {
+   "id": 2498,
+   "slug": "article-2498",
+   "title": "📱 تحديث تجريبي لهواتف «بيكسل» رغم إغلاق البرنامج!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2497,
+   "slug": "article-2497",
+   "title": "💾 نسخ قرصك دون لمس الأصل!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2496,
+   "slug": "article-2496",
+   "title": "🛡️ شبكة خاصة تحجب الإعلانات والتصيّد!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2495,
+   "slug": "article-2495",
+   "title": "⌨️ طرفية «تماكس» تصلح انهياراتها!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2494,
+   "slug": "article-2494",
+   "title": "🗂️ تطبيقات «كيدي» تتحدث: ملفات بأعمدة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2493,
+   "slug": "article-2493",
+   "title": "📊 لوحة مراقبة تتراجع عن أخطائك!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2492,
+   "slug": "article-2492",
+   "title": "📡 نظام راوترك يوقف دعم النسخ القديمة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2491,
+   "slug": "article-2491",
+   "title": "🌙 سطح مكتب لينكس جديد يولد في 2027!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2490,
+   "slug": "article-2490",
+   "title": "🏥 ذكاء طبي يعمل على هاتفك دون إنترنت!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2489,
+   "slug": "article-2489",
+   "title": "🛡️ صفقة بـ1.7 مليار لحماية وكلاء الذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r450-w450-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2488,
    "slug": "article-2488",
