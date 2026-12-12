@@ -1,7 +1,107 @@
 {
- "count": 2787,
- "generated": "2026-12-12T11:28:53.926491Z",
+ "count": 2797,
+ "generated": "2026-12-12T11:45:34.210556Z",
  "articles": [
+  {
+   "id": 2797,
+   "slug": "article-2797",
+   "title": "💻 منصة برمجة تربط شكاوى الزبائن بمراجعة الشيفرة!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2796,
+   "slug": "article-2796",
+   "title": "🦾 126 مليون دولار لتعليم الروبوتات من حركة البشر!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2795,
+   "slug": "article-2795",
+   "title": "🤖 نموذج ذكاء جديد يرى الحركة ويسمع الصوت معاً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2794,
+   "slug": "article-2794",
+   "title": "🔍 9 ملايين دولار لظهور علامتك في إجابات الذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2793,
+   "slug": "article-2793",
+   "title": "🏢 41 مليون دولار لبرمجيات شركات يبنيها الذكاء بالمحادثة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2792,
+   "slug": "article-2792",
+   "title": "✈️ اختراق معالج دفع يسرق بيانات 575 ألف مسافر!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2791,
+   "slug": "article-2791",
+   "title": "🧾 اختراق يطال سجلات رواتب موظفي شركة محاسبة عملاقة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2790,
+   "slug": "article-2790",
+   "title": "📦 حسابا موظفين يفتحان ملفات «دي إتش إل» الداخلية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2789,
+   "slug": "article-2789",
+   "title": "💍 خاتم ذكي يشتري خدمة طبيب بالذكاء بـ625 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2788,
+   "slug": "article-2788",
+   "title": "🧠 مليون شريحة ذكاء من «هواوي» في عام واحد!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2787,
    "slug": "article-2787",
