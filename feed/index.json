@@ -1,7 +1,107 @@
 {
- "count": 2688,
- "generated": "2026-12-12T08:33:05.146006Z",
+ "count": 2698,
+ "generated": "2026-12-12T08:47:57.082046Z",
  "articles": [
+  {
+   "id": 2698,
+   "slug": "article-2698",
+   "title": "🚀 نسخة تجريبية للعبة فضاء قبل إطلاقها!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2697,
+   "slug": "article-2697",
+   "title": "🏺 «لارا كروفت» تعود إلى أتلانتس في فبراير!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2696,
+   "slug": "article-2696",
+   "title": "🪓 زوجة «كريتوس» تقاتل في عالم الآلهة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2695,
+   "slug": "article-2695",
+   "title": "⚔️ خاتمة ثلاثية «فاينل فانتسي 7» في 8 أبريل!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2694,
+   "slug": "article-2694",
+   "title": "🌾 ثلاثة أطفال يخفون سراً كبيراً عن قريتهم!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2693,
+   "slug": "article-2693",
+   "title": "🕵️ شخص واحد وأداة مجانية ضد 290 منظمة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2692,
+   "slug": "article-2692",
+   "title": "🎙️ ثلاث ثوانٍ من صوتك تكفي لتقليدك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2691,
+   "slug": "article-2691",
+   "title": "⚖️ أوروبا: قرار فصلك يجب أن يتخذه إنسان!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2690,
+   "slug": "article-2690",
+   "title": "🛑 محادثتك قد تتوقف 24 ساعة بسبب العنف!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2689,
+   "slug": "article-2689",
+   "title": "🏦 «تشات جي بي تي» يدخل البنوك ببيانات مالية جاهزة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r470-w470-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2688,
    "slug": "article-2688",
