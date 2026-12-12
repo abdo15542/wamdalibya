@@ -1,7 +1,107 @@
 {
- "count": 2508,
- "generated": "2026-12-12T03:38:16.921904Z",
+ "count": 2518,
+ "generated": "2026-12-12T03:52:38.385307Z",
  "articles": [
+  {
+   "id": 2518,
+   "slug": "article-2518",
+   "title": "🛡️ أكثر من 450 ألف دولار لذكاء يصطاد الثغرات!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2517,
+   "slug": "article-2517",
+   "title": "🔭 مرصد عملاق يسمع إشارات أخفت من الكون!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2516,
+   "slug": "article-2516",
+   "title": "🎮 ذكاء يضغط خامات الألعاب إلى جزء من 18!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2515,
+   "slug": "article-2515",
+   "title": "🌐 محرك متصفح مفتوح صار يفتح مستندات غوغل!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2514,
+   "slug": "article-2514",
+   "title": "🍷 برامج ويندوز على لينكس تقترب من إصدارها الكبير!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2513,
+   "slug": "article-2513",
+   "title": "🎵 كلمات الأغنية بجانب أزرار التشغيل أخيراً!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2512,
+   "slug": "article-2512",
+   "title": "🎬 تطبيق تحرير فيديو يبيعك مساحة وذكاء أكثر!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2511,
+   "slug": "article-2511",
+   "title": "🚗 شاشة سيارتك تتجدد والخرائط تملأها كاملة!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2510,
+   "slug": "article-2510",
+   "title": "🎧 علبة سماعات تسجّل اجتماعك وتحوّله إلى ملخص!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2509,
+   "slug": "article-2509",
+   "title": "🔦 هاتف صلب ببطارية عملاقة ومصباح تخييم مدمج!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r452-w452-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2508,
    "slug": "article-2508",
