@@ -1,7 +1,107 @@
 {
- "count": 2678,
- "generated": "2026-12-12T08:18:04.008193Z",
+ "count": 2688,
+ "generated": "2026-12-12T08:33:05.146006Z",
  "articles": [
+  {
+   "id": 2688,
+   "slug": "article-2688",
+   "title": "🐲 توسعة وحوش عملاقة ونسخة تجريبية مفتوحة الآن!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2687,
+   "slug": "article-2687",
+   "title": "🗝️ بطل «كينغدوم هارتس» يدخل مدينة الحيوانات!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2686,
+   "slug": "article-2686",
+   "title": "🧟 صيد الزومبي الجماعي يعود في 2027!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2685,
+   "slug": "article-2685",
+   "title": "🎮 جزء جديد للعبة التعاون الأشهر بين اثنين!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2684,
+   "slug": "article-2684",
+   "title": "🎡 صانعو «سي أوف ستارز» ينتقلون إلى ثلاثي الأبعاد!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2683,
+   "slug": "article-2683",
+   "title": "🧩 لعبة ألغاز ملوّنة من صانعي لعبة اللغات!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2682,
+   "slug": "article-2682",
+   "title": "💊 اختراق يكشف أدوية المرضى واستشاراتهم!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2681,
+   "slug": "article-2681",
+   "title": "🌍 لعبة حضارات تحاكي غضب الطبيعة الأم!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2680,
+   "slug": "article-2680",
+   "title": "📱 هاتف قابل للطي بلا تجعيدة وسط الشاشة!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2679,
+   "slug": "article-2679",
+   "title": "🔐 ذكاء اصطناعي يجد ثغرة في تشفير الإنترنت!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r469-w469-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2678,
    "slug": "article-2678",
