@@ -1,7 +1,107 @@
 {
- "count": 2578,
- "generated": "2026-12-12T05:22:27.460360Z",
+ "count": 2588,
+ "generated": "2026-12-12T05:37:17.763172Z",
  "articles": [
+  {
+   "id": 2588,
+   "slug": "article-2588",
+   "title": "🎙️ تفريغ صوتي لثماني ساعات و93 لغة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2587,
+   "slug": "article-2587",
+   "title": "💻 لغة عمرها عقود تخسر تصويتاً لأول مرة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2586,
+   "slug": "article-2586",
+   "title": "🗄️ 4300 مستودع داخلي نُسخ في اختراق واحد!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2585,
+   "slug": "article-2585",
+   "title": "📱 برنامج تجسس ينجو من إعادة التشغيل والتحديث!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2584,
+   "slug": "article-2584",
+   "title": "🎨 ملف واحد يرسم ويتحرك ويتكلم بالشيفرة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2583,
+   "slug": "article-2583",
+   "title": "🧮 مكتبة علّمت جيلاً كاملاً تدخل وضع الصيانة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2582,
+   "slug": "article-2582",
+   "title": "💬 تطبيق محادثة يُعاد بناؤه ليأكل ذاكرة أقل!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2581,
+   "slug": "article-2581",
+   "title": "🔑 329 مفتاح ذكاء اصطناعي سُرق من نصوص صريحة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2580,
+   "slug": "article-2580",
+   "title": "✈️ بيانات نصف مليون مسافر تُسرّب من مزوّد دفع!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2579,
+   "slug": "article-2579",
+   "title": "🏭 عامل بناء مزيف يسرق أسرار برنامجك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r459-w459-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2578,
    "slug": "article-2578",
@@ -65,10 +165,10 @@
   {
    "id": 2572,
    "slug": "article-2572",
-   "title": "🤖 وكيل ذكاء يبدأ عملك قبل أن تطلب!",
+   "title": "🕵️ شركة تنصح العالم بالأمن وتُخترق سجلات رواتبها!",
    "date": "2026-12-12",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-04.jpg",
    "fb_url": ""
   },
