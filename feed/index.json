@@ -1,7 +1,107 @@
 {
- "count": 2608,
- "generated": "2026-12-12T06:11:00.362736Z",
+ "count": 2618,
+ "generated": "2026-12-12T06:25:33.391477Z",
  "articles": [
+  {
+   "id": 2618,
+   "slug": "article-2618",
+   "title": "🛡️ ست ثغرات في خادم مواقع شهير: حدّث الآن!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2617,
+   "slug": "article-2617",
+   "title": "🎸 لعبة إيقاع تعيد غيتارك البلاستيكي القديم للحياة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2616,
+   "slug": "article-2616",
+   "title": "🧠 وكيل ذكاء يتذكر قراراتك وله حسابه الخاص!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2615,
+   "slug": "article-2615",
+   "title": "🎙️ تطبيق يسجّل اجتماعاتك ويملي في أي برنامج!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2614,
+   "slug": "article-2614",
+   "title": "📦 اختراق يكشف بيانات 5.3 مليون شخص!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2613,
+   "slug": "article-2613",
+   "title": "⛏️ حفّار روبوتي بلا مقصورة سائق يحفر وحده!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2612,
+   "slug": "article-2612",
+   "title": "🛠️ منصة واحدة تجمع وكلاء البرمجة وتراجع شيفرتهم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2611,
+   "slug": "article-2611",
+   "title": "💬 مساعد «ميتا» الذكي يدخل محادثات «مسنجر»!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2610,
+   "slug": "article-2610",
+   "title": "🔍 تتحدث مع البحث فيعرض لك الإجابة على الشاشة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2609,
+   "slug": "article-2609",
+   "title": "🪟 «جيميني» يقسم شاشة هاتفك العادي نصفين!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r462-w462-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2608,
    "slug": "article-2608",
