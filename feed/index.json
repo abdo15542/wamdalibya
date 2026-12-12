@@ -1,7 +1,107 @@
 {
- "count": 2737,
- "generated": "2026-12-12T10:07:57.693714Z",
+ "count": 2747,
+ "generated": "2026-12-12T10:21:46.913956Z",
  "articles": [
+  {
+   "id": 2747,
+   "slug": "article-2747",
+   "title": "🧠 منحة لبناء مصنع رقائق شرائح الدماغ في تكساس!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2746,
+   "slug": "article-2746",
+   "title": "📉 «سامسونغ» تخفض إنتاج هواتفها 26 مليوناً في 2027!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2745,
+   "slug": "article-2745",
+   "title": "🎧 سماعات «سامسونغ» بمشبك تبحث عن مختبرين!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2744,
+   "slug": "article-2744",
+   "title": "💻 تحديث طارئ ثالث يصلح مكالمات «بلوتوث» في «ويندوز 11»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2743,
+   "slug": "article-2743",
+   "title": "🧹 روبوت منزلي بذراعين يرتّب أغراضك المبعثرة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2742,
+   "slug": "article-2742",
+   "title": "🤖 روبوتات بشرية تدخل مصانع سنغافورة الثقيلة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2741,
+   "slug": "article-2741",
+   "title": "🕰️ «آيفون» يتحول إلى ساعة مكتب أجمل في تحديثه المقبل!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2740,
+   "slug": "article-2740",
+   "title": "🛡️ اختراق يطال تطبيق تعليم أطفال وبيانات أهاليهم!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2739,
+   "slug": "article-2739",
+   "title": "📱 «جيميناي» يقسم الشاشة على الهواتف العادية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2738,
+   "slug": "article-2738",
+   "title": "📞 تطبيق مجاني يكشف المتصل المزعج على «آيفون»!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r475-w475-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2737,
    "slug": "article-2737",
