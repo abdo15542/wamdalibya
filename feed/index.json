@@ -1,7 +1,107 @@
 {
- "count": 2558,
- "generated": "2026-12-12T04:53:13.034707Z",
+ "count": 2568,
+ "generated": "2026-12-12T05:07:50.346865Z",
  "articles": [
+  {
+   "id": 2568,
+   "slug": "article-2568",
+   "title": "📱 أندرويد بلا غوغل يتحدث من جديد!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2567,
+   "slug": "article-2567",
+   "title": "🤖 نموذج خام بلا فرامل أمان!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2566,
+   "slug": "article-2566",
+   "title": "🛍️ اختراق متجر يكشف تواريخ ميلاد عملائه!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2565,
+   "slug": "article-2565",
+   "title": "🧠 قبعة تقرأ إشارات دماغك محلياً!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2564,
+   "slug": "article-2564",
+   "title": "🛡️ نموذج صغير يصطاد بياناتك الشخصية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2563,
+   "slug": "article-2563",
+   "title": "🏅 نموذج مفتوح يحصد ميدالية رياضيات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2562,
+   "slug": "article-2562",
+   "title": "🚗 ذكاء قيادة جاهز يركب على سيارتك!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2561,
+   "slug": "article-2561",
+   "title": "🪙 منصة معاقبة تغيّر اسمها خامس مرة!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2560,
+   "slug": "article-2560",
+   "title": "🏦 إضافة متصفح تبدّل مستلم تحويلك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2559,
+   "slug": "article-2559",
+   "title": "🔑 رقائق الذكاء للإيجار لا للبيع!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r457-w457-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2558,
    "slug": "article-2558",
