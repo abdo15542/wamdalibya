@@ -1,7 +1,107 @@
 {
- "count": 2747,
- "generated": "2026-12-12T10:21:46.913956Z",
+ "count": 2757,
+ "generated": "2026-12-12T10:37:01.810624Z",
  "articles": [
+  {
+   "id": 2757,
+   "slug": "article-2757",
+   "title": "🔐 ثغرة في محفظة باردة تهدد عملات أصحابها!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2756,
+   "slug": "article-2756",
+   "title": "🔐 عملة خصوصية تختبر توقيعاً يقاوم حواسيب الكم!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2755,
+   "slug": "article-2755",
+   "title": "🛸 سرب مسيّرات يقوده مشغّل واحد ينجح في أول مهمة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2754,
+   "slug": "article-2754",
+   "title": "🤖 ستة نماذج ذكاء تختفي من واجهة «أوبن إيه آي»!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2753,
+   "slug": "article-2753",
+   "title": "🛡️ فدية تضرب مورّد صندوق معاشات يخدم 430 ألف شخص!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2752,
+   "slug": "article-2752",
+   "title": "📷 «إنستغرام» يميّز الصورة الحقيقية من المصنوعة بالذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2751,
+   "slug": "article-2751",
+   "title": "🔋 أمريكا تحقق في البطاريات المستوردة تمهيداً لرسوم أعلى!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2750,
+   "slug": "article-2750",
+   "title": "🔋 عشرة مصانع بطاريات تعود للعمل بعد هجوم سيبراني!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2749,
+   "slug": "article-2749",
+   "title": "🚀 صاروخ روسي يضع أقماراً عسكرية في مدارها!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2748,
+   "slug": "article-2748",
+   "title": "📸 «واتساب» يرسل صورك بجودتها الأصلية دون ضغط!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r476-w476-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2747,
    "slug": "article-2747",
