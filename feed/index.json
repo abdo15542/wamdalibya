@@ -1,7 +1,107 @@
 {
- "count": 2548,
- "generated": "2026-12-12T04:36:26.060144Z",
+ "count": 2558,
+ "generated": "2026-12-12T04:53:13.034707Z",
  "articles": [
+  {
+   "id": 2558,
+   "slug": "article-2558",
+   "title": "💻 حاسوب يعزل وكلاء الذكاء في صناديق!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2557,
+   "slug": "article-2557",
+   "title": "🛰️ قمر صيني يرسم الأرض بثلاثة أبعاد!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2556,
+   "slug": "article-2556",
+   "title": "🛡️ شهادة مزيفة تتجاوز تسجيل الدخول!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2555,
+   "slug": "article-2555",
+   "title": "🔐 صلاحية قراءة تكشف مفاتيح الخادم!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2554,
+   "slug": "article-2554",
+   "title": "⚡ سوق ذكاء اصطناعي لقطاع الكهرباء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2553,
+   "slug": "article-2553",
+   "title": "🦞 وكيل مكتبي يرافقك على الهاتف!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2552,
+   "slug": "article-2552",
+   "title": "💻 اشتراكك يعمل داخل أدوات برمجة خارجية!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2551,
+   "slug": "article-2551",
+   "title": "📞 وكيل ذكاء يتصل هاتفياً نيابة عنك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2550,
+   "slug": "article-2550",
+   "title": "💬 واتساب يغلق الباب أمام مساعد منافس!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2549,
+   "slug": "article-2549",
+   "title": "🤝 ثلاث اتفاقيات لباكستان مع «هواوي»!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r456-w456-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2548,
    "slug": "article-2548",
