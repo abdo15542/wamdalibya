@@ -1,7 +1,107 @@
 {
- "count": 2807,
- "generated": "2026-12-12T12:27:23.589597Z",
+ "count": 2817,
+ "generated": "2026-12-12T12:40:20.057020Z",
  "articles": [
+  {
+   "id": 2817,
+   "slug": "article-2817",
+   "title": "⌚ ساعتك الذكية تقرر مكملاتك الغذائية قبل 12 ساعة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2816,
+   "slug": "article-2816",
+   "title": "📈 منصة ثروات هندية تجمع 5.4 ملايين دولار لأدوات ذكية!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2815,
+   "slug": "article-2815",
+   "title": "📸 كاميرتان بدقة 200 ميغابكسل وشاشة بسطوع 12000 شمعة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2814,
+   "slug": "article-2814",
+   "title": "🌐 «دروبال 12» يصل بكود أقل 61% ودعم حتى 2030!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2813,
+   "slug": "article-2813",
+   "title": "🛡️ 40.7 مليون دولار لذكاء ينجز أوراق التأمين عن الوسطاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2812,
+   "slug": "article-2812",
+   "title": "💊 24 مليون دولار لعلاج الإدمان عبر الهاتف من البيت!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2811,
+   "slug": "article-2811",
+   "title": "🔋 هاتف ببطارية 14000 ملي أمبير وشاشة 7 بوصات!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2810,
+   "slug": "article-2810",
+   "title": "🪙 3 ملايين دولار لعوائد مشفرة بدرجات مخاطرة مختلفة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2809,
+   "slug": "article-2809",
+   "title": "🧠 300 مليون دولار لشركة تبني وكلاء ذكاء للشركات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2808,
+   "slug": "article-2808",
+   "title": "📊 ذكاء يراقب مشاريع شركتك وينبّهك قبل اجتماع نهاية الشهر!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r482-w482-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2807,
    "slug": "article-2807",
@@ -165,7 +265,7 @@
   {
    "id": 2791,
    "slug": "article-2791",
-   "title": "🚛 شاحنات يابانية بلا سائق تجمع 5.9 مليار ين!",
+   "title": "🚗 سيارة بلا سائق أقل إصابة للآخرين بعشرين مرة!",
    "date": "2026-12-12",
    "category": "science",
    "category_name": "العلوم والابتكار",
@@ -175,7 +275,7 @@
   {
    "id": 2790,
    "slug": "article-2790",
-   "title": "🩺 تفتيت حصوات الكلى بلا تخدير ولا جراحة!",
+   "title": "🥚 بيض الدجاج يتحول إلى مصنع أدوية بـ25 مليون دولار!",
    "date": "2026-12-12",
    "category": "science",
    "category_name": "العلوم والابتكار",
