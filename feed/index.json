@@ -1,7 +1,107 @@
 {
- "count": 2937,
- "generated": "2026-12-12T18:44:40.321173Z",
+ "count": 2947,
+ "generated": "2026-12-12T19:15:01.629540Z",
  "articles": [
+  {
+   "id": 2947,
+   "slug": "article-2947",
+   "title": "🏍️ من 50 دراجة في مرآب إلى شركة بمليار و200 مليون!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2946,
+   "slug": "article-2946",
+   "title": "🔥 ذكاء سيادي يكشف الحرائق: من 26 إلى 88.4 بالمئة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2945,
+   "slug": "article-2945",
+   "title": "🎥 ذكاء يقرأ أسئلة ندوتك ويعرف من سيشتري!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2944,
+   "slug": "article-2944",
+   "title": "🏠 ذكاء يوزع زيارات الرعاية المنزلية كتطبيق توصيل!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2943,
+   "slug": "article-2943",
+   "title": "📶 ثغرة تجعل كلمة مرور واي فاي بلا قيمة في موجهات شهيرة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2942,
+   "slug": "article-2942",
+   "title": "💡 برنامج إضاءة ذاكرة يتحول إلى باب خلفي في حاسوبك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2941,
+   "slug": "article-2941",
+   "title": "🧾 اختراق يطال بيانات رواتب موظفي «ديلويت» في أمريكا!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2940,
+   "slug": "article-2940",
+   "title": "⚛️ 50 كرور روبية لحاسوب كمومي من 25 كيوبتاً نحو 1000!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2939,
+   "slug": "article-2939",
+   "title": "🎮 اختراق يكشف من يقف خلف شخصيات اللاعبين!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2938,
+   "slug": "article-2938",
+   "title": "🛃 جمارك أبوظبي تطلق نظاماً ذكياً يقرأ المستندات ويقرر أسرع!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r495-w495-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2937,
    "slug": "article-2937",
