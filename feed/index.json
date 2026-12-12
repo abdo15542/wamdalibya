@@ -1,7 +1,107 @@
 {
- "count": 2897,
- "generated": "2026-12-12T17:08:48.480691Z",
+ "count": 2907,
+ "generated": "2026-12-12T17:31:47.079215Z",
  "articles": [
+  {
+   "id": 2907,
+   "slug": "article-2907",
+   "title": "☢️ حادث سيبراني يغلق بريد وكالة الطاقة الذرية البريطانية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2906,
+   "slug": "article-2906",
+   "title": "🎮 هاتف ألعاب ببطارية تقارب 10,000 ومروحة منفصلة!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2905,
+   "slug": "article-2905",
+   "title": "🔊 جهاز «أوبن إيه آي» السري يتأجل إلى 2027!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2904,
+   "slug": "article-2904",
+   "title": "📉 «أوبن إيه آي» تخطئ أهدافها وتصر على الطرح!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2903,
+   "slug": "article-2903",
+   "title": "🔋 بطارية بيتك تكسبك 2100 دولار وتصبح ملكك!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2902,
+   "slug": "article-2902",
+   "title": "💻 مليون شريحة ذكاء وإيرادات قياسية لـ«هواوي»!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2901,
+   "slug": "article-2901",
+   "title": "💻 نموذج صغير يتخذ قرارات وكيل البرمجة الصغيرة!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2900,
+   "slug": "article-2900",
+   "title": "🎨 55 نموذج صور وفيديو في استوديو واحد!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2899,
+   "slug": "article-2899",
+   "title": "📱 ثغرة «آيفون» منشورة ولا إصلاح لها بعد!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2898,
+   "slug": "article-2898",
+   "title": "🧠 30 مليون دولار لفهم ما تعلمه الذكاء عن العالم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2897,
    "slug": "article-2897",
