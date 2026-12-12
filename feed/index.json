@@ -1,7 +1,97 @@
 {
- "count": 2708,
- "generated": "2026-12-12T09:02:23.631532Z",
+ "count": 2717,
+ "generated": "2026-12-12T09:18:17.555844Z",
  "articles": [
+  {
+   "id": 2717,
+   "slug": "article-2717",
+   "title": "🛍️ مول كامل تديره روبوتات مختلفة في دبي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2716,
+   "slug": "article-2716",
+   "title": "🛡️ ثغرة في أداة المطوّرين تُستغل الآن: حدّث فوراً!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2715,
+   "slug": "article-2715",
+   "title": "🦿 روبوت يمشي على قدمين داخل خط إنتاج حقيقي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2714,
+   "slug": "article-2714",
+   "title": "🏭 روبوتات تايوانية تدخل غرف الرقائق النظيفة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2713,
+   "slug": "article-2713",
+   "title": "🔋 بطارية صلبة تعيش 5900 دورة شحن!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2712,
+   "slug": "article-2712",
+   "title": "🛰️ مركبة فحصت حطاماً فضائياً وعادت تحترق!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2711,
+   "slug": "article-2711",
+   "title": "🚁 درون زراعي يحمل 87 كيلوغراماً ويرشّ!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2710,
+   "slug": "article-2710",
+   "title": "🏋️ روبوت ينقل طنين في ساعتين دون خطأ!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2709,
+   "slug": "article-2709",
+   "title": "🤖 موظف روبوت يستقبلك في متجر الاتصالات!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r472-w472-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2708,
    "slug": "article-2708",
