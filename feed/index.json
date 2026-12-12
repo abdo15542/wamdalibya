@@ -1,7 +1,107 @@
 {
- "count": 2628,
- "generated": "2026-12-12T06:58:52.188816Z",
+ "count": 2638,
+ "generated": "2026-12-12T07:12:36.408111Z",
  "articles": [
+  {
+   "id": 2638,
+   "slug": "article-2638",
+   "title": "🥊 «إنحستس 3» تعود بعد نحو عشر سنوات!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2637,
+   "slug": "article-2637",
+   "title": "🌐 أكبر انقطاعات الإنترنت في 2026: ثلاث شركات فوق المليون!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2636,
+   "slug": "article-2636",
+   "title": "💸 «موتورولا» ترفع أسعار هواتفها حتى 6,000 روبية!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2635,
+   "slug": "article-2635",
+   "title": "🎵 150 مليون مشترك في «يوتيوب بريميوم» و«ميوزك»!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2634,
+   "slug": "article-2634",
+   "title": "📺 دردشة خاصة داخل «يوتيوب» تعود بعد ست سنوات!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2633,
+   "slug": "article-2633",
+   "title": "💬 العضو الجديد في مجموعتك يقرأ ما فاته!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2632,
+   "slug": "article-2632",
+   "title": "📱 أسعار «ريلمي 17» في الهند تتسرب قبل الإطلاق!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2631,
+   "slug": "article-2631",
+   "title": "📧 «جيميل» يرتعش على اللوحيات والقابلة للطي!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2630,
+   "slug": "article-2630",
+   "title": "🎮 هاتف ألعاب بشاشة 144 هرتز وأزرار كتف!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2629,
+   "slug": "article-2629",
+   "title": "🔋 هاتف ببطارية 9,100 وشحن سريع 100 واط!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r464-w464-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2628,
    "slug": "article-2628",
