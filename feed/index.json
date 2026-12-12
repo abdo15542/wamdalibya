@@ -1,7 +1,107 @@
 {
- "count": 2767,
- "generated": "2026-12-12T10:52:20.714603Z",
+ "count": 2777,
+ "generated": "2026-12-12T11:11:38.607018Z",
  "articles": [
+  {
+   "id": 2777,
+   "slug": "article-2777",
+   "title": "🤖 روبوت توصيل بلا رسوم على الزبون!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2776,
+   "slug": "article-2776",
+   "title": "🛡️ 370 مليون دولار لدفاع سيبراني يصلح نفسه!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2775,
+   "slug": "article-2775",
+   "title": "🥔 158 مليون يورو لتحويل مخلفات البطاطس إلى كيمياء!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2774,
+   "slug": "article-2774",
+   "title": "💊 90 مليون دولار لدواء يقوّي زرع الخلايا ضد اللوكيميا!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2773,
+   "slug": "article-2773",
+   "title": "🔋 6 ملايين يورو لمصانع بطاريات على مقاسك!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2772,
+   "slug": "article-2772",
+   "title": "⚡ 20 مليون دولار لأراضٍ مشحونة بالكهرباء في لندن!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2771,
+   "slug": "article-2771",
+   "title": "🎙️ 6 ملايين دولار لصوت ذكاء تملكه شركتك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2770,
+   "slug": "article-2770",
+   "title": "🎭 حماية لعبة صمدت ست سنوات ونصف ثم سقطت!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2769,
+   "slug": "article-2769",
+   "title": "🎮 لعبة مستحيلة تشتت وكلاء هجوم الذكاء الاصطناعي!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2768,
+   "slug": "article-2768",
+   "title": "🔐 بصمتك بدل كلمة المرور لشراء التطبيقات!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r478-w478-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2767,
    "slug": "article-2767",
