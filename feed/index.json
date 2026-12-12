@@ -1,7 +1,107 @@
 {
- "count": 2777,
- "generated": "2026-12-12T11:11:38.607018Z",
+ "count": 2787,
+ "generated": "2026-12-12T11:28:53.926491Z",
  "articles": [
+  {
+   "id": 2787,
+   "slug": "article-2787",
+   "title": "🌍 29 مليون دولار لتطبيقات ذكاء تتوسع في الخليج!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2786,
+   "slug": "article-2786",
+   "title": "✈️ اختراق حسابات شركة طيران يكشف البريد وبصمات كلمات المرور!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2785,
+   "slug": "article-2785",
+   "title": "🛍️ اختراق متجر يكشف تواريخ الميلاد وسجل المشتريات!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2784,
+   "slug": "article-2784",
+   "title": "🧪 12.5 مليون دولار لتعليم الذكاء من التجارب الفاشلة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2783,
+   "slug": "article-2783",
+   "title": "🦄 أول شركة تقنية دفاعية مليارية في الهند تصنع المسيّرات!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2782,
+   "slug": "article-2782",
+   "title": "🏦 30 مليون دولار لتقنية بنوك الشركات تتجه إلى الشرق الأوسط!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2781,
+   "slug": "article-2781",
+   "title": "🔦 ملف ينتقل من شاشة إلى كاميرا بلا أي شبكة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2780,
+   "slug": "article-2780",
+   "title": "📶 1700 روبوت توصيل على شبكة الجيل الخامس المتقدم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2779,
+   "slug": "article-2779",
+   "title": "🏭 روبوت يحمّل شاحنة في خمس دقائق بدل 45!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2778,
+   "slug": "article-2778",
+   "title": "🔐 اختراق منصة إعلانات ينسخ كلمات المرور المشفرة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r479-w479-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2777,
    "slug": "article-2777",
