@@ -1,7 +1,107 @@
 {
- "count": 2568,
- "generated": "2026-12-12T05:07:50.346865Z",
+ "count": 2578,
+ "generated": "2026-12-12T05:22:27.460360Z",
  "articles": [
+  {
+   "id": 2578,
+   "slug": "article-2578",
+   "title": "💳 اشتراك واحد يفتح نماذج كثيرة للمبرمجين!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2577,
+   "slug": "article-2577",
+   "title": "🇹🇷 نماذج ذكاء تركية تعمل على جهازك لا سحابتك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2576,
+   "slug": "article-2576",
+   "title": "🛒 كلمات مرور زبائن تُنسخ من منصة بيع!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2575,
+   "slug": "article-2575",
+   "title": "🧠 مركز بيانات يعمل بخلايا دماغية حية!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2574,
+   "slug": "article-2574",
+   "title": "🪪 مشروع قانون: سجّل هويتك قبل تنزيل النموذج!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2573,
+   "slug": "article-2573",
+   "title": "🏷️ كاشف واحد يقرأ العلامة المائية وسجل المنشأ!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2572,
+   "slug": "article-2572",
+   "title": "🤖 وكيل ذكاء يبدأ عملك قبل أن تطلب!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2571,
+   "slug": "article-2571",
+   "title": "🔐 نموذج صيني يُضعف نفسه خوفاً من قوته!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2570,
+   "slug": "article-2570",
+   "title": "🚪 ثغرتان مستغلتان في بوابات الدخول عن بُعد!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2569,
+   "slug": "article-2569",
+   "title": "🔋 شيفرة خبيثة تختبئ داخل بيانات بطارية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r458-w458-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2568,
    "slug": "article-2568",
