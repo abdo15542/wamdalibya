@@ -1,7 +1,107 @@
 {
- "count": 2927,
- "generated": "2026-12-12T18:19:02.900383Z",
+ "count": 2937,
+ "generated": "2026-12-12T18:44:40.321173Z",
  "articles": [
+  {
+   "id": 2937,
+   "slug": "article-2937",
+   "title": "🧠 شريحة على سطح الدماغ تعيد الكلام: 265 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2936,
+   "slug": "article-2936",
+   "title": "🧪 1000 صندوق سحابي يختبر نموذجاً في يوم واحد!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2935,
+   "slug": "article-2935",
+   "title": "🧬 8000 طفرة سرطان مخفية ظهرت أخيراً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2934,
+   "slug": "article-2934",
+   "title": "🐦 ذكاء يختار للخبير ما يراجعه: من 217 ساعة إلى 10!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2933,
+   "slug": "article-2933",
+   "title": "🤖 صور قليلة تجعل محاكاة الروبوت تبدو حقيقية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2932,
+   "slug": "article-2932",
+   "title": "🪙 عملة دولارية تدفع لك وقتاً على نماذج الذكاء كل أسبوع!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2931,
+   "slug": "article-2931",
+   "title": "🧬 117 مليون دولار لهدف سرطاني مختبئ في الجينوم المظلم!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2930,
+   "slug": "article-2930",
+   "title": "🚗 40 مليون يورو لوكلاء ذكاء يبيعون السيارات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2929,
+   "slug": "article-2929",
+   "title": "⚡ مصنعك يبيع الكهرباء للشبكة: 8 ملايين لمنصة ذكية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2928,
+   "slug": "article-2928",
+   "title": "⚛️ كيوبت يصحح خطأه بنفسه: 64 مليون دولار وهدف 2030!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r494-w494-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2927,
    "slug": "article-2927",
