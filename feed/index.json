@@ -1,7 +1,107 @@
 {
- "count": 2837,
- "generated": "2026-12-12T13:39:53.132994Z",
+ "count": 2847,
+ "generated": "2026-12-12T15:20:20.179183Z",
  "articles": [
+  {
+   "id": 2847,
+   "slug": "article-2847",
+   "title": "🍩 13.5 مليون دولار لتوسيع مطابخ سحابية ودونات!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2846,
+   "slug": "article-2846",
+   "title": "⚡ بطارية سائلة تعيش 25 عاماً وتخزّن 12 ساعة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2845,
+   "slug": "article-2845",
+   "title": "📈 8 ملايين دولار لمنصة استثمار تخاطب جيل الشباب!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2844,
+   "slug": "article-2844",
+   "title": "🔬 بلازما باردة وذكاء يكشفان عيوب المواد أثناء الصنع!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2843,
+   "slug": "article-2843",
+   "title": "🥦 6.2 مليون دولار لمنصة تنقل الخضار من المزارع إلى المتجر!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2842,
+   "slug": "article-2842",
+   "title": "🔋 6 ملايين يورو لآلات تصنع خلايا بطاريات حسب الطلب!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2841,
+   "slug": "article-2841",
+   "title": "🔥 بطارية حرارة تخزّن هدر المصنع وتعيده بخاراً!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2840,
+   "slug": "article-2840",
+   "title": "☀️ 10 ملايين دولار لمصنع محوّلات شمسية بقدرة 4 غيغاواط!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2839,
+   "slug": "article-2839",
+   "title": "🎒 6.5 مليون دولار لعلامة أطفال بدأت بعلبة طعام!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2838,
+   "slug": "article-2838",
+   "title": "🪑 27 مليون دولار لمنتجات راحة تعالج ألم الجلوس والمشي!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r485-w485-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2837,
    "slug": "article-2837",
