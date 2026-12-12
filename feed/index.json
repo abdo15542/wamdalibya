@@ -1,7 +1,107 @@
 {
- "count": 2538,
- "generated": "2026-12-12T04:20:53.033479Z",
+ "count": 2548,
+ "generated": "2026-12-12T04:36:26.060144Z",
  "articles": [
+  {
+   "id": 2548,
+   "slug": "article-2548",
+   "title": "🧰 وكيل يبحث عن أدواته بدل حملها كلها!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2547,
+   "slug": "article-2547",
+   "title": "🐍 إعدادات سكربتك داخل ملفه نفسه!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2546,
+   "slug": "article-2546",
+   "title": "🗄️ قاعدة بيانات تنتقل دون فقدان أي معلومة!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2545,
+   "slug": "article-2545",
+   "title": "🐙 هوية منفصلة لكل حساب في عملك!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2544,
+   "slug": "article-2544",
+   "title": "🕵️ تطبيق فحص شبكة يخفي برمجية تجسس!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2543,
+   "slug": "article-2543",
+   "title": "🛡️ حماية لصفحات الويب داخل التطبيقات!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2542,
+   "slug": "article-2542",
+   "title": "🎁 سهم ذكاء لكل طفل: هدية بمليارين!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2541,
+   "slug": "article-2541",
+   "title": "🔑 141 عالم تشفير يطالبون بفتح النماذج!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2540,
+   "slug": "article-2540",
+   "title": "💻 وكيل برمجة يشاركك الطرفية أخيراً!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2539,
+   "slug": "article-2539",
+   "title": "📦 أرشيف يحفظ نماذج الذكاء من الاختفاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r455-w455-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2538,
    "slug": "article-2538",
