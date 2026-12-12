@@ -1,7 +1,107 @@
 {
- "count": 2648,
- "generated": "2026-12-12T07:30:19.270564Z",
+ "count": 2658,
+ "generated": "2026-12-12T07:45:04.376287Z",
  "articles": [
+  {
+   "id": 2658,
+   "slug": "article-2658",
+   "title": "🛡️ «مايكروسوفت» تطالب بفحص إلزامي للذكاء!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2657,
+   "slug": "article-2657",
+   "title": "🏥 نموذج طبي مفتوح يعمل داخل المستشفى!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2656,
+   "slug": "article-2656",
+   "title": "☀️ صاروخ صغير يعاير عيون «ناسا» على الشمس!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2655,
+   "slug": "article-2655",
+   "title": "🔓 4,300 مستودع داخلي سُرق من «غيتهاب»!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2654,
+   "slug": "article-2654",
+   "title": "🌌 فرسان الجمهورية يعودون بعد 23 عاماً!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2653,
+   "slug": "article-2653",
+   "title": "⌚ ساعة تيتانيوم تدوم سبعة أيام!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2652,
+   "slug": "article-2652",
+   "title": "📱 «شاومي 18» يبيع في 4 ساعات أكثر من سلفه في 28!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2651,
+   "slug": "article-2651",
+   "title": "💼 مساعد مالي يقرأ شاشتك قبل أن تسأل!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2650,
+   "slug": "article-2650",
+   "title": "🎙️ تفريغ صوتي لثماني ساعات دفعة واحدة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2649,
+   "slug": "article-2649",
+   "title": "⚖️ محامٍ يعود إلى المحكمة بعد عشر سنوات!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2648,
    "slug": "article-2648",
