@@ -1,7 +1,107 @@
 {
- "count": 2658,
- "generated": "2026-12-12T07:45:04.376287Z",
+ "count": 2668,
+ "generated": "2026-12-12T08:03:49.624602Z",
  "articles": [
+  {
+   "id": 2668,
+   "slug": "article-2668",
+   "title": "🩺 حجز موعد الطبيب من داخل «تشات جي بي تي»!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2667,
+   "slug": "article-2667",
+   "title": "🌐 اسم نطاق موقعك من داخل محادثة ذكية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2666,
+   "slug": "article-2666",
+   "title": "🤖 روبوتات مصانع بصفقة من تسعة أرقام!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2665,
+   "slug": "article-2665",
+   "title": "🚨 «واتساب» يوقف المحادثات المشبوهة قبل ردك!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2664,
+   "slug": "article-2664",
+   "title": "🛡️ تسريب بيانات رواتب في شركة محاسبة كبرى!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2663,
+   "slug": "article-2663",
+   "title": "📦 اختراق حسابي موظفين في شركة شحن عملاقة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2662,
+   "slug": "article-2662",
+   "title": "⌚ مكالمة صوتية مع وكيلك الذكي من معصمك!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2661,
+   "slug": "article-2661",
+   "title": "🔥 شريحة ذكاء اصطناعي منفصلة داخل الهاتف!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2660,
+   "slug": "article-2660",
+   "title": "🎮 جهاز ألعاب محمول بسعر 179 دولاراً!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2659,
+   "slug": "article-2659",
+   "title": "📱 هاتف قابل للطي عريض يصل إلى الإمارات!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r467-w467-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2658,
    "slug": "article-2658",
@@ -35,10 +135,10 @@
   {
    "id": 2655,
    "slug": "article-2655",
-   "title": "🔓 4,300 مستودع داخلي سُرق من «غيتهاب»!",
+   "title": "📈 «أنثروبيك» تدخل مؤشر «ناسداك 100» في 21 ديسمبر!",
    "date": "2026-12-12",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r466-w466-07.jpg",
    "fb_url": ""
   },
@@ -85,7 +185,7 @@
   {
    "id": 2650,
    "slug": "article-2650",
-   "title": "🎙️ تفريغ صوتي لثماني ساعات دفعة واحدة!",
+   "title": "♟️ وكيل ذكاء يهزم خبير أمن في معركة سيطرة!",
    "date": "2026-12-12",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
