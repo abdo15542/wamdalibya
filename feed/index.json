@@ -1,7 +1,107 @@
 {
- "count": 2618,
- "generated": "2026-12-12T06:25:33.391477Z",
+ "count": 2628,
+ "generated": "2026-12-12T06:42:58.990994Z",
  "articles": [
+  {
+   "id": 2628,
+   "slug": "article-2628",
+   "title": "⚡ ذكاء يعيد توجيه كهرباء الشبكات في أجزاء من الثانية!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2627,
+   "slug": "article-2627",
+   "title": "🎧 أول جهاز من «أوبن إيه آي» يتأجل إلى 2027!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2626,
+   "slug": "article-2626",
+   "title": "🛑 ولاية تستعد لإطفاء الذكاء الاصطناعي عند الطوارئ!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2625,
+   "slug": "article-2625",
+   "title": "💻 أنحف لوحي «ويندوز» تجاري بشاشة «أوليد»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2624,
+   "slug": "article-2624",
+   "title": "📲 هاتف اقتصادي بنظام «أندرويد 17 غو»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2623,
+   "slug": "article-2623",
+   "title": "🎮 هاتف ألعاب بشاشة 165 هرتز وشريحة خاصة!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2622,
+   "slug": "article-2622",
+   "title": "📊 معظم الناس جرّبوا الذكاء الاصطناعي وقليل يستعمله يومياً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2621,
+   "slug": "article-2621",
+   "title": "🚀 رائد «شاومي» يعود إلى الهند بعد ثلاث سنوات!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2620,
+   "slug": "article-2620",
+   "title": "🎓 لوحي للطلاب بشاشة كبيرة وبطارية 11,000!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2619,
+   "slug": "article-2619",
+   "title": "📱 هاتف فاخر ببطارية 7,000 وشحن لاسلكي سريع!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2618,
    "slug": "article-2618",
