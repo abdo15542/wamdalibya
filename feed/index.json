@@ -1,7 +1,107 @@
 {
- "count": 2967,
- "generated": "2026-12-12T20:06:54.726581Z",
+ "count": 2977,
+ "generated": "2026-12-12T23:32:24.361357Z",
  "articles": [
+  {
+   "id": 2977,
+   "slug": "article-2977",
+   "title": "🏢 145 مليون دولار لمركزي بيانات في القاهرة!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2976,
+   "slug": "article-2976",
+   "title": "🌾 عقود تمويل لشركات زراعية تقنية في الجزائر!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2975,
+   "slug": "article-2975",
+   "title": "⚛️ 320 مليون يورو لصندوق يراهن على الكم والروبوتات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2974,
+   "slug": "article-2974",
+   "title": "👓 78 مليون دولار لتقنية تعرف أين تنظر عيناك!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2973,
+   "slug": "article-2973",
+   "title": "⚡ ثغرة «فيت» تستغل فعلياً: خادم التطوير المكشوف في خطر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2972,
+   "slug": "article-2972",
+   "title": "🛡️ 35 مليون دولار لحارس يقف بين الوكيل وبيانات شركتك!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2971,
+   "slug": "article-2971",
+   "title": "🔥 ثغرتان خطيرتان بلا تسجيل دخول في أجهزة «فورتينت»: حدّث الآن!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2970,
+   "slug": "article-2970",
+   "title": "📸 كاميرتان بـ200 ميغابكسل وبطارية عملاقة في «شاومي 18»!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2969,
+   "slug": "article-2969",
+   "title": "🚨 ولاية أمريكية تعلن الطوارئ بسبب هجمات ذكاء!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2968,
+   "slug": "article-2968",
+   "title": "🔍 500 مليون دولار لمحرك بحث لا يستعمله البشر أصلاً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r498-w498-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2967,
    "slug": "article-2967",
