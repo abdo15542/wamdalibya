@@ -1,7 +1,107 @@
 {
- "count": 2867,
- "generated": "2026-12-12T16:12:30.196265Z",
+ "count": 2877,
+ "generated": "2026-12-12T16:22:07.474029Z",
  "articles": [
+  {
+   "id": 2877,
+   "slug": "article-2877",
+   "title": "🌍 جواز رقمي لكل منتج يكشف بصمته الكربونية!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2876,
+   "slug": "article-2876",
+   "title": "🔮 ذكاء يتنبأ بأين تتدفق أموال الصناديق!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2875,
+   "slug": "article-2875",
+   "title": "🍬 بديل سكر طبيعي يجمع تمويلاً جديداً!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2874,
+   "slug": "article-2874",
+   "title": "🚀 نموذج «أسترا 6.3» يفهم الصوت والفيديو مباشرة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2873,
+   "slug": "article-2873",
+   "title": "🏟️ استحواذ على تقنية بيع ملاعب الدوري الإنجليزي!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2872,
+   "slug": "article-2872",
+   "title": "💎 مجوهرات تُختار حسب ذوقك ومناسبتك!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2871,
+   "slug": "article-2871",
+   "title": "🤖 9 ملايين دولار لتظهر علامتك في إجابة الذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2870,
+   "slug": "article-2870",
+   "title": "🏨 منصة سفر حلال تجمع 3 ملايين دولار وتتوسع!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2869,
+   "slug": "article-2869",
+   "title": "🎙️ 6 ملايين دولار لصوت ذكاء تملكه شركتك وحدها!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2868,
+   "slug": "article-2868",
+   "title": "📱 ضع نفسك داخل أي فيديو رائج من هاتفك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r488-w488-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2867,
    "slug": "article-2867",
