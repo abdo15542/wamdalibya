@@ -1,7 +1,107 @@
 {
- "count": 2877,
- "generated": "2026-12-12T16:38:51.607140Z",
+ "count": 2887,
+ "generated": "2026-12-12T16:46:43.589922Z",
  "articles": [
+  {
+   "id": 2887,
+   "slug": "article-2887",
+   "title": "🍓 وكيل مبيعات ذكاء باع نفسه بنفسه!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2886,
+   "slug": "article-2886",
+   "title": "🛒 مليون يورو لتتبع عادات التسوق لحظياً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2885,
+   "slug": "article-2885",
+   "title": "⛏️ ذكاء يقرأ خرائط قديمة ليجد معادن نادرة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2884,
+   "slug": "article-2884",
+   "title": "🔋 بطاريات البيوت والسيارات تصبح محطة كهرباء واحدة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2883,
+   "slug": "article-2883",
+   "title": "🏦 300 مليون دولار لتمويل نمو بنك الشركات الصغيرة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2882,
+   "slug": "article-2882",
+   "title": "🥤 هجوم سيبراني يوقف شحنات مشروبات بلد كامل يوماً!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2881,
+   "slug": "article-2881",
+   "title": "✈️ اختراق يطال شركة طيران أفريقية كبرى!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2880,
+   "slug": "article-2880",
+   "title": "📱 نظام «آيفون» يعمل داخل هاتف «أندرويد»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2879,
+   "slug": "article-2879",
+   "title": "📲 مساعد ذكاء يهرب من «واتساب» إلى تطبيق خاص!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2878,
+   "slug": "article-2878",
+   "title": "📡 رادار لا يعمى حتى لو دُمّرت أجزاؤه!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r489-w489-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2877,
    "slug": "article-2877",
