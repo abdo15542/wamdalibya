@@ -1,7 +1,107 @@
 {
- "count": 2698,
- "generated": "2026-12-12T08:47:57.082046Z",
+ "count": 2708,
+ "generated": "2026-12-12T09:02:23.631532Z",
  "articles": [
+  {
+   "id": 2708,
+   "slug": "article-2708",
+   "title": "🕵️ برمجية خبيثة تنجو من تحديث الجهاز نفسه!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2707,
+   "slug": "article-2707",
+   "title": "💧 هاتف اقتصادي يتحمل الغمر والماء المضغوط!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2706,
+   "slug": "article-2706",
+   "title": "💶 الهاتف نفسه بسعرين مختلفين في أوروبا!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2705,
+   "slug": "article-2705",
+   "title": "📱 هاتف ببطارية 7400 يصل أوروبا!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2704,
+   "slug": "article-2704",
+   "title": "🌐 متصفح كامل بيد وكيل الذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2703,
+   "slug": "article-2703",
+   "title": "🧩 إضافات جاهزة داخل تطبيق «جيميني»!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2702,
+   "slug": "article-2702",
+   "title": "⚖️ نموذج قرارات يقرأ 32 صورة ويرد في لحظة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2701,
+   "slug": "article-2701",
+   "title": "⚡ ذكاء يخفف ازدحام شبكات الكهرباء في لحظات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2700,
+   "slug": "article-2700",
+   "title": "🤖 موظف استقبال ذكي يتكلم العربية في دبي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2699,
+   "slug": "article-2699",
+   "title": "🚀 نموذج ذكاء جديد يعمل يوماً كاملاً وحده!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r471-w471-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2698,
    "slug": "article-2698",
