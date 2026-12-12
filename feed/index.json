@@ -1,7 +1,107 @@
 {
- "count": 2727,
- "generated": "2026-12-12T09:52:29.706627Z",
+ "count": 2737,
+ "generated": "2026-12-12T10:07:57.693714Z",
  "articles": [
+  {
+   "id": 2737,
+   "slug": "article-2737",
+   "title": "🤖 مساعد «ميتا» يتصدر متاجر أوروبا بـ874 ألف تنزيل في يوم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2736,
+   "slug": "article-2736",
+   "title": "🚀 إطلاق قمر يتأجل للمرة الثالثة في أربعة أيام!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2735,
+   "slug": "article-2735",
+   "title": "🛠️ شهر كامل لصيانة أجهزة «هواوي» حول العالم!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2734,
+   "slug": "article-2734",
+   "title": "📲 مشاركة صورة بلمس هاتفين ببعضهما!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2733,
+   "slug": "article-2733",
+   "title": "🔄 هاتفان اقتصاديان يحصلان أخيراً على «ون يو آي 9»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2732,
+   "slug": "article-2732",
+   "title": "📱 «غالاكسي إيه 38» و«إيه 58» يظهران في اعتماد رسمي!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2731,
+   "slug": "article-2731",
+   "title": "📱 هاتفان جديدان من «سامسونغ» يجتازان الاعتماد الأمريكي!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2730,
+   "slug": "article-2730",
+   "title": "🎧 سماعات توقف الموسيقى عندما تنام!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2729,
+   "slug": "article-2729",
+   "title": "📞 تسجيل مكالمات «واتساب» يصل إلى هواتف «سامسونغ»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2728,
+   "slug": "article-2728",
+   "title": "🎮 ضابط وحيد بدل فريق كامل في لعبة تكتيكية جديدة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r474-w474-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2727,
    "slug": "article-2727",
