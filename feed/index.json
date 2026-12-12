@@ -1,7 +1,107 @@
 {
- "count": 2498,
- "generated": "2026-12-12T03:23:08.604397Z",
+ "count": 2508,
+ "generated": "2026-12-12T03:38:16.921904Z",
  "articles": [
+  {
+   "id": 2508,
+   "slug": "article-2508",
+   "title": "📄 حزمة مكتبية مجانية تقترب من 6 ملايين تنزيل شهرياً!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2507,
+   "slug": "article-2507",
+   "title": "🔄 ألعاب الحاسوب تعمل على معالجات الهواتف بسلاسة أكبر!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2506,
+   "slug": "article-2506",
+   "title": "🪟 نظام عرض قديم يتعلم العيش داخل الجديد!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2505,
+   "slug": "article-2505",
+   "title": "🎮 مدير تعديلات ألعاب لينكس يتوسع لألعاب الأدوار!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2504,
+   "slug": "article-2504",
+   "title": "🧭 متصفح يقسم شاشتك ويقفل مساحاتك ببصمتك!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2503,
+   "slug": "article-2503",
+   "title": "🗄️ أداة قواعد بيانات تصلح 14 ثغرة دفعة واحدة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2502,
+   "slug": "article-2502",
+   "title": "⚡ نموذج مفتوح صغير يكتب بسرعة مضاعفة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2501,
+   "slug": "article-2501",
+   "title": "🎵 وكيل ذكاء يبدأ عملك قبل أن تطلب!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2500,
+   "slug": "article-2500",
+   "title": "🎬 فيديو المتصفح على لينكس يصير أخف على بطاقتك!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2499,
+   "slug": "article-2499",
+   "title": "🤖 نموذج ذكاء يسمع ويرى ويعمل يوماً كاملاً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r451-w451-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2498,
    "slug": "article-2498",
