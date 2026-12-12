@@ -1,7 +1,107 @@
 {
- "count": 2518,
- "generated": "2026-12-12T03:52:38.385307Z",
+ "count": 2528,
+ "generated": "2026-12-12T04:07:17.273183Z",
  "articles": [
+  {
+   "id": 2528,
+   "slug": "article-2528",
+   "title": "💻 نموذج برمجة ينافس الكبار بعُشر التكلفة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2527,
+   "slug": "article-2527",
+   "title": "⚛️ تمويل الحوسبة الكمومية يكسر الرقم القياسي!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2526,
+   "slug": "article-2526",
+   "title": "🚁 تمويل شركات الدفاع التقنية يتضاعف ثلاث مرات!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2525,
+   "slug": "article-2525",
+   "title": "👁️ قواعد جديدة: راقب الذكاء حتى لو حاول الاختباء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2524,
+   "slug": "article-2524",
+   "title": "🔬 175 بحثاً في مؤتمر ذكاء واحد!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2523,
+   "slug": "article-2523",
+   "title": "🛡️ ثلاثون ثغرة تُصلح دفعة واحدة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2522,
+   "slug": "article-2522",
+   "title": "💬 تطبيق «ديسكورد» يُعاد بناؤه ليصير أخف!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2521,
+   "slug": "article-2521",
+   "title": "❄️ تبريد مراكز البيانات بلا ماء وبثاني أكسيد الكربون!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2520,
+   "slug": "article-2520",
+   "title": "📦 نقل ألف تيرابايت في أقل من ست ساعات!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2519,
+   "slug": "article-2519",
+   "title": "🤖 نموذج ذكاء داخلي يرفع مستوى الخطر!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r453-w453-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2518,
    "slug": "article-2518",
