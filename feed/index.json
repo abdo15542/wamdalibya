@@ -1,7 +1,107 @@
 {
- "count": 2478,
- "generated": "2026-12-11T22:12:46.309478Z",
+ "count": 2488,
+ "generated": "2026-12-12T03:07:55.661706Z",
  "articles": [
+  {
+   "id": 2488,
+   "slug": "article-2488",
+   "title": "🐧 نظام لينكس يحفظ نسخة قبل كل تحديث!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2487,
+   "slug": "article-2487",
+   "title": "🤖 أول جهاز من صانعة «تشات جي بي تي» يتأجل!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2486,
+   "slug": "article-2486",
+   "title": "🎬 محرك فيديو مفتوح يصلح ثغراته الأمنية!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2485,
+   "slug": "article-2485",
+   "title": "🛡️ تسع ثغرات خطيرة في لوحة تحكم استضافة مجانية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2484,
+   "slug": "article-2484",
+   "title": "🕵️ برمجية تجسس تخترق آيفون سياسي خمس مرات!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2483,
+   "slug": "article-2483",
+   "title": "🕌 مشغّل أندرويد يضع مواقيت الصلاة في الواجهة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2482,
+   "slug": "article-2482",
+   "title": "🖱️ برنامج مفتوح يضبط 276 فأرة ألعاب على لينكس!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2481,
+   "slug": "article-2481",
+   "title": "🚨 ولاية أمريكية تعلن الطوارئ بسبب هجمات سيبرانية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2480,
+   "slug": "article-2480",
+   "title": "❄️ أمريكا تقيّد تصدير تقنيات الحواسيب الكمومية!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2479,
+   "slug": "article-2479",
+   "title": "🔐 محفظة تجريبية توقّع بمفاتيح تقاوم الحواسيب الكمومية!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r449-w449-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2478,
    "slug": "article-2478",
