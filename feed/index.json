@@ -1,7 +1,107 @@
 {
- "count": 2907,
- "generated": "2026-12-12T17:31:47.079215Z",
+ "count": 2917,
+ "generated": "2026-12-12T17:50:44.610404Z",
  "articles": [
+  {
+   "id": 2917,
+   "slug": "article-2917",
+   "title": "🔬 مختبر كوري يعمل 24 ساعة والروبوتات تجري التجارب!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2916,
+   "slug": "article-2916",
+   "title": "🔎 رقيب يكتشف فشل وكيلك الصامت خلال 15 دقيقة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2915,
+   "slug": "article-2915",
+   "title": "🏥 بريطانيا: حدّث جهازك الطبي الذكي بلا موافقة كل مرة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2914,
+   "slug": "article-2914",
+   "title": "🦊 ذكاء يجد 146 ثغرة في «فايرفوكس» خلال 3 أسابيع!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2913,
+   "slug": "article-2913",
+   "title": "🌐 «بيربلكسيتي» تعطي وكيلها متصفحاً حقيقياً يقرأ النص لا الصور!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2912,
+   "slug": "article-2912",
+   "title": "🔐 «كلود كود» يشدد موافقاته التلقائية: لا اعتماد بلا فحص!",
+   "date": "2026-12-12",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2911,
+   "slug": "article-2911",
+   "title": "📡 محطة الاتصال تصبح دماغ الروبوت في شبكة الجيل السادس!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2910,
+   "slug": "article-2910",
+   "title": "🤖 صفقة بمئات الملايين: صانع الصور يشتري أيدي الروبوتات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2909,
+   "slug": "article-2909",
+   "title": "🪱 دودة تخترق وكيلك الذكي لا حاسوبك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2908,
+   "slug": "article-2908",
+   "title": "🏭 مركز بيانات بـ50 مليار دولار و6 غيغاواط يجتاز أول تصويت!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r492-w492-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2907,
    "slug": "article-2907",
@@ -25,7 +125,7 @@
   {
    "id": 2905,
    "slug": "article-2905",
-   "title": "🔊 جهاز «أوبن إيه آي» السري يتأجل إلى 2027!",
+   "title": "⚡ ذكاء يخفف ازدحام خطوط الكهرباء في أجزاء من الثانية!",
    "date": "2026-12-12",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -55,10 +155,10 @@
   {
    "id": 2902,
    "slug": "article-2902",
-   "title": "💻 مليون شريحة ذكاء وإيرادات قياسية لـ«هواوي»!",
+   "title": "🗄️ قاعدة بيانات تكتب مليوني صف في الثانية!",
    "date": "2026-12-12",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r491-w491-05.jpg",
    "fb_url": ""
   },
