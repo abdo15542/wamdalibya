@@ -1,7 +1,107 @@
 {
- "count": 2797,
- "generated": "2026-12-12T11:45:34.210556Z",
+ "count": 2807,
+ "generated": "2026-12-12T12:08:40.878645Z",
  "articles": [
+  {
+   "id": 2807,
+   "slug": "article-2807",
+   "title": "يُقال إن «إنستغرام» يختبر حداً جديداً لاكتشاف المحتوى: لا أكثر من ثلاثة هاشتاغات في المنشور الواحد، إذ بدأ بعض المستخدمين يرون تنبيهاً عند محاولة إضافة هاشتاغ رابع.",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2806,
+   "slug": "article-2806",
+   "title": "📦 28 مليون دولار لذكاء يحرس شحنات الأدوية الحساسة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2805,
+   "slug": "article-2805",
+   "title": "🗂️ مساعد مكتبي يصل أكثر من 30 تطبيق عمل!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2804,
+   "slug": "article-2804",
+   "title": "🖱️ ذكاء يضغط أزرار أنظمة شركتك بدلاً منك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2803,
+   "slug": "article-2803",
+   "title": "🦾 15 مليون دولار لروبوتات تتعلم بكتابة الشيفرة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2802,
+   "slug": "article-2802",
+   "title": "🤖 31 مليون دولار لبيانات الروبوتات في العالم الحقيقي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2801,
+   "slug": "article-2801",
+   "title": "🏢 100 مليون دولار لذكاء يفهم برامج الشركات قبل تغييرها!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2800,
+   "slug": "article-2800",
+   "title": "💡 اختبار شرائح الضوء بدولار واحد بدل عشرين!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2799,
+   "slug": "article-2799",
+   "title": "🚛 شاحنات يابانية بلا سائق تجمع التأمين والاتصالات حولها!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2798,
+   "slug": "article-2798",
+   "title": "🩺 تفتيت حصوات الكلى بالموجات دون تخدير ولا جراحة!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r481-w481-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2797,
    "slug": "article-2797",
@@ -65,20 +165,20 @@
   {
    "id": 2791,
    "slug": "article-2791",
-   "title": "🧾 اختراق يطال سجلات رواتب موظفي شركة محاسبة عملاقة!",
+   "title": "🚛 شاحنات يابانية بلا سائق تجمع 5.9 مليار ين!",
    "date": "2026-12-12",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-04.jpg",
    "fb_url": ""
   },
   {
    "id": 2790,
    "slug": "article-2790",
-   "title": "📦 حسابا موظفين يفتحان ملفات «دي إتش إل» الداخلية!",
+   "title": "🩺 تفتيت حصوات الكلى بلا تخدير ولا جراحة!",
    "date": "2026-12-12",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r480-w480-03.jpg",
    "fb_url": ""
   },
