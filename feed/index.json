@@ -1,7 +1,107 @@
 {
- "count": 2857,
- "generated": "2026-12-12T15:40:19.641837Z",
+ "count": 2867,
+ "generated": "2026-12-12T15:56:18.904195Z",
  "articles": [
+  {
+   "id": 2867,
+   "slug": "article-2867",
+   "title": "🥽 منصة واقع افتراضي توقف الشخصيات المصنوعة بالذكاء!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2866,
+   "slug": "article-2866",
+   "title": "🛡️ بيانات 70 ألف زبون ومورّد في اختراق متجر أسترالي!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2865,
+   "slug": "article-2865",
+   "title": "🤖 وكيل «كلود» يبدأ عملك قبل أن تطلبه!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2864,
+   "slug": "article-2864",
+   "title": "💪 خطة حديد لأربعة أسابيع داخل «آيفون»!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2863,
+   "slug": "article-2863",
+   "title": "🔍 أداة «غوغل» تكشف أصل الصورة والفيديو والصوت!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2862,
+   "slug": "article-2862",
+   "title": "🚙 360 مليون دولار لمركبات عسكرية تقود نفسها!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2861,
+   "slug": "article-2861",
+   "title": "🏭 960 مليون دولار لقطع نادرة تعجز المصانع عن إيجادها!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2860,
+   "slug": "article-2860",
+   "title": "🏨 اختراق يكشف حجوزات نزلاء سلسلة فنادق بريطانية!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2859,
+   "slug": "article-2859",
+   "title": "💊 195 مليون دولار لمسكّن ألم بلا مواد أفيونية!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2858,
+   "slug": "article-2858",
+   "title": "🔬 355 مليون دولار لحاسوب كمّي يصحّح أخطاءه بنفسه!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r487-w487-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2857,
    "slug": "article-2857",
