@@ -1,6 +1,6 @@
 {
  "count": 2628,
- "generated": "2026-12-12T06:42:58.990994Z",
+ "generated": "2026-12-12T06:58:52.188816Z",
  "articles": [
   {
    "id": 2628,
@@ -15,10 +15,10 @@
   {
    "id": 2627,
    "slug": "article-2627",
-   "title": "🎧 أول جهاز من «أوبن إيه آي» يتأجل إلى 2027!",
+   "title": "🛡️ اختراق يضرب شركة تابعة لعملاق اتصالات هندي!",
    "date": "2026-12-12",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r463-w463-09.jpg",
    "fb_url": ""
   },
