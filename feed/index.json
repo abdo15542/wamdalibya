@@ -1,7 +1,107 @@
 {
- "count": 2917,
- "generated": "2026-12-12T17:50:44.610404Z",
+ "count": 2927,
+ "generated": "2026-12-12T18:19:02.900383Z",
  "articles": [
+  {
+   "id": 2927,
+   "slug": "article-2927",
+   "title": "☁️ وكلاء «كلود» المُدارة: الحلقة عند أمازون والأدوات عندك!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2926,
+   "slug": "article-2926",
+   "title": "🐍 ثغرات خطيرة في مكتبة بايثون تُنزّل 8 ملايين مرة يومياً بلا إصلاح!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2925,
+   "slug": "article-2925",
+   "title": "❄️ تبريد يغلي على الرقاقة: 125 مليون دولار بلا ماء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2924,
+   "slug": "article-2924",
+   "title": "🛰️ 160 قمراً لهاتفك العادي: عقد بـ2.6 مليار دولار!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2923,
+   "slug": "article-2923",
+   "title": "🛑 زر إيقاف فوري للوكيل الذكي الخارج عن السيطرة!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2922,
+   "slug": "article-2922",
+   "title": "🔬 5 ملايين يورو لذكاء يراقب غرفة العمليات لحظة بلحظة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2921,
+   "slug": "article-2921",
+   "title": "🛍️ وكيل تسويق يقرر عن العلامة: 7 ملايين دولار لـ«أبتور»!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2920,
+   "slug": "article-2920",
+   "title": "🏦 مساعد بنكي يدفع عنك: «آي إن جي» تطلق التنفيذ لا الإجابة!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2919,
+   "slug": "article-2919",
+   "title": "👁️ مليون فحص عين بالذكاء الاصطناعي في ثلاث دول!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2918,
+   "slug": "article-2918",
+   "title": "🔪 ذكاء يرفض السكين في المحادثة ويقدمها للطفل في المحاكاة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r493-w493-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2917,
    "slug": "article-2917",
