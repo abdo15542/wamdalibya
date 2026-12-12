@@ -1,7 +1,107 @@
 {
- "count": 2817,
- "generated": "2026-12-12T12:40:20.057020Z",
+ "count": 2827,
+ "generated": "2026-12-12T12:59:14.700583Z",
  "articles": [
+  {
+   "id": 2827,
+   "slug": "article-2827",
+   "title": "🚜 20 مليون يورو لروبوتات تزرع الحقول دون سائق!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2826,
+   "slug": "article-2826",
+   "title": "🎮 هاتف ألعاب بشاشة 165 هرتز وشريحة مخصصة للعب!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2825,
+   "slug": "article-2825",
+   "title": "📈 5 ملايين دولار لرهانات على أرقام الشركات لا نتائجها فقط!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2824,
+   "slug": "article-2824",
+   "title": "🤖 8 ملايين دولار لبلوكتشين سري يتداول فيه وكلاء الذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2823,
+   "slug": "article-2823",
+   "title": "🔐 19 مليون دولار لاستبدال تشفير قديم قبل أن يكسره الذكاء!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2822,
+   "slug": "article-2822",
+   "title": "🩺 24 مليون دولار لوكلاء ذكاء ينهون أوراق المستشفيات!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2821,
+   "slug": "article-2821",
+   "title": "📱 هاتف قابل للطي بشاشتين واسعتين وساعة بسماكة 6.9 مليمترات!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2820,
+   "slug": "article-2820",
+   "title": "👁️ 78 مليون دولار لتتبع العين في النظارات الذكية!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2819,
+   "slug": "article-2819",
+   "title": "🪙 100 مليون دولار لمراقبة مدفوعات وكلاء الذكاء المشفرة!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2818,
+   "slug": "article-2818",
+   "title": "🛡️ 35 مليون دولار لوضع حدود صارمة لوكلاء الذكاء!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r483-w483-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2817,
    "slug": "article-2817",
