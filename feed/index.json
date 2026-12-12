@@ -1,7 +1,107 @@
 {
- "count": 2638,
- "generated": "2026-12-12T07:12:36.408111Z",
+ "count": 2648,
+ "generated": "2026-12-12T07:30:19.270564Z",
  "articles": [
+  {
+   "id": 2648,
+   "slug": "article-2648",
+   "title": "🔄 حاسوب محمول بشاشة تدور عمودياً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2647,
+   "slug": "article-2647",
+   "title": "💻 حاسوب أعمال بشاشة 120 هرتز من 916 دولاراً!",
+   "date": "2026-12-12",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2646,
+   "slug": "article-2646",
+   "title": "🛡️ ثغرة خطيرة في أداة تطوير تُستغل فعلياً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2645,
+   "slug": "article-2645",
+   "title": "🧟 «ديد رايزينغ» تعود في استوديو سينمائي!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2644,
+   "slug": "article-2644",
+   "title": "🧭 ملاحة بالمجال المغناطيسي حين يختفي «GPS»!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2643,
+   "slug": "article-2643",
+   "title": "🎙️ مكتبات صوت رسمية لست لغات برمجة جديدة!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2642,
+   "slug": "article-2642",
+   "title": "📸 هاتف بكاميرات 50 ميغابكسل وبطارية 7,000!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2641,
+   "slug": "article-2641",
+   "title": "💬 صور حية بصوتها تصل إلى «واتساب»!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2640,
+   "slug": "article-2640",
+   "title": "💾 «غالاكسي S27» يبدأ من 256 غيغابايت!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2639,
+   "slug": "article-2639",
+   "title": "📱 هاتف قابل للطي يفتح ويغلق بمحرك!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r465-w465-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2638,
    "slug": "article-2638",
