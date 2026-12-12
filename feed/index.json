@@ -1,7 +1,107 @@
 {
- "count": 2957,
- "generated": "2026-12-12T19:58:57.877786Z",
+ "count": 2967,
+ "generated": "2026-12-12T20:06:54.726581Z",
  "articles": [
+  {
+   "id": 2967,
+   "slug": "article-2967",
+   "title": "🛡️ مليون يورو لذكاء يوقف الاحتيال قبل أن يغادر مالك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2966,
+   "slug": "article-2966",
+   "title": "📦 50 مليون دولار لمنصة تجارة بالذكاء من باكو إلى آسيا الوسطى!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2965,
+   "slug": "article-2965",
+   "title": "🤖 ذكاء هجومي يفتش خوادم مخترقة عن مفاتيح تبقيه بعد التصحيح!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2964,
+   "slug": "article-2964",
+   "title": "🔦 هاتف يقيس 1.2 كيلومتر بالليزر ويضيء مخيمك كاملاً!",
+   "date": "2026-12-12",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2963,
+   "slug": "article-2963",
+   "title": "🚀 سبع شركات فضاء إماراتية ومحاكي قمري في «جيتكس»!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2962,
+   "slug": "article-2962",
+   "title": "🛸 مسيّرات ذكية تراقب مواقف أبوظبي وترصد المخالفات!",
+   "date": "2026-12-12",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2961,
+   "slug": "article-2961",
+   "title": "☁️ اختراق يوقف خدمة «تيرافورم» السحابية ويطال زبائنها!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2960,
+   "slug": "article-2960",
+   "title": "🔐 ثغرة توقيع تهدد مفاتيح محافظ «ليدجر»: حدّث ثم انقل أموالك!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2959,
+   "slug": "article-2959",
+   "title": "🌱 خمس شركات من الشارقة: من مخلفات النخيل إلى منصة عربية أولاً!",
+   "date": "2026-12-12",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2958,
+   "slug": "article-2958",
+   "title": "💊 28 مليون دولار لذكاء يحرس شحنات الدواء الأغلى في العالم!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r497-w497-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2957,
    "slug": "article-2957",
