@@ -1,7 +1,107 @@
 {
- "count": 2757,
- "generated": "2026-12-12T10:37:01.810624Z",
+ "count": 2767,
+ "generated": "2026-12-12T10:52:20.714603Z",
  "articles": [
+  {
+   "id": 2767,
+   "slug": "article-2767",
+   "title": "🎮 لعبة أكشن تصل إلى «سويتش» بخصم الإطلاق!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2766,
+   "slug": "article-2766",
+   "title": "🔍 50 مليون دولار لكشف النصوص والصور المصنوعة بالذكاء!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2765,
+   "slug": "article-2765",
+   "title": "🏙️ مدينة رماد: مطلق نار تكتيكي في سيول متوحشة!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2764,
+   "slug": "article-2764",
+   "title": "🧟 لعبة نجاة من الزومبي تفتح اختبارها العالمي في مارس!",
+   "date": "2026-12-12",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2763,
+   "slug": "article-2763",
+   "title": "🛡️ 90 مليون دولار لحراسة وكلاء الذكاء في الشركات!",
+   "date": "2026-12-12",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2762,
+   "slug": "article-2762",
+   "title": "🛍️ مقدم تسوق بالذكاء يثير جدل الإدمان ويجمع 70 مليوناً!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2761,
+   "slug": "article-2761",
+   "title": "🏦 ذكاء المصرفيين يجمع 400 مليون دولار!",
+   "date": "2026-12-12",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2760,
+   "slug": "article-2760",
+   "title": "🧪 ألف حاسوب سحابي يختبر نموذج ذكاء في يوم واحد!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2759,
+   "slug": "article-2759",
+   "title": "🤖 وكيل ذكاء له ذاكرة ومحفظة يجمع 5 ملايين دولار!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2758,
+   "slug": "article-2758",
+   "title": "🏫 مراهقان يجمعان 4.2 مليون دولار لخفض فواتير طاقة المدارس!",
+   "date": "2026-12-12",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r477-w477-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2757,
    "slug": "article-2757",
