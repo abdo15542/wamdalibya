@@ -1,7 +1,107 @@
 {
- "count": 3127,
- "generated": "2026-12-13T08:41:18.958240Z",
+ "count": 3137,
+ "generated": "2026-12-13T09:06:53.843569Z",
  "articles": [
+  {
+   "id": 3137,
+   "slug": "article-3137",
+   "title": "🔐 ثغرة «وافلينك» بتقييم 10 تتجاوز تسجيل الدخول والشركة لم ترد!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3136,
+   "slug": "article-3136",
+   "title": "📓 ثغرة «سي يوان» بتقييم 9.4 تخفي كوداً في تقويم ملاحظاتك المستوردة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3135,
+   "slug": "article-3135",
+   "title": "📡 ثلاث ثغرات بتقييم 10 في موجه «دي لينك» القديم ولا إصلاح قادماً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3134,
+   "slug": "article-3134",
+   "title": "🗂️ «كلود إكسبلور» يجمع أدوات زملائك لتعدلها بدل بنائها من الصفر!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3133,
+   "slug": "article-3133",
+   "title": "🧲 «جين سكان» تسرع الرنين المغناطيسي حتى 90 بالمئة على الأجهزة الحالية!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3132,
+   "slug": "article-3132",
+   "title": "🏥 طلاب كندا والهند يبنون «سوراكشا» لضبط سكر الدم بالذكاء في المستشفيات!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3131,
+   "slug": "article-3131",
+   "title": "🛒 وكيل تسوق «شارك نينجا» يعالج 280 ألف محادثة ويقارن الخلاطات والإكسسوارات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3130,
+   "slug": "article-3130",
+   "title": "🔓 تدقيق «لانغ بوت» يكشف منفذاً مفتوحاً وقياساً عن بعد يعمل افتراضياً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3129,
+   "slug": "article-3129",
+   "title": "🎮 «تريسبت» تشتت وكلاء الهجوم بالذكاء بألعاب فيديو فتقل أهدافهم 21 بالمئة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3128,
+   "slug": "article-3128",
+   "title": "📞 «أيجنت فون» تجمع 4.5 مليون دولار لتمنح كل وكيل ذكاء رقم هاتف خاصاً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r514-w514-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3127,
    "slug": "article-3127",
@@ -55,7 +155,7 @@
   {
    "id": 3122,
    "slug": "article-3122",
-   "title": "🛒 «كيوريوم» تجمع 9 ملايين دولار لتجعل الذكاء يرشح علامتك عند الشراء!",
+   "title": "🔬 «أتوم كريست» تجمع 10 كرور روبية لفحص المواد بالبلازما الباردة!",
    "date": "2026-12-13",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -65,7 +165,7 @@
   {
    "id": 3121,
    "slug": "article-3121",
-   "title": "🔎 «بانغرام» تجمع 50 مليون دولار لكشف محتوى الذكاء في النص والصورة والفيديو!",
+   "title": "🎁 «دي سكويرز» المصرية تستحوذ على «تك خانة» لذكاء برامج الولاء!",
    "date": "2026-12-13",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -85,10 +185,10 @@
   {
    "id": 3119,
    "slug": "article-3119",
-   "title": "🏦 «كريدبل إكس» الإماراتية تغلق جولتها بدخول «سيتي» أول مرة إلى الخليج!",
+   "title": "✈️ «لوفتهانزا» تبحث عن رحلتك بوصفك لا بمرشحات الحجز!",
    "date": "2026-12-13",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-02.jpg",
    "fb_url": ""
   },
