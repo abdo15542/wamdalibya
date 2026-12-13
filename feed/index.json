@@ -1,7 +1,107 @@
 {
- "count": 3057,
- "generated": "2026-12-13T04:35:28.613344Z",
+ "count": 3067,
+ "generated": "2026-12-13T05:38:37.658877Z",
  "articles": [
+  {
+   "id": 3067,
+   "slug": "article-3067",
+   "title": "🕷️ باب خلفي يكتب هجومه لحظة بلحظة في الذاكرة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3066,
+   "slug": "article-3066",
+   "title": "🐦 نموذج ذكاء مفتوح يعمل على بطاقة واحدة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3065,
+   "slug": "article-3065",
+   "title": "🎧 كتب صوتية كاملة مجاناً داخل يوتيوب!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3064,
+   "slug": "article-3064",
+   "title": "💡 12,671 شريحة ضوئية تجمع نفسها في دقيقة!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3063,
+   "slug": "article-3063",
+   "title": "🚗 سيارة هجينة تمشي 360 كيلومتراً بالكهرباء فقط!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3062,
+   "slug": "article-3062",
+   "title": "🏦 بنك عالمي يدخل تمويل الشركات النامية في الخليج!",
+   "date": "2026-12-13",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3061,
+   "slug": "article-3061",
+   "title": "🛡️ نموذج ذكاء يصلح ثغرات الشيفرة بجزء من 25 من كلفة منافسيه!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3060,
+   "slug": "article-3060",
+   "title": "🍔 4 ملايين دولار لبيانات كل مطعم وبقالة على الإنترنت!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3059,
+   "slug": "article-3059",
+   "title": "🚁 100 مليون يورو لمصنع مسيّرات في المغرب!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3058,
+   "slug": "article-3058",
+   "title": "💬 وكيل ذكاء يرد على واتساب بلهجتك ويحجز لك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r507-w507-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3057,
    "slug": "article-3057",
