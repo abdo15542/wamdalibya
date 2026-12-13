@@ -1,7 +1,107 @@
 {
- "count": 3067,
- "generated": "2026-12-13T05:38:37.658877Z",
+ "count": 3077,
+ "generated": "2026-12-13T06:20:49.977747Z",
  "articles": [
+  {
+   "id": 3077,
+   "slug": "article-3077",
+   "title": "📺 «نتفليكس» تفصل عقل التوصيات عن تطبيقها!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3076,
+   "slug": "article-3076",
+   "title": "⚡ ثلثا مراكز بيانات تكساس بلا زبون!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3075,
+   "slug": "article-3075",
+   "title": "🛰️ شبكات أقمار سيادية تتعلم الكلام معاً!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3074,
+   "slug": "article-3074",
+   "title": "🔌 قاعدة الشريحة الخفية تدخل الإنتاج الكبير!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3073,
+   "slug": "article-3073",
+   "title": "🔐 «غوغل» توقف عملها مع مورد بيانات تدريب!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3072,
+   "slug": "article-3072",
+   "title": "🧠 عقل شركة يقيم داخل جدرانها ولا يغادرها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3071,
+   "slug": "article-3071",
+   "title": "🏪 15 شركة يديرها الذكاء وكلها خسرت!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3070,
+   "slug": "article-3070",
+   "title": "🚗 820 مليون يورو لتحديث مصنع «هيونداي» التشيكي!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3069,
+   "slug": "article-3069",
+   "title": "🧠 شريحة هندية صغيرة لذكاء يرى ويتحرك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3068,
+   "slug": "article-3068",
+   "title": "🐦 وكيل «بيرد» الكوري يتسوق ويحجز ويدفع عنك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r508-w508-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3067,
    "slug": "article-3067",
