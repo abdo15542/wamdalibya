@@ -1,7 +1,107 @@
 {
- "count": 3217,
- "generated": "2026-12-13T11:48:50.223727Z",
+ "count": 3227,
+ "generated": "2026-12-13T12:09:44.558728Z",
  "articles": [
+  {
+   "id": 3227,
+   "slug": "article-3227",
+   "title": "🚀 معزز «ستارشيب» يصل فلوريدا لأول إطلاق خارج تكساس!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3226,
+   "slug": "article-3226",
+   "title": "📧 بريد «أمازون» يرد على عملائك بوكيل ذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3225,
+   "slug": "article-3225",
+   "title": "🧪 اختبار «ميتا» الجديد: أفضل وكيل ينجح مرة من أربع!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3224,
+   "slug": "article-3224",
+   "title": "⚖️ قاضٍ في واشنطن: رهن «كوين بيس» ليس ورقة مالية!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3223,
+   "slug": "article-3223",
+   "title": "🔗 رابط رمزي واحد يمنح صلاحية الجذر في بيئة «أمازون» البحثية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3222,
+   "slug": "article-3222",
+   "title": "🚧 «إنترا» تمنع التغيير الخطير قبل أن يحدث!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3221,
+   "slug": "article-3221",
+   "title": "🛡️ «مايكروسوفت»: عاملوا وكلاء الذكاء كخطر من الداخل!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3220,
+   "slug": "article-3220",
+   "title": "🏆 «غيت هاب» تدفع 967 ألف دولار لمكتشفي الثغرات هذا العام!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3219,
+   "slug": "article-3219",
+   "title": "🌀 ثغرة «أجينتا» توجه بوابة الذكاء إلى عناوين داخلية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3218,
+   "slug": "article-3218",
+   "title": "💸 «هايلو» تخسر 5.2 مليون دولار في 12 ثانية فقط!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r523-w523-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3217,
    "slug": "article-3217",
