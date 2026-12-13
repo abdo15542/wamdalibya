@@ -1,7 +1,107 @@
 {
- "count": 3317,
- "generated": "2026-12-13T16:14:36.558822Z",
+ "count": 3327,
+ "generated": "2026-12-13T16:43:14.122639Z",
  "articles": [
+  {
+   "id": 3327,
+   "slug": "article-3327",
+   "title": "🏦 ديون الذكاء الاصطناعي تتجه إلى 1.9 تريليون دولار في ثلاث سنوات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3326,
+   "slug": "article-3326",
+   "title": "☢️ تكساس توافق: مركز بيانات «أمازون» بـ1200 ميغاواط من محطة نووية!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3325,
+   "slug": "article-3325",
+   "title": "🏘️ عصابة «شارد» تدعي 1.6 تيرابايت من مجتمع سكني أمريكي كبير!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3324,
+   "slug": "article-3324",
+   "title": "👶 عصابة «سكارليت» تدرج جمعية صحة أمهات وأطفال بمهلة 19 ديسمبر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3323,
+   "slug": "article-3323",
+   "title": "🎓 عصابة «كيلين» تدرج كلية أمريكية بعدّ تنازلي حتى 19 ديسمبر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3322,
+   "slug": "article-3322",
+   "title": "🚗 عصابة «سكارليت» تدرج «يانفنغ» الصينية لقطع السيارات بمهلة أسبوع!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3321,
+   "slug": "article-3321",
+   "title": "✈️ عصابة تهدد 62 مطاراً بمهلة 19 ديسمبر وبيانات سلامة مزعومة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3320,
+   "slug": "article-3320",
+   "title": "🛣️ عصابة «بير» تدعي 164 تيرابايت من إدارة طرق أمريكية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3319,
+   "slug": "article-3319",
+   "title": "🩺 عصابة «إنسبشن» تدعي 731 غيغابايت من صانعة أجهزة طبية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3318,
+   "slug": "article-3318",
+   "title": "💽 «سيغيت» باعت كل إنتاج أقراصها لعام 2027 قبل أن يبدأ!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r533-w533-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3317,
    "slug": "article-3317",
