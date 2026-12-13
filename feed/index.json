@@ -1,7 +1,107 @@
 {
- "count": 3227,
- "generated": "2026-12-13T12:09:44.558728Z",
+ "count": 3237,
+ "generated": "2026-12-13T12:28:58.659702Z",
  "articles": [
+  {
+   "id": 3237,
+   "slug": "article-3237",
+   "title": "💳 «باي بال» تدخل «آبل باي» بخيار اشتر الآن وادفع لاحقاً!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3236,
+   "slug": "article-3236",
+   "title": "🌕 تدريب فضائي مجاني عبر الإنترنت موضوعه إمكانات القمر!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3235,
+   "slug": "article-3235",
+   "title": "🪐 نظام نجمي شاب يشبه مجموعتنا الشمسية في طفولتها!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3234,
+   "slug": "article-3234",
+   "title": "🦆 أول بطات «ميكروداك» الروبوتية تشحن بسعر 399 دولاراً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3233,
+   "slug": "article-3233",
+   "title": "🦊 «فينيك» يبقي وكلاء البرمجة يعملون بعد إغلاق حاسوبك!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3232,
+   "slug": "article-3232",
+   "title": "🎯 «دي سايدر» من «بيربلكسيتي» يصل إلى منصة «إنفيديا» مجاناً للتجربة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3231,
+   "slug": "article-3231",
+   "title": "⚖️ «سولون 1.0» يقرر بنصف كلفة المتصدرين تقريباً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3230,
+   "slug": "article-3230",
+   "title": "🧮 أصعب فصل رياضيات في «هارفارد» يمنع الذكاء من حل الواجب!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3229,
+   "slug": "article-3229",
+   "title": "🔢 «أوبن إيه آي» تدّعي حل فرضية ريمان الموسعة.. وفحصان خارجيان ينجحان!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3228,
+   "slug": "article-3228",
+   "title": "🎼 «كلود دويتو» يفتح أبوابه في أكثر من 150 دولة بلا قائمة انتظار!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r524-w524-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3227,
    "slug": "article-3227",
