@@ -1,7 +1,107 @@
 {
- "count": 3377,
- "generated": "2026-12-13T18:21:22.003674Z",
+ "count": 3387,
+ "generated": "2026-12-13T18:50:22.061635Z",
  "articles": [
+  {
+   "id": 3387,
+   "slug": "article-3387",
+   "title": "🚪 فيديو مرآبك لك: شركة أبواب تتراجع عن حق تدريب الذكاء عليه!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3386,
+   "slug": "article-3386",
+   "title": "🎧 نموذج «أركوس» يتفوق على العمالقة في اتباع قواعد خدمة العملاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3385,
+   "slug": "article-3385",
+   "title": "🦀 «أمازون» تعيد كتابة خدماتها بلغة «راست» بسبب نقص الذاكرة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3384,
+   "slug": "article-3384",
+   "title": "🚀 مهمة عسكرية غامضة تحصل على اسمها: عشرة إطلاقات في أسبوع!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3383,
+   "slug": "article-3383",
+   "title": "💧 مهاجمون يعيدون كتابة منطق سلامة محطات المياه والطاقة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3382,
+   "slug": "article-3382",
+   "title": "🎪 فدية «بلاك آوت» تحذف النسخ الاحتياطية وتنشر 50 غيغابايت!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3381,
+   "slug": "article-3381",
+   "title": "🔑 مجموعة تجسس تنتقل من اختراق الأجهزة إلى سرقة الهوية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3380,
+   "slug": "article-3380",
+   "title": "🐀 حصان «قناكي» يسرق ما تكتبه وتنسخه وتصوّره!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3379,
+   "slug": "article-3379",
+   "title": "🔒 فدية «سكات» تمهلك 72 ساعة قبل رفع السعر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3378,
+   "slug": "article-3378",
+   "title": "🍔 300 مليون صف من بيانات توصيل الطعام معروضة للبيع!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r539-w539-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3377,
    "slug": "article-3377",
