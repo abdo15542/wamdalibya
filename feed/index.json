@@ -1,7 +1,107 @@
 {
- "count": 3117,
- "generated": "2026-12-13T08:21:54.653065Z",
+ "count": 3127,
+ "generated": "2026-12-13T08:41:18.958240Z",
  "articles": [
+  {
+   "id": 3127,
+   "slug": "article-3127",
+   "title": "🏫 «إدفيرو» تجمع 4.2 مليون دولار بعد اكتشاف مؤسسها فاتورة غاز زائدة في مدرسته!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3126,
+   "slug": "article-3126",
+   "title": "🧠 «بريفيو هيلث» تجمع 1.8 مليون دولار أسترالي لقياس صحة الدماغ من عينة دم!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3125,
+   "slug": "article-3125",
+   "title": "🛡️ «أيكيدو سيكيوريتي» تجمع 370 مليون دولار بتقييم 4 مليارات لإصلاح الثغرات ذاتياً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3124,
+   "slug": "article-3124",
+   "title": "🔓 ثغرة «فايت» بتقييم 9.1 تُستغل فعلاً لسرقة مفاتيح الذكاء والسحابة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3123,
+   "slug": "article-3123",
+   "title": "🌧️ «أغرايلز» الكينية تجمع 3.2 مليون دولار لتأمين يدفع تلقائياً عند الفيضان!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3122,
+   "slug": "article-3122",
+   "title": "🛒 «كيوريوم» تجمع 9 ملايين دولار لتجعل الذكاء يرشح علامتك عند الشراء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3121,
+   "slug": "article-3121",
+   "title": "🔎 «بانغرام» تجمع 50 مليون دولار لكشف محتوى الذكاء في النص والصورة والفيديو!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3120,
+   "slug": "article-3120",
+   "title": "🔓 ثغرة «سوكت بروكسي» بتقييم 9.4 تفتح ملفات الخادم للحاويات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3119,
+   "slug": "article-3119",
+   "title": "🏦 «كريدبل إكس» الإماراتية تغلق جولتها بدخول «سيتي» أول مرة إلى الخليج!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3118,
+   "slug": "article-3118",
+   "title": "🎙️ «تيونر» المصرية التأسيس تجمع 1.5 مليون دولار لاختبار وكلاء الصوت!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r513-w513-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3117,
    "slug": "article-3117",
