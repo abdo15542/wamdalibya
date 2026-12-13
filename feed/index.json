@@ -1,7 +1,107 @@
 {
- "count": 3037,
- "generated": "2026-12-13T03:06:08.955084Z",
+ "count": 3047,
+ "generated": "2026-12-13T03:34:51.864252Z",
  "articles": [
+  {
+   "id": 3047,
+   "slug": "article-3047",
+   "title": "⚖️ نماذج قرار تجيب بنعم أو لا مع نسبة ثقة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3046,
+   "slug": "article-3046",
+   "title": "🏭 12.5 مليون دولار لذكاء يصل بيانات المصنع المبعثرة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3045,
+   "slug": "article-3045",
+   "title": "💸 نحو 100 مليون دولار لمراقبة مدفوعات الوكلاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3044,
+   "slug": "article-3044",
+   "title": "🚁 توصيل بالمسيرات إلى 50 مجتمعاً أمريكياً عام 2027!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3043,
+   "slug": "article-3043",
+   "title": "🏦 بنك هولندي يطلق مساعداً ينفذ مدفوعاتك بالكلام!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3042,
+   "slug": "article-3042",
+   "title": "🔐 35 مليون دولار لبوابة تحكم بما يلمسه الوكيل!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3041,
+   "slug": "article-3041",
+   "title": "🤝 وكيل كلود الاستباقي يصل إلى أكثر من 150 دولة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3040,
+   "slug": "article-3040",
+   "title": "🏗️ 41 مليون دولار لبرمجيات أعمال تبنى بالوصف!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3039,
+   "slug": "article-3039",
+   "title": "📈 أنثروبيك تدخل مؤشر ناسداك 100 في 21 ديسمبر!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3038,
+   "slug": "article-3038",
+   "title": "🦊 146 ثغرة في فايرفوكس وجدها ذكاء في ثلاثة أسابيع!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r505-w505-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3037,
    "slug": "article-3037",
