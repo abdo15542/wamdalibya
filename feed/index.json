@@ -1,7 +1,107 @@
 {
- "count": 2977,
- "generated": "2026-12-12T23:32:24.361357Z",
+ "count": 2987,
+ "generated": "2026-12-12T23:56:19.815288Z",
  "articles": [
+  {
+   "id": 2987,
+   "slug": "article-2987",
+   "title": "🤖 وكلاء دائمون لشركتك دون بناء البنية التحتية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2986,
+   "slug": "article-2986",
+   "title": "🦷 موظفة استقبال هولوغرام في عيادات الأسنان!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2985,
+   "slug": "article-2985",
+   "title": "🛡️ وكلاء ذكاء يدافعون عن شركتك وبشر يقررون!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2984,
+   "slug": "article-2984",
+   "title": "☁️ أوروبا تخضع سحابتي «أمازون» و«مايكروسوفت» لقواعد البوابين!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2983,
+   "slug": "article-2983",
+   "title": "🔊 شكاوى ضجيج مسيّرات التوصيل تتضاعف ثلاث مرات!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2982,
+   "slug": "article-2982",
+   "title": "🤖 وكلاء «جيميناي» الصغار لكل فريق بريد وحساب!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2981,
+   "slug": "article-2981",
+   "title": "🧠 100 مليون دولار لشركة تنظف بيانات التدريب!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2980,
+   "slug": "article-2980",
+   "title": "🔐 منصة عربية مشفرة لعمل الحكومات بلا وسيط!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2979,
+   "slug": "article-2979",
+   "title": "🚌 حجز حافلات الدلتا والصعيد من هاتفك برقم واحد!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2978,
+   "slug": "article-2978",
+   "title": "⚡ ربط كهربائي بين مصر والسعودية يقترب من التشغيل!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r499-w499-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2977,
    "slug": "article-2977",
