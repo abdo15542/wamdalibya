@@ -1,7 +1,107 @@
 {
- "count": 3197,
- "generated": "2026-12-13T11:17:07.413716Z",
+ "count": 3207,
+ "generated": "2026-12-13T11:28:04.631098Z",
  "articles": [
+  {
+   "id": 3207,
+   "slug": "article-3207",
+   "title": "🎙️ ثغرة «سبيكس دي إس بي» بتقييم 7.2 تنهار بمعدلات عينة مصممة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3206,
+   "slug": "article-3206",
+   "title": "🔔 ثغرة «إن تي إف واي» تفتح مواضيع التنبيه المحجوزة للجميع!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3205,
+   "slug": "article-3205",
+   "title": "🗂️ ثغرة «سنايب آي تي» تحذف قبول أصول شركة أخرى بصمت!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3204,
+   "slug": "article-3204",
+   "title": "🚪 ثغرة «إنجن إكس إس إس أو» بتقييم 8.6 تلغي قاعدة المنع بترتيب المجموعات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3203,
+   "slug": "article-3203",
+   "title": "🖥️ ثغرة «كوكبيت» بتقييم 8.8 ترفع ملفاً تنفيذياً متنكراً كصورة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3202,
+   "slug": "article-3202",
+   "title": "📚 ثغرة «ويكي جي إس» بتقييم 8.8 تكتب داخل مجلد «غيت» الخفي!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3201,
+   "slug": "article-3201",
+   "title": "🔑 ثغرة «كونفكس أوث» تفتح حسابك بتخمين رمز التحقق!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3200,
+   "slug": "article-3200",
+   "title": "📷 ثغرة «إيه دي إس إل آر» بتقييم 9.4 تحقن أوامر عبر تحديث البرنامج!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3199,
+   "slug": "article-3199",
+   "title": "🔐 ثغرة «أوبن إيه إم» بتقييم 9.9 تهرب من صندوق الرمل قبل أن يبدأ!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3198,
+   "slug": "article-3198",
+   "title": "🤖 ثغرة «بوستيز» بتقييم 9.9 تجعل أي مدير خادم سيد الفوترة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r521-w521-09.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3197,
    "slug": "article-3197",
