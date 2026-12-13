@@ -1,7 +1,107 @@
 {
- "count": 3107,
- "generated": "2026-12-13T07:58:42.704321Z",
+ "count": 3117,
+ "generated": "2026-12-13T08:21:54.653065Z",
  "articles": [
+  {
+   "id": 3117,
+   "slug": "article-3117",
+   "title": "🔐 ثغرة «إليكسير مينت» تلغي فحص اسم الموقع عند تثبيت الشهادة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3116,
+   "slug": "article-3116",
+   "title": "🔓 خمس ثغرات «أوبن شيفت» بتقييم 9.9 تمنح المستأجر مفاتيح العنقود!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3115,
+   "slug": "article-3115",
+   "title": "🧾 «تالينتيو» الجزائرية تتجاوز مليون دولار لبرمجيات الرواتب والذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3114,
+   "slug": "article-3114",
+   "title": "🎮 استوديو «إلديرا» المصري يجمع تمويلاً للعبة «الأمير الأخير»!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3113,
+   "slug": "article-3113",
+   "title": "📈 «أوري» السعودية تجمع ملايين لفتح الاستثمار الخاص لأكثر من الأثرياء!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3112,
+   "slug": "article-3112",
+   "title": "📱 «كيرفيجن» الفلسطينية تجمع نصف مليون دولار لفحص صحي بكاميرا الهاتف!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3111,
+   "slug": "article-3111",
+   "title": "🩻 «نيو لانترن» تجمع 55 مليون دولار لاستبدال شاشات الأشعة كلها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3110,
+   "slug": "article-3110",
+   "title": "❄️ «زوتاكور» ترفع جولتها إلى 125 مليون دولار لتبريد رقائق الذكاء بلا ماء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3109,
+   "slug": "article-3109",
+   "title": "💧 «إلكتروجينوس» تجمع 7.3 مليون دولار لمصنع هيدروجين أخضر في أبوظبي!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3108,
+   "slug": "article-3108",
+   "title": "🏭 «سيلق» السعودية تجمع 43 مليون دولار لتمويل المصانع والمتاجر!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r512-w512-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3107,
    "slug": "article-3107",
