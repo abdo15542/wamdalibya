@@ -1,7 +1,107 @@
 {
- "count": 3077,
- "generated": "2026-12-13T06:20:49.977747Z",
+ "count": 3087,
+ "generated": "2026-12-13T07:08:17.997635Z",
  "articles": [
+  {
+   "id": 3087,
+   "slug": "article-3087",
+   "title": "📷 كاميرا «أومفي 3 آي» من «ريولينك» بثلاث عدسات و18 ميغابكسل!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3086,
+   "slug": "article-3086",
+   "title": "📡 «دو» و«إتش سي إل تك» تطفئان خلايا الشبكة الخاملة بالذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3085,
+   "slug": "article-3085",
+   "title": "📓 دفتر «آي نوت 2» من «آي فلايتك» يكتب محضر اجتماعك بالعربية!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3084,
+   "slug": "article-3084",
+   "title": "🔋 بطارية «فولت كاربون» بلا أنود تصل إلى 2000 دورة!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3083,
+   "slug": "article-3083",
+   "title": "☀️ خلية «إي بي إف إل» الشمسية تحتفظ بـ98 بالمئة بعد ثمانية أشهر!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3082,
+   "slug": "article-3082",
+   "title": "🔌 «لومبوتيك» تجمع 5 ملايين دولار لأتمتة ضفائر الأسلاك!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3081,
+   "slug": "article-3081",
+   "title": "🎁 منصة «سيكند غيفت» تعيد المتبرع الأول إلى الجمعيات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3080,
+   "slug": "article-3080",
+   "title": "💻 حاسوب «إيفو إكس 5 برو» من «جي إم كي تك» بذاكرة 192 غيغابايت!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3079,
+   "slug": "article-3079",
+   "title": "🚗 «مسدد» الإماراتية تؤتمت 60 بالمئة من مطالبات التأمين!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3078,
+   "slug": "article-3078",
+   "title": "🤖 منصة «أيجنت آرتس» من «هواوي» تدير وكلاء الحكومات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r509-w509-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3077,
    "slug": "article-3077",
