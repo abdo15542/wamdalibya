@@ -1,7 +1,107 @@
 {
- "count": 3357,
- "generated": "2026-12-13T17:39:35.827811Z",
+ "count": 3367,
+ "generated": "2026-12-13T17:59:10.730743Z",
  "articles": [
+  {
+   "id": 3367,
+   "slug": "article-3367",
+   "title": "🤖 أول استثمار إماراتي لصندوق عالمي في منصة وكلاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3366,
+   "slug": "article-3366",
+   "title": "🌐 ملف صفحة واحدة يفتح حياً داخل تخزينك السحابي!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3365,
+   "slug": "article-3365",
+   "title": "❤️ كاميرا هاتفك تفحص مؤشرات قلبك بـ500 ألف دولار!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3364,
+   "slug": "article-3364",
+   "title": "⚛️ نظام تشغيل كمي يختصر التجربة إلى أمرين فقط!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3363,
+   "slug": "article-3363",
+   "title": "🏠 غرفة مولدة بالذكاء تعود كما كانت عند رجوع الكاميرا!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3362,
+   "slug": "article-3362",
+   "title": "📝 ملاحظات اجتماعك بالعربية ولهجاتها أخيراً!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3361,
+   "slug": "article-3361",
+   "title": "🔍 مدقق حقائق يقول «مدعوم جزئياً» بدل نعم أو لا!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3360,
+   "slug": "article-3360",
+   "title": "🚕 كبسولة روبوتية تشحن سيارات الأجرة الذاتية وتنظفها!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3359,
+   "slug": "article-3359",
+   "title": "🩺 عصابة «بير» تدرج شركة طبية أمريكية جديدة اليوم!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3358,
+   "slug": "article-3358",
+   "title": "📱 برمجية خبيثة مخبأة في 220 ألف هاتف جديد!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r537-w537-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3357,
    "slug": "article-3357",
