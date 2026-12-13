@@ -1,7 +1,107 @@
 {
- "count": 3307,
- "generated": "2026-12-13T15:54:51.861336Z",
+ "count": 3317,
+ "generated": "2026-12-13T16:14:36.558822Z",
  "articles": [
+  {
+   "id": 3317,
+   "slug": "article-3317",
+   "title": "📱 «غرافين أو إس» يصل أخيراً إلى «بكسل 11» بنسخة تجريبية!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3316,
+   "slug": "article-3316",
+   "title": "🤖 «لاتنت وورلدز» تجمع 31 مليوناً لبيانات تعلّم الروبوتات!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3315,
+   "slug": "article-3315",
+   "title": "🔨 عصابة «سي إم دي» تبيع بيانات ضحاياها بالمزاد العلني!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3314,
+   "slug": "article-3314",
+   "title": "🏦 «سترادل» تجمع 10.5 ملايين وتعالج 4 مليارات بلا خسارة احتيال!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3313,
+   "slug": "article-3313",
+   "title": "🏔️ عصابة «إفرست» تجمع 11 شركة في تسريب واحد بـ5.6 تيرابايت!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3312,
+   "slug": "article-3312",
+   "title": "⛽ عصابة «سكارليت» تدرج «ساسول» الجنوب أفريقية للطاقة اليوم!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3311,
+   "slug": "article-3311",
+   "title": "🫀 عصابة «ريسيدا» تدرج منظمة التبرع بالأعضاء في كولورادو!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3310,
+   "slug": "article-3310",
+   "title": "🚙 عصابة «إنسبشن» تدعي 1.8 تيرابايت من بائعة سيارات أمريكية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3309,
+   "slug": "article-3309",
+   "title": "🔥 عصابة «أزور» تدعي سرقة 523 غيغابايت من حكومة ألبرتا!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3308,
+   "slug": "article-3308",
+   "title": "🥛 عصابة فدية تدرج تعاونية «كوباغ» المغربية صاحبة «جودة»!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r532-w532-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3307,
    "slug": "article-3307",
