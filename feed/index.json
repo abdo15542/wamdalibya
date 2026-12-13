@@ -1,7 +1,107 @@
 {
- "count": 3237,
- "generated": "2026-12-13T12:48:55.525144Z",
+ "count": 3247,
+ "generated": "2026-12-13T13:00:42.465541Z",
  "articles": [
+  {
+   "id": 3247,
+   "slug": "article-3247",
+   "title": "📡 «زاي نار» تجمع 190 مليوناً لتحويل الشبكات إلى حساسات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3246,
+   "slug": "article-3246",
+   "title": "🌐 رئيس وزراء أستراليا يواجه عمالقة الذكاء بموجة اختراق!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3245,
+   "slug": "article-3245",
+   "title": "🧬 نموذج يصمم أجساماً مضادة لأهداف صعبة من أول محاولة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3244,
+   "slug": "article-3244",
+   "title": "🔎 «إكسا» تجمع 500 مليون لبحث لا يقرأه البشر!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3243,
+   "slug": "article-3243",
+   "title": "💼 «سيت بوينت» تحصل على 330 مليوناً للتوسع في أوروبا!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3242,
+   "slug": "article-3242",
+   "title": "🛡️ «ران لاير» تجمع 90 مليوناً لحارس وكلاء الشركات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3241,
+   "slug": "article-3241",
+   "title": "🏗️ مشروع حوسبة بـ8 غيغاواط يتوقف عند باب التمويل!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3240,
+   "slug": "article-3240",
+   "title": "🤖 «بلاك فورست لابز» تشتري «ميمك» بصفقة من تسعة أرقام!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3239,
+   "slug": "article-3239",
+   "title": "📧 ثغرة 9.8 في «إكستشينج» تفتح الخادم بلا تسجيل دخول!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3238,
+   "slug": "article-3238",
+   "title": "🪤 مليونَا مفتاح وهمي في أوامر الذكاء تكشف سرقة صامتة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r525-w525-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3237,
    "slug": "article-3237",
