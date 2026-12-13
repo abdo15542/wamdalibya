@@ -1,7 +1,107 @@
 {
- "count": 3247,
- "generated": "2026-12-13T13:00:42.465541Z",
+ "count": 3257,
+ "generated": "2026-12-13T13:16:25.740724Z",
  "articles": [
+  {
+   "id": 3257,
+   "slug": "article-3257",
+   "title": "🏥 منصة ذكاء واحدة لأكبر مجموعة صحية في الشرق الأوسط!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3256,
+   "slug": "article-3256",
+   "title": "✏️ مسودة صغيرة تسرع نموذج «نورث ميني كود»!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3255,
+   "slug": "article-3255",
+   "title": "🔐 عطل تسجيل دخول يعطل «مايكروسوفت 365» ثماني ساعات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3254,
+   "slug": "article-3254",
+   "title": "🚗 «بولستار» أول شركة سيارات تصل وكيل «ميوز» بمتجرها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3253,
+   "slug": "article-3253",
+   "title": "🛡️ «بالو ألتو نتوركس» تشتري ثلاث شركات أمن دفعة واحدة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3252,
+   "slug": "article-3252",
+   "title": "🛩️ «أوتيريون» تجمع 150 مليوناً لبرمجيات الطائرات المسيرة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3251,
+   "slug": "article-3251",
+   "title": "🧬 15 نموذجاً مفتوحاً يتفوق على خبراء الفيروسات في الاختبار!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3250,
+   "slug": "article-3250",
+   "title": "🚚 عقد بـ606 ملايين يجعل شاحنات الإمداد تسير بلا سائق!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3249,
+   "slug": "article-3249",
+   "title": "🛑 كاليفورنيا تستعد لزر إيقاف طارئ للذكاء الخطر!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3248,
+   "slug": "article-3248",
+   "title": "⚡ نموذج «زايا» يكتب مسودته ويراجعها في اللحظة نفسها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r526-w526-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3247,
    "slug": "article-3247",
