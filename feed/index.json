@@ -1,7 +1,107 @@
 {
- "count": 3287,
- "generated": "2026-12-13T15:03:34.819764Z",
+ "count": 3297,
+ "generated": "2026-12-13T15:27:30.106725Z",
  "articles": [
+  {
+   "id": 3297,
+   "slug": "article-3297",
+   "title": "📱 الهند تربط حسابات المراسلة بشريحة الهاتف من أول يناير!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3296,
+   "slug": "article-3296",
+   "title": "🤖 روبوت «أمازون» الصغير يخطئ في العلبة أمام الكاميرا!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3295,
+   "slug": "article-3295",
+   "title": "🛡️ فدية تضرب خوادم بلا إصلاح بعد اختراق 3395 خادماً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3294,
+   "slug": "article-3294",
+   "title": "🔐 ثغرة 9.8 في نظام مشاريع بحثية تفتح قاعدة البيانات بلا حساب!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3293,
+   "slug": "article-3293",
+   "title": "📈 «ثروة» الإماراتية تجمع 40 مليوناً وأصول عملائها فوق مليار!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3292,
+   "slug": "article-3292",
+   "title": "💻 تحديث ديسمبر يصلح ملفات وألعاب حواسيب «غوغل بوك»!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3291,
+   "slug": "article-3291",
+   "title": "🔋 «سامسونغ» تجهز مصنعاً أمريكياً لطلب بطاريات بـ2.2 مليار دولار!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3290,
+   "slug": "article-3290",
+   "title": "🩺 بيانات مرضى الخصوبة نُشرت فعلاً بعد انتهاء مهلة الفدية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3289,
+   "slug": "article-3289",
+   "title": "💊 عصابة تزعم سرقة 800 غيغابايت من موزع أدوية في لوكسمبورغ!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3288,
+   "slug": "article-3288",
+   "title": "👁️ «بهارات سيمي» تجمع 24 مليوناً لعين ذكية ترى وتفهم على شريحة واحدة!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r530-w530-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3287,
    "slug": "article-3287",
