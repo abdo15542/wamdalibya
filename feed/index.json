@@ -1,7 +1,107 @@
 {
- "count": 3157,
- "generated": "2026-12-13T09:46:07.693408Z",
+ "count": 3167,
+ "generated": "2026-12-13T10:03:57.951788Z",
  "articles": [
+  {
+   "id": 3167,
+   "slug": "article-3167",
+   "title": "🗄️ ثغرة «تيديوس» بتقييم 9.3 تختبئ في قوس اسم عمود!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3166,
+   "slug": "article-3166",
+   "title": "📅 ثغرة «جيت أبويتمنت» بتقييم 9.8 تدخل من نموذج الحجز!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3165,
+   "slug": "article-3165",
+   "title": "📡 ثغرة «إن هاند» بتقييم 8.6 تحول رابطاً إلى أوامر جذر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3164,
+   "slug": "article-3164",
+   "title": "🔓 ثغرة «إكليبس هونو» بتقييم 9.5 تفتح سجل الأجهزة بلا دخول!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3163,
+   "slug": "article-3163",
+   "title": "🗺️ «أوبن تك» ترسم خريطة حية لوحدات التخزين والأقفال!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3162,
+   "slug": "article-3162",
+   "title": "💾 «تيم غروب» تكسر حاجز 10 آلاف في سرعة ذاكرة الحاسوب!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3161,
+   "slug": "article-3161",
+   "title": "🛩️ «أروندايت» تجمع 30 مليون دولار لقيادة الدرونز والروبوتات معاً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3160,
+   "slug": "article-3160",
+   "title": "🏊 «لينكسايت» تجمع 15 مليون دولار لعين ذكاء تحرس المسابح!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3159,
+   "slug": "article-3159",
+   "title": "🧠 «نبتون ميموري» ذاكرة مفتوحة يتشاركها وكلاء البرمجة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3158,
+   "slug": "article-3158",
+   "title": "🎨 «كيوين إس في جي» يكتب الصورة والفيديو والصوت في ملف واحد!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r517-w517-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3157,
    "slug": "article-3157",
