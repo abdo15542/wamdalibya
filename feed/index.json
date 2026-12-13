@@ -1,7 +1,107 @@
 {
- "count": 3187,
- "generated": "2026-12-13T10:43:58.070721Z",
+ "count": 3197,
+ "generated": "2026-12-13T10:59:32.153256Z",
  "articles": [
+  {
+   "id": 3197,
+   "slug": "article-3197",
+   "title": "🤖 الإمارات تستهدف نصف عمل الحكومة الاتحادية بوكلاء ذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3196,
+   "slug": "article-3196",
+   "title": "🔭 «بانو إكس ماكس» كاميرا تقريب 200 ميغابكسل في جسم 6.9 ملم!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3195,
+   "slug": "article-3195",
+   "title": "📱 «موتورولا سيغنتشر 27» بشاشة 12000 شمعة وبطارية 7000!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3194,
+   "slug": "article-3194",
+   "title": "🏢 «دو» تطلق وحدة مراكز بيانات بعناقيد ذكاء مبردة بالسائل!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3193,
+   "slug": "article-3193",
+   "title": "🧟 ثغرة «زومبيفاي» بتقييم 9.8 تفتح رفع الملفات في ووردبريس!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3192,
+   "slug": "article-3192",
+   "title": "⚡ «باور فابريك» يجمع مليوني دولار لتسريع وصل مراكز الذكاء بالشبكة!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3191,
+   "slug": "article-3191",
+   "title": "☁️ «زو كلاود» يجمع 20 مليون دولار ليشارك البشر والوكلاء سحابة واحدة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3190,
+   "slug": "article-3190",
+   "title": "📈 «غودفيجن» تدخل ناسداك بـ37 مليون دولار لتوجيه طلبات النماذج!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3189,
+   "slug": "article-3189",
+   "title": "📞 «إيجنت فون» يجمع 4.5 مليون دولار ليعطي الوكيل رقمه الخاص!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3188,
+   "slug": "article-3188",
+   "title": "💾 «ريبليونز» قد تجذب 226 مليون دولار من «سامسونغ» لرقائق الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r520-w520-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3187,
    "slug": "article-3187",
