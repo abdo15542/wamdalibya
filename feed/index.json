@@ -1,7 +1,107 @@
 {
- "count": 3017,
- "generated": "2026-12-13T02:32:59.370105Z",
+ "count": 3027,
+ "generated": "2026-12-13T02:39:46.570627Z",
  "articles": [
+  {
+   "id": 3027,
+   "slug": "article-3027",
+   "title": "🐝 40 مليون دولار لخلية وكلاء تخترع خوارزميات أفضل!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3026,
+   "slug": "article-3026",
+   "title": "📈 52 مليون دولار لبحث استثماري يرى الروابط الخفية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3025,
+   "slug": "article-3025",
+   "title": "🧠 150 مليون دولار لعقل يدخل مؤسسات معقدة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3024,
+   "slug": "article-3024",
+   "title": "🗄️ 100 مليون دولار لمصفاة بيانات تبني نموذج شركتك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3023,
+   "slug": "article-3023",
+   "title": "🔍 50 مليون دولار لكاشف يميز كتابة الإنسان من الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3022,
+   "slug": "article-3022",
+   "title": "🚪 24.7 مليون دولار لبوابة واحدة لكل نماذج الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3021,
+   "slug": "article-3021",
+   "title": "⚡ 45 مليون دولار لوكلاء يسرعون تشغيل النماذج!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3020,
+   "slug": "article-3020",
+   "title": "⭕ 60 مليون دولار لدائرة بيضاء توقف الوكيل الخطر!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3019,
+   "slug": "article-3019",
+   "title": "🛡️ 65 مليون دولار لحارس هوية البنية التحتية والوكلاء!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3018,
+   "slug": "article-3018",
+   "title": "💊 48 مليون دولار لامتحان الذكاء في اكتشاف الأدوية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r503-w503-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3017,
    "slug": "article-3017",
