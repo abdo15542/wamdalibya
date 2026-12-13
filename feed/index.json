@@ -1,7 +1,107 @@
 {
- "count": 3137,
- "generated": "2026-12-13T09:06:53.843569Z",
+ "count": 3147,
+ "generated": "2026-12-13T09:28:40.016412Z",
  "articles": [
+  {
+   "id": 3147,
+   "slug": "article-3147",
+   "title": "🔋 بطارية «باويل» شبه الصلبة تحتفظ بـ90 بالمئة من طاقتها عند 20 تحت الصفر!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3146,
+   "slug": "article-3146",
+   "title": "🦾 «إف إم سي 3» تفوز بمسابقة روبوتات بذراعين بعد 156 نجاحاً حقيقياً!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3145,
+   "slug": "article-3145",
+   "title": "🌐 «أباتشي» 2.4.72 يصلح 14 ثغرة أخطرها تنفيذ كود عبر بروتوكول الويب الحديث!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3144,
+   "slug": "article-3144",
+   "title": "📦 ثغرة «غوشس» بتقييم 8.7 تنزل ملفاتك المحمية في أرشيف واحد!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3143,
+   "slug": "article-3143",
+   "title": "🔑 ثغرة «ويزار» بتقييم 9.2 تجعل كلمة المرور وحدها تكفي رغم مفتاح المرور!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3142,
+   "slug": "article-3142",
+   "title": "📹 ثغرة كاميرا «بلاك فيو» بتقييم 10 واستغلالها منشور والشركة لم ترد!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3141,
+   "slug": "article-3141",
+   "title": "🔋 «كوماو» تختبر ذكاءً اصطناعياً يلحم خلايا البطاريات ويعلم الروبوتات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3140,
+   "slug": "article-3140",
+   "title": "📧 ثغرة بوابة بريد «سيسكو» تُستغل فعلياً وتمنح المهاجم صلاحية الجذر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3139,
+   "slug": "article-3139",
+   "title": "🛰️ «كبلر» و«إس إي إس» تربطان قمرين بالليزر عبر مدارين مختلفين 15 دقيقة!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3138,
+   "slug": "article-3138",
+   "title": "🌡️ «أومن» تجمع 47 مليون دولار لحساسات تراقب سائل تبريد مراكز الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r515-w515-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3137,
    "slug": "article-3137",
