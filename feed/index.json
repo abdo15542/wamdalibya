@@ -1,7 +1,107 @@
 {
- "count": 3327,
- "generated": "2026-12-13T16:43:14.122639Z",
+ "count": 3337,
+ "generated": "2026-12-13T17:02:42.625737Z",
  "articles": [
+  {
+   "id": 3337,
+   "slug": "article-3337",
+   "title": "🔐 19 مليون دولار لشركة مستقلة تفتح الأبواب بالوجه!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3336,
+   "slug": "article-3336",
+   "title": "🏦 بنك كويتي يحصل على موافقة لتشغيل ثلاث أدوات ذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3335,
+   "slug": "article-3335",
+   "title": "💳 بطاقة بلاتينية رقمية في عُمان تكافئ كل دفعة بدورة نقاط!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3334,
+   "slug": "article-3334",
+   "title": "💸 تحويلات من عُمان إلى أكثر من 200 دولة عبر تطبيق واحد!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3333,
+   "slug": "article-3333",
+   "title": "🛒 9 ملايين دولار لتجعل العلامات التجارية تظهر في إجابات الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3332,
+   "slug": "article-3332",
+   "title": "✈️ كلمات مرور مورد مسروقة تفتح بيانات شركة طيران بولندية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3331,
+   "slug": "article-3331",
+   "title": "💰 صندوق هندي يجمع 440 كرور روبية لشركات التقنية العميقة!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3330,
+   "slug": "article-3330",
+   "title": "♻️ عصابة «بير» تدرج «ويست كوست سوليوشنز» الأمريكية بلا عينة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3329,
+   "slug": "article-3329",
+   "title": "🧾 عصابة «بير» تدرج شركة فوترة طبية أمريكية في اليوم نفسه!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3328,
+   "slug": "article-3328",
+   "title": "🩺 عصابة «بير» تدرج شركة طبية أمريكية و102 كلمة مرور مسربة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r534-w534-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3327,
    "slug": "article-3327",
