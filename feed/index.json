@@ -1,7 +1,107 @@
 {
- "count": 3007,
- "generated": "2026-12-13T01:47:32.741685Z",
+ "count": 3017,
+ "generated": "2026-12-13T02:13:01.452184Z",
  "articles": [
+  {
+   "id": 3017,
+   "slug": "article-3017",
+   "title": "🎙️ تفريغ صوتي بـ93 لغة وخطأ 2.2 بالمئة فقط!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3016,
+   "slug": "article-3016",
+   "title": "📊 اختبار قاس: أفضل وكيل شخصي ينجح في 27.6 بالمئة فقط!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3015,
+   "slug": "article-3015",
+   "title": "🤖 نموذج ذكاء جديد يعمل على مشكلة واحدة أكثر من يوم!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3014,
+   "slug": "article-3014",
+   "title": "🎓 جامعة الإمارات تعرض 12 ابتكاراً من المرجان إلى الروبوتات!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3013,
+   "slug": "article-3013",
+   "title": "🔑 ثغرة توقيع في محافظ «ليدجر» تستدعي نقل الأموال فوراً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3012,
+   "slug": "article-3012",
+   "title": "🛰️ الصين تطلق قمر «جاوفن 7-02» إلى مداره المخطط!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3011,
+   "slug": "article-3011",
+   "title": "🧠 4.1 ملايين يورو لعقل مشترك تتذكره الشركة كلها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3010,
+   "slug": "article-3010",
+   "title": "🦾 40 مليون دولار لروبوتات تتدرب في نسخة افتراضية من المصنع!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3009,
+   "slug": "article-3009",
+   "title": "💼 100 مليون دولار لموظف ذكي يقترح العمل بنفسه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3008,
+   "slug": "article-3008",
+   "title": "🛒 1.2 مليون دولار لذكاء يرى رفوف المتاجر لحظة بلحظة!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r502-w502-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3007,
    "slug": "article-3007",
