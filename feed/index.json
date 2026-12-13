@@ -1,7 +1,107 @@
 {
- "count": 3267,
- "generated": "2026-12-13T14:25:22.146794Z",
+ "count": 3277,
+ "generated": "2026-12-13T14:44:28.239248Z",
  "articles": [
+  {
+   "id": 3277,
+   "slug": "article-3277",
+   "title": "🚀 صاروخ «فالكون 9» يحمل حمولة سرية لقوة الفضاء اليوم!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3276,
+   "slug": "article-3276",
+   "title": "🧪 شركة جامعية تجمع مليوني يورو لخلاطات مصانع الأدوية!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3275,
+   "slug": "article-3275",
+   "title": "📱 هاتف ببطارية 6000 وشاشة 120 هرتز بسعر اقتصادي!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3274,
+   "slug": "article-3274",
+   "title": "👕 منصة ملابس عند الطلب تجمع 42 مليوناً بإيرادات 150 مليوناً!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3273,
+   "slug": "article-3273",
+   "title": "🔬 ملف قياسات مختبر واحد يشغل شيفرة على حاسوب الباحث!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3272,
+   "slug": "article-3272",
+   "title": "🍸 إطار «جين» الشهير يقبل بيانات بلا أي تحقق!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3271,
+   "slug": "article-3271",
+   "title": "🍪 إضافة موافقة الكعك في ووردبريس تقرأ ملف إعداداتك السري!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3270,
+   "slug": "article-3270",
+   "title": "📟 «هونر» تعيد الهاتف اللوحي ببطارية 8800 وشاشة عريضة!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3269,
+   "slug": "article-3269",
+   "title": "🛫 مخترقون سرقوا بيانات مسافرين بكلمة مرور شركة متعاقدة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3268,
+   "slug": "article-3268",
+   "title": "✈️ أكبر شركة طيران يابانية توقف نادي أميالها بعد محاولة اختراق!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r528-w528-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3267,
    "slug": "article-3267",
