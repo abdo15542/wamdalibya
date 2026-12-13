@@ -1,7 +1,107 @@
 {
- "count": 3177,
- "generated": "2026-12-13T10:26:43.937284Z",
+ "count": 3187,
+ "generated": "2026-12-13T10:43:58.070721Z",
  "articles": [
+  {
+   "id": 3187,
+   "slug": "article-3187",
+   "title": "⚖️ «إيه آي إكس ديسيجن» يحكم في قرارات وكيل البرمجة بدقة 92.5 بالمئة!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3186,
+   "slug": "article-3186",
+   "title": "🦾 «روبوت سكيلز» مكتبة مهارات مفتوحة تعلم الروبوت بملف تعليمات لا بتدريب!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3185,
+   "slug": "article-3185",
+   "title": "🎫 ثغرة «سولارويندز» بتقييم 9.9 تحول حساباً عادياً إلى تنفيذ شيفرة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3184,
+   "slug": "article-3184",
+   "title": "📨 ثغرة «أباتشي سي إكس إف» تتسلل من رسالة قبل حراس الأمن!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3183,
+   "slug": "article-3183",
+   "title": "🎬 «فيدو إس 3» يحرر الفيديو الحي بدقة عالية أثناء البث نفسه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3182,
+   "slug": "article-3182",
+   "title": "🚗 «هالوس» يراجع حوادث المحاكاة ويحكم: من تسبب ومن خرج عن الطريق؟",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3181,
+   "slug": "article-3181",
+   "title": "🎙️ «ترانسكرياب 2» يفهم العربية ولهجاتها ويختم كل كلمة بزمنها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3180,
+   "slug": "article-3180",
+   "title": "🔁 «نانبيج 4.3» صغير بثلاثة مليارات وينافس نماذج بخمسة أضعافه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3179,
+   "slug": "article-3179",
+   "title": "🧠 «كاون» تجمع 265 مليون دولار لفك شيفرة الدماغ وإعادة الكلام!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3178,
+   "slug": "article-3178",
+   "title": "⚙️ «إنفير» محرك استدلال مفتوح أسرع 44 بالمئة لكن صانعيه يحذرون من الإنتاج!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r519-w519-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3177,
    "slug": "article-3177",
