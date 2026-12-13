@@ -1,7 +1,107 @@
 {
- "count": 3337,
- "generated": "2026-12-13T17:02:42.625737Z",
+ "count": 3347,
+ "generated": "2026-12-13T17:22:10.061967Z",
  "articles": [
+  {
+   "id": 3347,
+   "slug": "article-3347",
+   "title": "🤖 موجز واحد يشغّل فريق وكلاء ذكاء لشركتك الصغيرة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3346,
+   "slug": "article-3346",
+   "title": "✈️ عصابة فدية تدرج مورد طيران هندياً بمهلة حتى 24 ديسمبر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3345,
+   "slug": "article-3345",
+   "title": "🔍 فحص مجاني يكشف هل يجد الذكاء شركتك أصلاً!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3344,
+   "slug": "article-3344",
+   "title": "📞 صورة مكالمتك يعيد الذكاء رسمها قبل أن تتصل!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3343,
+   "slug": "article-3343",
+   "title": "📱 وكيل ذكاء يشغّل تطبيقات هاتفك ويقف عند كلمة المرور!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3342,
+   "slug": "article-3342",
+   "title": "🎓 منصة مصرية تعلّم أبناء المغتربين منهج بلدهم!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3341,
+   "slug": "article-3341",
+   "title": "🤰 رحلة أمومة رقمية في أبوظبي من التخطيط حتى التطعيم!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3340,
+   "slug": "article-3340",
+   "title": "🏭 مساعد ذكاء مصري يرشد المصنعين إلى الإجراء الصحيح!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3339,
+   "slug": "article-3339",
+   "title": "💶 100 ألف يورو لشركة مصرية ناشئة دون التنازل عن حصص!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3338,
+   "slug": "article-3338",
+   "title": "🏢 رخصة تجارية في عجمان بخمس دقائق ومحادثة واحدة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r535-w535-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3337,
    "slug": "article-3337",
