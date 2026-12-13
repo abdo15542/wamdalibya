@@ -1,7 +1,107 @@
 {
- "count": 3207,
- "generated": "2026-12-13T11:28:04.631098Z",
+ "count": 3217,
+ "generated": "2026-12-13T11:48:50.223727Z",
  "articles": [
+  {
+   "id": 3217,
+   "slug": "article-3217",
+   "title": "🏛️ محادثات «تأميم ناعم» لمختبرات الذكاء تصطدم بالتصاريح الأمنية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3216,
+   "slug": "article-3216",
+   "title": "🎬 28 ثغرة في مرشحات «إف إف إمبيغ 9.1» دفعة واحدة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3215,
+   "slug": "article-3215",
+   "title": "🩺 أدوات تشخيص «دوت نت» تسرب بصمات كلمات المرور!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3214,
+   "slug": "article-3214",
+   "title": "⚡ ثغرة «مسكويك» بتقييم 8.1 تنفذ شيفرة عبر الشبكة بلا دخول!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3213,
+   "slug": "article-3213",
+   "title": "📦 13 حزمة خبيثة تضرب أدوات الوكلاء في ثلاثة سجلات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3212,
+   "slug": "article-3212",
+   "title": "🐍 حزمتا بايثون خبيثتان تتنكران باسمي «أنثروبيك» و«كلود»!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3211,
+   "slug": "article-3211",
+   "title": "🤝 «سكيل إيه آي» تبني وكلاء «جيميناي» لعملاء «غوغل كلاود»!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3210,
+   "slug": "article-3210",
+   "title": "👓 نظارات «جيميناي» الذكية وصلت إلى المتاجر بترجمة 70 لغة!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3209,
+   "slug": "article-3209",
+   "title": "📈 «هواوي» شحنت أكثر من مليون منتج «أسند» للذكاء هذا العام!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3208,
+   "slug": "article-3208",
+   "title": "🛑 أول ممول لـ«أنثروبيك» يقول: توقفوا عن تدريب نماذج أقوى!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r522-w522-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3207,
    "slug": "article-3207",
