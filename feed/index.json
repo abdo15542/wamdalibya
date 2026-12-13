@@ -1,7 +1,107 @@
 {
- "count": 2997,
- "generated": "2026-12-13T01:24:48.991378Z",
+ "count": 3007,
+ "generated": "2026-12-13T01:47:32.741685Z",
  "articles": [
+  {
+   "id": 3007,
+   "slug": "article-3007",
+   "title": "💳 4 مليارات دولار مدفوعات بنكية دون خسارة احتيال واحدة!",
+   "date": "2026-12-13",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3006,
+   "slug": "article-3006",
+   "title": "💊 23 مليون دولار لذكاء يختصر وثائق الأدوية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3005,
+   "slug": "article-3005",
+   "title": "🛰️ ثغرة بدرجة 10 في برمجيات «ناسا»... لكنها للمختبر!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3004,
+   "slug": "article-3004",
+   "title": "📰 أرشيف صحفي عمره 20 عاماً يتحول إلى قاعدة معرفة ذكية!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3003,
+   "slug": "article-3003",
+   "title": "🏛️ نواب مغاربة يكتبون خطاباتهم بالذكاء الاصطناعي!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3002,
+   "slug": "article-3002",
+   "title": "🤖 استثمار عالمي في روبوتات إماراتية للمهام الحرجة!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3001,
+   "slug": "article-3001",
+   "title": "🔐 ذكاء سيادي مصري للبنوك يعمل حتى دون إنترنت!",
+   "date": "2026-12-13",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3000,
+   "slug": "article-3000",
+   "title": "🏦 البحرين: ذكاء يراقب القطاع المالي ويرصد المخاطر مبكراً!",
+   "date": "2026-12-13",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2999,
+   "slug": "article-2999",
+   "title": "🌐 3 ملايين دولار لوكيل يتصفح الويب دون متصفح!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2998,
+   "slug": "article-2998",
+   "title": "🏭 12.5 مليون دولار لذكاء يربط بيانات المصانع المبعثرة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r501-w501-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2997,
    "slug": "article-2997",
