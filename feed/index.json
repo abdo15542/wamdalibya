@@ -1,7 +1,107 @@
 {
- "count": 3277,
- "generated": "2026-12-13T14:44:28.239248Z",
+ "count": 3287,
+ "generated": "2026-12-13T15:03:34.819764Z",
  "articles": [
+  {
+   "id": 3287,
+   "slug": "article-3287",
+   "title": "🚀 ثغرة 9.8 في إضافة تسريع ووردبريس تستغل فعلياً!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3286,
+   "slug": "article-3286",
+   "title": "🌧️ طعم فيضانات يخترق أكثر من 200 جهة ببرمجية تجسس!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3285,
+   "slug": "article-3285",
+   "title": "🐍 ثغرة في «دجانغو» تتلاعب باستعلامات قاعدة البيانات!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3284,
+   "slug": "article-3284",
+   "title": "🛫 عصابة تزعم سرقة 244 غيغابايت من شركة طيران كينية!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3283,
+   "slug": "article-3283",
+   "title": "🏦 «تي بي إكس» تجمع 30 مليوناً لبنية المصارف الهندية!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3282,
+   "slug": "article-3282",
+   "title": "🤖 «ميكا» تجمع 126 مليوناً لبيانات حركة تعلم الروبوتات!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3281,
+   "slug": "article-3281",
+   "title": "💼 «كونداكت» تجمع 100 مليوناً لتحديث برمجيات الشركات القديمة!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3280,
+   "slug": "article-3280",
+   "title": "📶 ثغرة في مشغل «واي فاي» تفتح شبكتك لمن لا يعرف كلمة المرور!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3279,
+   "slug": "article-3279",
+   "title": "🩺 ذكاء يقرأ فيديو الجراحة يجمع 5 ملايين يورو في ستراسبورغ!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3278,
+   "slug": "article-3278",
+   "title": "🚗 «أندرويد أوتو» يفتح بابه التجريبي للجميع بلوحة قيادة جديدة!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r529-w529-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3277,
    "slug": "article-3277",
