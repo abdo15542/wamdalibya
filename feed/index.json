@@ -1,7 +1,107 @@
 {
- "count": 3147,
- "generated": "2026-12-13T09:28:40.016412Z",
+ "count": 3157,
+ "generated": "2026-12-13T09:46:07.693408Z",
  "articles": [
+  {
+   "id": 3157,
+   "slug": "article-3157",
+   "title": "🖨️ ثغرات «بيبر كت» بتقييم 9.3 تمنح رمز دخول بلا كلمة مرور!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3156,
+   "slug": "article-3156",
+   "title": "🏛️ «غوف إيه آي» تجمع 10 ملايين دولار لوكلاء يكتبون تقارير البلديات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3155,
+   "slug": "article-3155",
+   "title": "🔐 «كونا سينس» تجمع 5 ملايين دولار لمراقبة ما يرسله موظفوك إلى الذكاء!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3154,
+   "slug": "article-3154",
+   "title": "🛍️ «أبتور» تجمع 7 ملايين دولار لوكلاء يقررون متى تراسل علامتك عميلها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3153,
+   "slug": "article-3153",
+   "title": "🤝 «كونسبت» تجمع 18 مليون دولار لوكيل يلتحق بشركتك كموظف جديد!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3152,
+   "slug": "article-3152",
+   "title": "📱 «إم فيجن» تجمع أكثر من مليار يوان لشرائح ذكاء تعمل داخل هاتفك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3151,
+   "slug": "article-3151",
+   "title": "🚚 «أوغمنت» تجمع 100 مليون دولار لوكيل يدير الشحن بالهاتف والبريد!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3150,
+   "slug": "article-3150",
+   "title": "🛡️ «كورا سيكيوريتي» تجمع 20 مليون دولار لوكلاء أمن يتحملون النتيجة!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3149,
+   "slug": "article-3149",
+   "title": "💼 «أودو» تبلغ قيمة 10 مليارات يورو ببيع أسهم بقيمة 300 مليون!",
+   "date": "2026-12-13",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3148,
+   "slug": "article-3148",
+   "title": "🏢 «بيريميتر كومبيوت» تجمع 41 مليون دولار لزرع شرائح الذكاء في أقبية المباني!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r516-w516-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3147,
    "slug": "article-3147",
