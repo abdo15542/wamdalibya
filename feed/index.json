@@ -1,7 +1,107 @@
 {
- "count": 3257,
- "generated": "2026-12-13T13:16:25.740724Z",
+ "count": 3267,
+ "generated": "2026-12-13T14:25:22.146794Z",
  "articles": [
+  {
+   "id": 3267,
+   "slug": "article-3267",
+   "title": "🏃 ماراثون كامل على جهاز مشي يدور حول الأرض!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3266,
+   "slug": "article-3266",
+   "title": "🏦 عطل يقفل تطبيق أكبر بنك أسترالي مساء السبت!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3265,
+   "slug": "article-3265",
+   "title": "🧭 سؤالان يوفران 42 بالمئة من فاتورة وكيل الذكاء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3264,
+   "slug": "article-3264",
+   "title": "🇨🇳 الصين تضع وظائف البشر قبل سباق الذكاء في خطة 2027!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3263,
+   "slug": "article-3263",
+   "title": "🛡️ واشنطن تمهل وكالاتها 30 يوماً لجرد كل باب مفتوح على الإنترنت!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3262,
+   "slug": "article-3262",
+   "title": "🤖 وكلاء «إيه إم دي» نقلوا 127 مشروعاً من معسكر منافسها!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3261,
+   "slug": "article-3261",
+   "title": "🧠 نموذج «أولمو» الجديد يتعلم بـ70 بالمئة حساباً أقل!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3260,
+   "slug": "article-3260",
+   "title": "💻 حاسوب صغير بذاكرة 192 غيغابايت يشغل نموذجاً بـ300 مليار!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3259,
+   "slug": "article-3259",
+   "title": "💸 تطبيق يوفر عليك الاشتراكات يدفع 27.5 مليون دولار!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3258,
+   "slug": "article-3258",
+   "title": "🛵 «تشاوديك» تجمع 21 مليون دولار لتفتح عشر مدن كل شهر!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r527-w527-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3257,
    "slug": "article-3257",
