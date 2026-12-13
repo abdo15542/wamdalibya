@@ -1,7 +1,107 @@
 {
- "count": 3087,
- "generated": "2026-12-13T07:08:17.997635Z",
+ "count": 3097,
+ "generated": "2026-12-13T07:27:10.174964Z",
  "articles": [
+  {
+   "id": 3097,
+   "slug": "article-3097",
+   "title": "🎙️ «جيميناي لايف» يتحدث ويكتب معاً دون إنهاء المحادثة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3096,
+   "slug": "article-3096",
+   "title": "🌐 هجوما إضافات «ووردبريس»: «دبليو بي روكيت» و«كوبيو» يهددان موقعك!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3095,
+   "slug": "article-3095",
+   "title": "📡 ثغرات «ميدياتك» تدخل راوترك الواي فاي دون كلمة مرور!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3094,
+   "slug": "article-3094",
+   "title": "📉 «أوبن إيه آي» تخطئ أهداف إيرادات نوفمبر ومبيعات الشركات تنمو 1 بالمئة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3093,
+   "slug": "article-3093",
+   "title": "🧠 «غوغل» تضع «تنسرفلو» في وضع الصيانة: إصلاحات فقط!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3092,
+   "slug": "article-3092",
+   "title": "🕵️ «غيت لاب» تخفي تعليمات لوكلاء الذكاء في صفحات القضايا!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3091,
+   "slug": "article-3091",
+   "title": "📱 هاتف «إي زد 3» من «صن كينغ» بالتقسيط الأسبوعي في نيجيريا!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3090,
+   "slug": "article-3090",
+   "title": "💼 وكيل «غوجيبيري» يبيع بنفسه ويجمع 4 ملايين دولار!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3089,
+   "slug": "article-3089",
+   "title": "🛡️ منصة «أبليتريتد» من «جنرال كومبيوت» ترفع رفض الذكاء عن المدافعين!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3088,
+   "slug": "article-3088",
+   "title": "🇶🇦 منصة «ريفينار» القطرية تعدّل تطبيقك دون انتظار المبرمجين!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r510-w510-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3087,
    "slug": "article-3087",
