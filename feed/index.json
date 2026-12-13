@@ -1,7 +1,107 @@
 {
- "count": 3367,
- "generated": "2026-12-13T17:59:10.730743Z",
+ "count": 3377,
+ "generated": "2026-12-13T18:21:22.003674Z",
  "articles": [
+  {
+   "id": 3377,
+   "slug": "article-3377",
+   "title": "🪪 كل بطارية سيارة كهربائية في الهند ستحمل رقم هوية ورمزاً!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3376,
+   "slug": "article-3376",
+   "title": "📡 هاتفك قد يتصل بالقمر مباشرة: تسوية طيف تقترب!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3375,
+   "slug": "article-3375",
+   "title": "🚀 صاروخ أوروبا القابل لإعادة الاستعمال لن يطير هذا العام!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3374,
+   "slug": "article-3374",
+   "title": "🔋 حاوية بطارية تصمد 60 ساعة اهتزاز دون تسرب تبريد!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3373,
+   "slug": "article-3373",
+   "title": "🖼️ نموذج قرار يقرأ 32 صورة دفعة واحدة ويجيب باحتمالات!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3372,
+   "slug": "article-3372",
+   "title": "🛰️ أقمار رادار ترى عبر الغيوم تُباع الآن شبكات كاملة للدول!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3371,
+   "slug": "article-3371",
+   "title": "⛏️ صانع ذاكرة يمول مصفاة معادن قربه بدل استيرادها من آسيا!",
+   "date": "2026-12-13",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3370,
+   "slug": "article-3370",
+   "title": "🎮 اختراق منظمة رياضات إلكترونية يكشف 270 ألف بريد مشجع!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3369,
+   "slug": "article-3369",
+   "title": "🧩 نماذجك المخصصة تقاعدت: تعليماتك تنتقل وإجراءاتك لا!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3368,
+   "slug": "article-3368",
+   "title": "🎟️ عصابة تهدد بنشر بيانات 944 ألف سوار دفع في المهرجانات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r538-w538-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3367,
    "slug": "article-3367",
