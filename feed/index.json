@@ -1,7 +1,107 @@
 {
- "count": 3297,
- "generated": "2026-12-13T15:27:30.106725Z",
+ "count": 3307,
+ "generated": "2026-12-13T15:54:51.861336Z",
  "articles": [
+  {
+   "id": 3307,
+   "slug": "article-3307",
+   "title": "🛰️ ثغرة 10 في برمجيات طيران «ناسا» وأمر قصير يخدعها!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3306,
+   "slug": "article-3306",
+   "title": "🧪 نتائج تحاليلك الطبية تدخل «تشات جي بي تي» لتشرحها لك!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3305,
+   "slug": "article-3305",
+   "title": "🚗 «كلود دويت» يصل إلى شاشة سيارتك ويكمل عمله بعد إغلاقه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3304,
+   "slug": "article-3304",
+   "title": "💊 بريطانيا تقترح تحديث الأجهزة الطبية الذكية دون موافقة كل مرة!",
+   "date": "2026-12-13",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3303,
+   "slug": "article-3303",
+   "title": "🛩️ الهند تفتتح أول مركز وطني للطائرات المسيرة العسكرية!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3302,
+   "slug": "article-3302",
+   "title": "🩺 عصابة «بير» تدرج مؤسسة طبية أمريكية على موقع تسريبها!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3301,
+   "slug": "article-3301",
+   "title": "🎙️ «أبريدج» تجمع إملاء الطبيب ومساعد الذكاء في تطبيق واحد!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3300,
+   "slug": "article-3300",
+   "title": "📻 «تيم إنغيج ميش» يصل الأجهزة بلا شبكة هاتف ولا واي فاي!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3299,
+   "slug": "article-3299",
+   "title": "🏠 أجهزة «سامسونغ» المتصلة تخفض تأمين منزلك في 42 ولاية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3298,
+   "slug": "article-3298",
+   "title": "🚦 «هازن» السعودية تغلق جولة أولى لكاميرا مدينة واحدة تفعل كل شيء!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r531-w531-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3297,
    "slug": "article-3297",
