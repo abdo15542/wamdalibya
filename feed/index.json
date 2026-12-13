@@ -1,7 +1,107 @@
 {
- "count": 3167,
- "generated": "2026-12-13T10:03:57.951788Z",
+ "count": 3177,
+ "generated": "2026-12-13T10:26:43.937284Z",
  "articles": [
+  {
+   "id": 3177,
+   "slug": "article-3177",
+   "title": "🔓 ثغرة «ماغنوليا» بتقييم 9.8 تدخل من نموذج عام!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3176,
+   "slug": "article-3176",
+   "title": "🎬 «ستريم دي إل إم» يفهم الفيديو الحي في 97 ميلي ثانية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3175,
+   "slug": "article-3175",
+   "title": "⚡ «سولو سبيك» يجعل النموذج يخمن ثم يراجع نفسه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3174,
+   "slug": "article-3174",
+   "title": "📹 ثغرات «هيك سنترال برو» بتقييم 9.1 تمنح صلاحية مدير!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3173,
+   "slug": "article-3173",
+   "title": "⌨️ «كراش» يسلمك لوحة المفاتيح عند كلمة المرور!",
+   "date": "2026-12-13",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3172,
+   "slug": "article-3172",
+   "title": "📊 «داتادوغ» يكتب خطة قياس ميزتك قبل إطلاقها!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3171,
+   "slug": "article-3171",
+   "title": "🐝 «بينين إلفه ميني» صغير ينشط 0.65 مليار فقط وينافس الكبار!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3170,
+   "slug": "article-3170",
+   "title": "🦾 «إيتا صفر» نموذج مفتوح يقود ذراع الروبوت بعينيه!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3169,
+   "slug": "article-3169",
+   "title": "🎯 «كليف 2» يقرأ 32 صورة ويحكم عليها في 100 ميلي ثانية!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3168,
+   "slug": "article-3168",
+   "title": "⚖️ «غيت هاب كوبايلوت» يجيب عن 32 سؤالاً دفعة واحدة بلا محادثة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r518-w518-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3167,
    "slug": "article-3167",
