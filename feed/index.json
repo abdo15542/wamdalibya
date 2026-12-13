@@ -1,7 +1,107 @@
 {
- "count": 2987,
- "generated": "2026-12-12T23:56:19.815288Z",
+ "count": 2997,
+ "generated": "2026-12-13T01:24:48.991378Z",
  "articles": [
+  {
+   "id": 2997,
+   "slug": "article-2997",
+   "title": "🏆 15 مليون يورو أوروبية لذكاء يصلح الثغرات!",
+   "date": "2026-12-13",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2996,
+   "slug": "article-2996",
+   "title": "🛰️ 3 ملايين دولار يابانية لذكاء يدير الأقمار!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2995,
+   "slug": "article-2995",
+   "title": "🦾 روبوتات مصرية تستهدف مليون دولار والتوسع في السعودية!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2994,
+   "slug": "article-2994",
+   "title": "🎙️ 1.5 مليون دولار لشركة مصرية تختبر وكلاء الصوت!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2993,
+   "slug": "article-2993",
+   "title": "🚗 الصين: سيارتك الكهربائية يجب ألا تحترق ساعة بعد الحادث!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2992,
+   "slug": "article-2992",
+   "title": "🤖 روبوت صيني بطول 1.80 متر لخدمة الطائرات!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2991,
+   "slug": "article-2991",
+   "title": "🛰️ قمر تجسس أمريكي يدور عكس دوران الأرض!",
+   "date": "2026-12-13",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2990,
+   "slug": "article-2990",
+   "title": "⚛️ مصر تنشر أول استراتيجية وطنية لتكنولوجيا الكم!",
+   "date": "2026-12-13",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2989,
+   "slug": "article-2989",
+   "title": "🛡️ تطبيق أردني يحمي أطفالك دون حظر الإنترنت كله!",
+   "date": "2026-12-13",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 2988,
+   "slug": "article-2988",
+   "title": "📣 منشور واحد من مساعدك الذكي إلى 15 شبكة!",
+   "date": "2026-12-13",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r500-w500-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 2987,
    "slug": "article-2987",
