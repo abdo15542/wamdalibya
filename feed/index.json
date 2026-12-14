@@ -1,7 +1,107 @@
 {
- "count": 3477,
- "generated": "2026-12-14T02:52:06.088298Z",
+ "count": 3487,
+ "generated": "2026-12-14T03:11:58.292007Z",
  "articles": [
+  {
+   "id": 3487,
+   "slug": "article-3487",
+   "title": "📉 خفض توقعات إنفاق سحابة الذكاء بـ515 مليار دولار!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3486,
+   "slug": "article-3486",
+   "title": "✅ الوكيل لا ينجح إلا إذا أصاب خمس مرات من خمس!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3485,
+   "slug": "article-3485",
+   "title": "🎮 270 ألف حساب مشجع ألعاب في تسريب واحد!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3484,
+   "slug": "article-3484",
+   "title": "⚛️ حادث سيبراني يغلق بريد هيئة الطاقة الذرية البريطانية!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3483,
+   "slug": "article-3483",
+   "title": "🇦🇪 جمارك دبي تريد توقفاً جمركياً بلا ثوانٍ!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3482,
+   "slug": "article-3482",
+   "title": "🧠 «تينسور فلو» يدخل وضع الصيانة بعد عقد كامل!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3481,
+   "slug": "article-3481",
+   "title": "❄️ سامسونغ تشتري تبريد مراكز البيانات بـ14.5 مليار!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3480,
+   "slug": "article-3480",
+   "title": "🔌 طلب ألياف بقيمة 500 مليون دولار لمراكز الذكاء!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3479,
+   "slug": "article-3479",
+   "title": "🎧 وكلاء خدمة عملاء دون هدم نظامك القديم!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3478,
+   "slug": "article-3478",
+   "title": "🧾 كل إجابة ذكية معها «إيصال» بمصدرها!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r549-w549-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3477,
    "slug": "article-3477",
