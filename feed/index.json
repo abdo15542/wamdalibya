@@ -1,7 +1,107 @@
 {
- "count": 3457,
- "generated": "2026-12-14T02:14:50.799389Z",
+ "count": 3467,
+ "generated": "2026-12-14T02:34:28.757691Z",
  "articles": [
+  {
+   "id": 3467,
+   "slug": "article-3467",
+   "title": "🏷️ «غوغل» توقف عملها مع شركة تصنيف بيانات!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3466,
+   "slug": "article-3466",
+   "title": "🔐 أكثر من 100 مليون شهادة أمان تُستبدل قبل الموعد!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3465,
+   "slug": "article-3465",
+   "title": "🔬 100 مليون لاكتشاف مواد جديدة بالذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3464,
+   "slug": "article-3464",
+   "title": "🥦 تطبيق طالب يكشف فساد الخضار من صورة!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3463,
+   "slug": "article-3463",
+   "title": "💸 تطبيق ادخار يدفع 27.5 مليوناً بسبب وعود مبالغ فيها!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3462,
+   "slug": "article-3462",
+   "title": "🎬 خطة مدفوعة جديدة لتحرير الفيديو من «ميتا»!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3461,
+   "slug": "article-3461",
+   "title": "🔑 صفقة حتى 400 مليون لحماية أسرار الوكلاء!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3460,
+   "slug": "article-3460",
+   "title": "🛡️ 90 مليوناً لحماية وكلاء الذكاء من الانفلات!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3459,
+   "slug": "article-3459",
+   "title": "🔎 بحث للوكلاء يقفز إلى 7 مليارات دولار!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3458,
+   "slug": "article-3458",
+   "title": "🎨 مساعد «كانفا» الجديد يصمم الملصق والموقع والعرض!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r547-w547-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3457,
    "slug": "article-3457",
