@@ -1,7 +1,107 @@
 {
- "count": 3507,
- "generated": "2026-12-14T03:48:13.085358Z",
+ "count": 3517,
+ "generated": "2026-12-14T04:20:44.072204Z",
  "articles": [
+  {
+   "id": 3517,
+   "slug": "article-3517",
+   "title": "🇦🇪 منصة «نافس» الإماراتية تضيف 50 ميزة و28 بالذكاء!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3516,
+   "slug": "article-3516",
+   "title": "🏭 عمالقة الرقائق يطالبون بتمديد حافز ضريبي قبل انتهائه!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3515,
+   "slug": "article-3515",
+   "title": "❄️ آخر توسعة قصصية للعبة مدينة الثلج تصدر اليوم!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3514,
+   "slug": "article-3514",
+   "title": "🕊️ شركة تزعم التحكم في حمام حي بأقطاب دماغية!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3513,
+   "slug": "article-3513",
+   "title": "🧠 «سامسونغ» تدرس شراء حصة في مصممة رقائق ذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3512,
+   "slug": "article-3512",
+   "title": "🔌 اليابان تراهن على رقائق 2 نانومتر في أواخر 2027!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3511,
+   "slug": "article-3511",
+   "title": "🚗 «لكزس» الكهربائية تقفز إلى 454 حصاناً ومدى 415 كيلومتراً!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3510,
+   "slug": "article-3510",
+   "title": "🩺 المحكمة تمنع نشر بيانات مرضى الخصوبة المسروقة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3509,
+   "slug": "article-3509",
+   "title": "🛒 اختراق ثانٍ يضرب متاجر «بانينغز» وبيانات الطلبات!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3508,
+   "slug": "article-3508",
+   "title": "📞 «واتساب» يسأل المتصل المجهول: لماذا تتصل؟",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r552-w552-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3507,
    "slug": "article-3507",
@@ -85,7 +185,7 @@
   {
    "id": 3499,
    "slug": "article-3499",
-   "title": "🧾 اختراق تطبيق فواتير يوقف أنظمته احترازياً!",
+   "title": "📞 مكالمة دعم مزيفة تفتح 11300 وثيقة قضائية!",
    "date": "2026-12-14",
    "category": "security",
    "category_name": "الأمن السيبراني",
