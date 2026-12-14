@@ -1,7 +1,107 @@
 {
- "count": 3437,
- "generated": "2026-12-14T01:39:06.651087Z",
+ "count": 3447,
+ "generated": "2026-12-14T01:55:06.506718Z",
  "articles": [
+  {
+   "id": 3447,
+   "slug": "article-3447",
+   "title": "📰 قارئ أخبار يرتب مقالاتك على هاتفك دون إرسالها للويب!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3446,
+   "slug": "article-3446",
+   "title": "🤖 وكلاء «جيميناي» الصغار لكل منهم بريد وحساب!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3445,
+   "slug": "article-3445",
+   "title": "📞 وكلاء الذكاء يحصلون على أرقام هواتف خاصة بهم!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3444,
+   "slug": "article-3444",
+   "title": "🎮 «روبلوكس» يبني لعبتك من وصف نصي دون برمجة!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3443,
+   "slug": "article-3443",
+   "title": "🎙️ سماعتا أذن تسجلان اجتماعك وتفرغانه نصاً!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3442,
+   "slug": "article-3442",
+   "title": "📧 تطبيق بريد هادئ يتعلم ما يهمك ويصوغ ردودك!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3441,
+   "slug": "article-3441",
+   "title": "💻 وكيل «كلود» يكمل عمله بينما المهمة البطيئة تعمل!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3440,
+   "slug": "article-3440",
+   "title": "🎧 سماعات مشبكية صفراء تصل العالم بسعر النسخة العادية!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3439,
+   "slug": "article-3439",
+   "title": "🏭 465 مليون دولار لبناء مراكز بيانات الذكاء في المصانع!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3438,
+   "slug": "article-3438",
+   "title": "🧠 نموذج مفتوح يعرض كل مراحل تدريبه للباحثين!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r545-w545-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3437,
    "slug": "article-3437",
