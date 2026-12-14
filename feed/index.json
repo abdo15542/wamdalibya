@@ -1,7 +1,107 @@
 {
- "count": 3607,
- "generated": "2026-12-14T13:16:35.998375Z",
+ "count": 3617,
+ "generated": "2026-12-14T13:38:38.729819Z",
  "articles": [
+  {
+   "id": 3617,
+   "slug": "article-3617",
+   "title": "🛵 روبوتات خضراء توصل الطعام على أرصفة بريطانيا!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3616,
+   "slug": "article-3616",
+   "title": "🤖 حي كامل في سنغافورة تستقبل زواره الروبوتات!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3615,
+   "slug": "article-3615",
+   "title": "🦾 روبوت بعجلات ويدين تحملان 30 كيلوغراماً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3614,
+   "slug": "article-3614",
+   "title": "🇸🇦 ذكاء سيادي سعودي يبقي البيانات داخل المملكة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3613,
+   "slug": "article-3613",
+   "title": "🐾 وكيل ذكاء مجاني يسكن سطح مكتب ويندوز!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3612,
+   "slug": "article-3612",
+   "title": "🏭 رافعات وفرّازات ذاتية تدخل مستودعات الهند!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3611,
+   "slug": "article-3611",
+   "title": "☎️ ثغرات أنظمة اتصالات الشركات تُستغل ولا إصلاح بعد!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3610,
+   "slug": "article-3610",
+   "title": "🪤 باب خلفي يسرق مفاتيح أدوات البرمجة بالذكاء!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3609,
+   "slug": "article-3609",
+   "title": "🧪 15 مليون دولار لذكاء يصمم مواد جديدة ويختبرها!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3608,
+   "slug": "article-3608",
+   "title": "🔌 15 مليون دولار لرقائق ذكاء تعمل داخل الروبوت نفسه!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r562-w562-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3607,
    "slug": "article-3607",
@@ -115,7 +215,7 @@
   {
    "id": 3596,
    "slug": "article-3596",
-   "title": "🔀 24.7 مليون دولار لمنصة واحدة تدير كل نماذج شركتك!",
+   "title": "🦾 مليار يوان في ستة أشهر لروبوتات تشعر باللمس!",
    "date": "2026-12-14",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -155,7 +255,7 @@
   {
    "id": 3592,
    "slug": "article-3592",
-   "title": "📞 4.5 مليون دولار لأرقام هاتف خاصة بوكلاء الذكاء!",
+   "title": "⚖️ محاكم دبي تطلق ثلاثة وكلاء ذكاء لخدماتها القضائية!",
    "date": "2026-12-14",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -185,7 +285,7 @@
   {
    "id": 3589,
    "slug": "article-3589",
-   "title": "🎙️ مليون دولار لذكاء صوتي يفهم لهجات الشرق الأوسط!",
+   "title": "🕵️ 1.5 مليون دولار لذكاء يحقق في مطالبات التأمين!",
    "date": "2026-12-14",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
