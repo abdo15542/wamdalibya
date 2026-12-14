@@ -1,7 +1,107 @@
 {
- "count": 3617,
- "generated": "2026-12-14T13:38:38.729819Z",
+ "count": 3627,
+ "generated": "2026-12-14T13:57:04.687012Z",
  "articles": [
+  {
+   "id": 3627,
+   "slug": "article-3627",
+   "title": "🎬 فيديو ذكاء من 45 ثانية بصوت وحوار في مرة واحدة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3626,
+   "slug": "article-3626",
+   "title": "🦾 مكتبة مهارات مفتوحة تجعل الوكلاء يشغّلون الروبوتات!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3625,
+   "slug": "article-3625",
+   "title": "🐦 نموذج ذكاء مفتوح صغير يعمل على بطاقة واحدة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3624,
+   "slug": "article-3624",
+   "title": "🃏 بطاقة الشبكة نفسها تهرب بالمهاجم من الآلة الافتراضية!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3623,
+   "slug": "article-3623",
+   "title": "⚛️ هجوم سيبراني يعطل بريد وكالة الاندماج النووي البريطانية!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3622,
+   "slug": "article-3622",
+   "title": "🏨 اختراق نظام حجوزات يكشف بيانات نزلاء فنادق!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3621,
+   "slug": "article-3621",
+   "title": "📧 برمجية خبيثة تسللت إلى مثبتات بريد رسمية!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3620,
+   "slug": "article-3620",
+   "title": "🧩 وكلاء برمجة يبنون تطبيقات أعمالك بلغة طبيعية!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3619,
+   "slug": "article-3619",
+   "title": "🤖 اليابان تبني سلسلة إمداد كاملة لروبوتاتها البشرية!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3618,
+   "slug": "article-3618",
+   "title": "🗺️ 85 مليون دولار لخريطة واحدة تدير شبكات الذكاء!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r563-w563-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3617,
    "slug": "article-3617",
@@ -255,7 +355,7 @@
   {
    "id": 3592,
    "slug": "article-3592",
-   "title": "⚖️ محاكم دبي تطلق ثلاثة وكلاء ذكاء لخدماتها القضائية!",
+   "title": "🎓 تسع دورات ذكاء للمبتدئين وشهادة من «سامسونغ» و«إنتل»!",
    "date": "2026-12-14",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
