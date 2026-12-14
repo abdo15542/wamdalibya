@@ -1,7 +1,107 @@
 {
- "count": 3627,
- "generated": "2026-12-14T13:57:04.687012Z",
+ "count": 3637,
+ "generated": "2026-12-14T14:17:14.769027Z",
  "articles": [
+  {
+   "id": 3637,
+   "slug": "article-3637",
+   "title": "🛰️ أوروبا تحجز 22 إطلاقاً لشبكة اتصالات آمنة!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3636,
+   "slug": "article-3636",
+   "title": "🚀 لعبة مستعمرة فضائية تنطلق بعد 10 آلاف راغب!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3635,
+   "slug": "article-3635",
+   "title": "🦾 108 ملايين دولار لمصنع روبوتات جراحية!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3634,
+   "slug": "article-3634",
+   "title": "☁️ وكيل مكتبي يعالج 100 تريليون وحدة نص يومياً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3633,
+   "slug": "article-3633",
+   "title": "🗣️ منصة صوت عربية تفهم لهجات الخليج!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3632,
+   "slug": "article-3632",
+   "title": "🧸 ألعاب أطفال تتكلم بالذكاء تُسحب من المتجر!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3631,
+   "slug": "article-3631",
+   "title": "🎬 80 مليون دولار ترفع قيمة منصة دراما قصيرة 4.4 مرة!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3630,
+   "slug": "article-3630",
+   "title": "🔢 ذكاء يدّعي حل ثلاث مسائل رياضية عمرها قرون!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3629,
+   "slug": "article-3629",
+   "title": "🛑 كاليفورنيا تجهز زر إيقاف طارئ للذكاء الخطر!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3628,
+   "slug": "article-3628",
+   "title": "👓 نظارات ذكية ممنوعة داخل مصانع الرقائق!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r564-w564-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3627,
    "slug": "article-3627",
