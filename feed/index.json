@@ -1,7 +1,107 @@
 {
- "count": 3547,
- "generated": "2026-12-14T11:21:34.531230Z",
+ "count": 3557,
+ "generated": "2026-12-14T11:49:37.124106Z",
  "articles": [
+  {
+   "id": 3557,
+   "slug": "article-3557",
+   "title": "🛰️ صاروخ صيني يطلق 9 أقمار اتصالات دفعة واحدة!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3556,
+   "slug": "article-3556",
+   "title": "🔬 أول حاسوب كمومي من «غوغل» يسكن جامعة لا مختبرها!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3555,
+   "slug": "article-3555",
+   "title": "🎭 شخصية رقمية تتكلم 24 ساعة وتغير حركتها بأمرك!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3554,
+   "slug": "article-3554",
+   "title": "🏠 شاشة «أبل» المنزلية تتحدث الآن مع «تشات جي بي تي» و«كلود»!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3553,
+   "slug": "article-3553",
+   "title": "🎙️ «غوغل» تفرغ تسجيلاً من 8 ساعات وتوقت كل كلمة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3552,
+   "slug": "article-3552",
+   "title": "🛠️ «مايكروسوفت» تترك وكيل الذكاء يعمل بأداة واحدة فقط!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3551,
+   "slug": "article-3551",
+   "title": "🤖 ستة نماذج ذكاء تغادر «كوبايلوت» في يوم واحد!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3550,
+   "slug": "article-3550",
+   "title": "❤️ كاميرا عادية تقرأ نبضك ومشاعرك دون أي جهاز تلبسه!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3549,
+   "slug": "article-3549",
+   "title": "⚡ بريطانيا تتهم روسيا بمهاجمة قطاع طاقتها إلكترونياً!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3548,
+   "slug": "article-3548",
+   "title": "📵 عطل واحد أسقط «واتساب» و«إنستغرام» و«فيسبوك» معاً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r556-w556-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3547,
    "slug": "article-3547",
@@ -55,7 +155,7 @@
   {
    "id": 3542,
    "slug": "article-3542",
-   "title": "📞 4.5 مليون دولار لمنصة تعطي وكلاء الذكاء أرقام هواتف حقيقية!",
+   "title": "🧬 أربع جولات تمويل في ستة أشهر لذكاء يحاكي الخلية الحية!",
    "date": "2026-12-14",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
