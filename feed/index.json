@@ -1,7 +1,107 @@
 {
- "count": 3517,
- "generated": "2026-12-14T04:20:44.072204Z",
+ "count": 3527,
+ "generated": "2026-12-14T10:43:07.445698Z",
  "articles": [
+  {
+   "id": 3527,
+   "slug": "article-3527",
+   "title": "💳 بنك إماراتي يتيح لوكيل الذكاء التسوق ببطاقتك بحدود تضعها أنت!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3526,
+   "slug": "article-3526",
+   "title": "☁️ «هواوي كلاود» تطلق منصة «إيجنت آرتس» لوكلاء الذكاء في دبي!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3525,
+   "slug": "article-3525",
+   "title": "🇰🇷 كوريا الجنوبية تطلق «الذكاء الاصطناعي للجميع» مجاناً بالهاتف والتلفاز!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3524,
+   "slug": "article-3524",
+   "title": "🛡️ اختراق خوادم «إيثرسكان» بثغرتي «مايكروسوفت» الجديدتين!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3523,
+   "slug": "article-3523",
+   "title": "🚕 تطبيق «ماكسيم» يتعلم أماكنك المفضلة ويحجز بلمسة واحدة!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3522,
+   "slug": "article-3522",
+   "title": "🎵 ميزة «بكسل» لمعرفة الأغاني تحصل على صفحة غوص عميق!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3521,
+   "slug": "article-3521",
+   "title": "📰 شاشة هاتفك الرئيسية تتحول إلى صفحة جريدة ورقية!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3520,
+   "slug": "article-3520",
+   "title": "📱 هاتف أطفال بثيم «بوكيمون» وبطارية 5000 مللي أمبير!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3519,
+   "slug": "article-3519",
+   "title": "🏢 وكلاء «سيلزفورس» يصلون إلى سوق «أمازون» السحابي في نيوزيلندا!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3518,
+   "slug": "article-3518",
+   "title": "🤖 وكيل «كليك» ينقر ويسحب داخل تطبيقات هاتفك بنفسه!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r553-w553-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3517,
    "slug": "article-3517",
