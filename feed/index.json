@@ -1,7 +1,107 @@
 {
- "count": 3497,
- "generated": "2026-12-14T03:29:56.344662Z",
+ "count": 3507,
+ "generated": "2026-12-14T03:48:13.085358Z",
  "articles": [
+  {
+   "id": 3507,
+   "slug": "article-3507",
+   "title": "🏭 عصابة فدية تزعم سرقة 1.4 تيرابايت من مصنع طيران!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3506,
+   "slug": "article-3506",
+   "title": "🎙️ نموذج مجاني يفرغ الدارجة المغربية لحظة بلحظة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3505,
+   "slug": "article-3505",
+   "title": "⚖️ نموذج «كليف 2» يقرر ولا يكتب نصاً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3504,
+   "slug": "article-3504",
+   "title": "💧 وحدتان إماراتيتان تصنعان الماء من الهواء!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3503,
+   "slug": "article-3503",
+   "title": "🗣️ النسخة الثالثة من «فنار» العربي تأتي بنظام عميل!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3502,
+   "slug": "article-3502",
+   "title": "🇶🇦 قطر تطلق منصة وطنية لامتثال البيانات بالذكاء!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3501,
+   "slug": "article-3501",
+   "title": "🔑 «آي بي إم» تشتري حماية هوية وكلاء الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3500,
+   "slug": "article-3500",
+   "title": "🏭 توأم رقمي للمصنع يختبر الهجوم قبل وقوعه!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3499,
+   "slug": "article-3499",
+   "title": "🧾 اختراق تطبيق فواتير يوقف أنظمته احترازياً!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3498,
+   "slug": "article-3498",
+   "title": "👓 «سامسونغ» تمنع النظارات الذكية من مصانع رقائقها!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r551-w551-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3497,
    "slug": "article-3497",
