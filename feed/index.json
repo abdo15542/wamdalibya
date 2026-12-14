@@ -1,7 +1,107 @@
 {
- "count": 3557,
- "generated": "2026-12-14T11:49:37.124106Z",
+ "count": 3567,
+ "generated": "2026-12-14T12:07:27.023909Z",
  "articles": [
+  {
+   "id": 3567,
+   "slug": "article-3567",
+   "title": "🔐 الهند تحصن هوية مليار إنسان ضد حواسيب الكم!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3566,
+   "slug": "article-3566",
+   "title": "🎓 كندا تعلم شعبها الذكاء بدورة مجانية من 6 فصول!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3565,
+   "slug": "article-3565",
+   "title": "🧠 نموذج ذكاء مفتوح بلا أي تدريب على السلامة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3564,
+   "slug": "article-3564",
+   "title": "🎮 وكيل ذكاء راجع 400 ألف طلب ودمج 15 ألفاً وحده!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3563,
+   "slug": "article-3563",
+   "title": "📺 مفاتيح حماية الفيديو مخبأة في ملفات الشاشات نفسها!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3562,
+   "slug": "article-3562",
+   "title": "🗣️ نصف مليون إنسان قالوا للذكاء: نريد الأمان أولاً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3561,
+   "slug": "article-3561",
+   "title": "🧱 رد مزيف واحد يعطل جدار الحماية وشبكتك الخاصة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3560,
+   "slug": "article-3560",
+   "title": "🚨 ولاية أمريكية تعلن الطوارئ بسبب هجمات الذكاء!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3559,
+   "slug": "article-3559",
+   "title": "🔥 ثغرة بلا كلمة سر تفتح لوحة إدارة جدران الحماية!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3558,
+   "slug": "article-3558",
+   "title": "🚀 نموذج ذكاء جديد يعمل 24 ساعة على طلب واحد!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r557-w557-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3557,
    "slug": "article-3557",
