@@ -1,7 +1,107 @@
 {
- "count": 3397,
- "generated": "2026-12-14T00:15:51.502115Z",
+ "count": 3407,
+ "generated": "2026-12-14T00:40:27.953765Z",
  "articles": [
+  {
+   "id": 3407,
+   "slug": "article-3407",
+   "title": "📲 هاتف ذكاء اصطناعي للأعمال يُكشف عنه في دبي!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3406,
+   "slug": "article-3406",
+   "title": "🔍 هل يجد الذكاء الاصطناعي متجرك؟ أداة تفحص موقعك مجاناً!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3405,
+   "slug": "article-3405",
+   "title": "📱 سبع مزايا جديدة تصل هواتف أندرويد هذا الشهر!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3404,
+   "slug": "article-3404",
+   "title": "⚖️ عصابة فدية تزعم سرقة 70 ألف سجل من مكتب محاماة إماراتي!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3403,
+   "slug": "article-3403",
+   "title": "🛰️ هاتفك يتصل بالقمر مباشرة: خدمة جديدة في سيشل!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3402,
+   "slug": "article-3402",
+   "title": "🤖 وكيلك الذكي يحصل على هاتف أندرويد خاص في السحابة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3401,
+   "slug": "article-3401",
+   "title": "🔑 رابط إلغاء اشتراك يفتح حسابك في منصة أسئلة شهيرة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3400,
+   "slug": "article-3400",
+   "title": "📡 اسم شبكة طويل يقتل موجه «تيندا» ولا إصلاح حتى الآن!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3399,
+   "slug": "article-3399",
+   "title": "☁️ عطل تخزين يوقف عشرات خدمات سحابة «مايكروسوفت»!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3398,
+   "slug": "article-3398",
+   "title": "👓 «أبل» تجهّز نظارة ذكية وروبوتاً منزلياً لعام 2027!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r541-w541-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3397,
    "slug": "article-3397",
