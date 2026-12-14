@@ -1,7 +1,107 @@
 {
- "count": 3467,
- "generated": "2026-12-14T02:34:28.757691Z",
+ "count": 3477,
+ "generated": "2026-12-14T02:52:06.088298Z",
  "articles": [
+  {
+   "id": 3477,
+   "slug": "article-3477",
+   "title": "🎓 جامعات هندية تستثمر في شركات طلابها العميقة!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3476,
+   "slug": "article-3476",
+   "title": "🔗 مئات الملايين لوصل ألف رقاقة ذكاء معاً!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3475,
+   "slug": "article-3475",
+   "title": "💻 6 ملايين يورو ليشحن وكيل البرمجة بأمان!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3474,
+   "slug": "article-3474",
+   "title": "👁️ بريطانيا تطلب مراقبة الذكاء حتى لو اختبأ!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3473,
+   "slug": "article-3473",
+   "title": "🏭 12.5 مليون لذكاء يصل المصانع ببعضها!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3472,
+   "slug": "article-3472",
+   "title": "📄 المحامون يراجعون عقوداً أكثر بنسبة 40% بالذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3471,
+   "slug": "article-3471",
+   "title": "📊 6% فقط يستخدمون الذكاء في عملهم كل يوم!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3470,
+   "slug": "article-3470",
+   "title": "🛡️ «تشات جي بي تي» يحذر ويوقف الحساب 24 ساعة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3469,
+   "slug": "article-3469",
+   "title": "🇪🇬 100 ألف يورو للشركات الناشئة في مصر دون حصة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3468,
+   "slug": "article-3468",
+   "title": "🔬 1.2 مليار دولار لذكاء يدير التجارب وحده!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r548-w548-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3467,
    "slug": "article-3467",
@@ -75,7 +175,7 @@
   {
    "id": 3460,
    "slug": "article-3460",
-   "title": "🛡️ 90 مليوناً لحماية وكلاء الذكاء من الانفلات!",
+   "title": "🧾 اختبار أمني يكشف اختراق أنظمة فواتير الزبائن!",
    "date": "2026-12-14",
    "category": "security",
    "category_name": "الأمن السيبراني",
