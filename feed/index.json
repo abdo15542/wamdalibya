@@ -1,7 +1,107 @@
 {
- "count": 3587,
- "generated": "2026-12-14T12:42:09.995266Z",
+ "count": 3597,
+ "generated": "2026-12-14T12:58:32.670098Z",
  "articles": [
+  {
+   "id": 3597,
+   "slug": "article-3597",
+   "title": "🧳 تمويل لذكاء يرسم رحلتك ويبيعك أدلة الخبراء المحليين!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3596,
+   "slug": "article-3596",
+   "title": "🔀 24.7 مليون دولار لمنصة واحدة تدير كل نماذج شركتك!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3595,
+   "slug": "article-3595",
+   "title": "⚡ 10.5 مليون دولار لرقائق تخفض هدر طاقة معالجات الذكاء!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3594,
+   "slug": "article-3594",
+   "title": "💾 شريحة ذكاء طرفي تكمل تصميمها وتستهدف إنتاج 2027!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3593,
+   "slug": "article-3593",
+   "title": "🛰️ 32 مليون دولار لشراء حواسيب أقمار تقاوم الإشعاع!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3592,
+   "slug": "article-3592",
+   "title": "📞 4.5 مليون دولار لأرقام هاتف خاصة بوكلاء الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3591,
+   "slug": "article-3591",
+   "title": "🧰 ملايين الدولارات لمنصة تجمع 2000 نموذج ذكاء للمطورين!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3590,
+   "slug": "article-3590",
+   "title": "🧬 12.5 مليون دولار لتدريب الذكاء على قرارات العلم والطب!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3589,
+   "slug": "article-3589",
+   "title": "🎙️ مليون دولار لذكاء صوتي يفهم لهجات الشرق الأوسط!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3588,
+   "slug": "article-3588",
+   "title": "🌐 60 مليون دولار لألياف ضوئية تربط مراكز بيانات الذكاء!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r560-w560-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3587,
    "slug": "article-3587",
