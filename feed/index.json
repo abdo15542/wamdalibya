@@ -1,7 +1,107 @@
 {
- "count": 3407,
- "generated": "2026-12-14T00:40:27.953765Z",
+ "count": 3417,
+ "generated": "2026-12-14T00:57:46.098497Z",
  "articles": [
+  {
+   "id": 3417,
+   "slug": "article-3417",
+   "title": "🦾 «أنجل روبوتيكس» تبيع عضلات روبوتاتها الطبية للعالم!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3416,
+   "slug": "article-3416",
+   "title": "🚁 مسيرة تنقل الدم بين جزر إيطاليا في 40 دقيقة بدل 150!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3415,
+   "slug": "article-3415",
+   "title": "🚗 «فولكسفاغن» تصمم شرائح سياراتها بنفسها باسم «لامبدا 51»!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3414,
+   "slug": "article-3414",
+   "title": "🇶🇦 «روبيكس ستوديو» يبني شركات ناشئة قطرية حتى 750 ألف دولار!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3413,
+   "slug": "article-3413",
+   "title": "🏛️ أبوظبي تطلق «فطين» ومساعد مشتريات حكومي بالذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3412,
+   "slug": "article-3412",
+   "title": "🏢 «دو» تطلق ذراعاً مستقلة لمراكز بيانات الذكاء في الإمارات!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3411,
+   "slug": "article-3411",
+   "title": "📉 شحنات الهواتف في الصين تهبط 30.7% في شهر واحد!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3410,
+   "slug": "article-3410",
+   "title": "☁️ «ميزو» تغلق خدمتها السحابية خارج الصين مطلع 2027!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3409,
+   "slug": "article-3409",
+   "title": "🧬 روبوتات صغيرة تتجمع داخل الأمعاء وتعالج جروحها بالكهرباء!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3408,
+   "slug": "article-3408",
+   "title": "📱 «أندرويد 18» يصل تجريبياً بحماية أقوى لخصوصيتك!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r542-w542-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3407,
    "slug": "article-3407",
