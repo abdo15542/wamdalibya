@@ -1,7 +1,207 @@
 {
- "count": 3647,
- "generated": "2026-12-14T14:36:29.052962Z",
+ "count": 3667,
+ "generated": "2026-12-14T17:04:52.968406Z",
  "articles": [
+  {
+   "id": 3667,
+   "slug": "article-3667",
+   "title": "🚢 عامل ذكاء يدير شحنتك من البريد إلى التسليم!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3666,
+   "slug": "article-3666",
+   "title": "🔐 سلسلة كتل بتوقيعين تحرسها من حواسيب الكم!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3665,
+   "slug": "article-3665",
+   "title": "🧩 ألعاب بلا شاشات تجمع 65 مليون دولار!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3664,
+   "slug": "article-3664",
+   "title": "📶 الإمارات ترسم طريق شبكتها من الجيل الخامس إلى السادس!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3663,
+   "slug": "article-3663",
+   "title": "🏗️ ذكاء مصمم لعمليات شركتك لا منتج جاهز للجميع!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3662,
+   "slug": "article-3662",
+   "title": "🧲 قلب مغناطيسي كوري يصل إلى سيارة سعودية كهربائية!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3661,
+   "slug": "article-3661",
+   "title": "🧪 محاكاة تكشف التغيير الخطر قبل أن يعطل خدمتك!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3660,
+   "slug": "article-3660",
+   "title": "🏋️ تمرين بالحصة لا اشتراك سنوي يضيع عليك!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3659,
+   "slug": "article-3659",
+   "title": "⚛️ مليون كيوبت في ثلاجة واحدة بحجم أصغر عشر مرات!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3658,
+   "slug": "article-3658",
+   "title": "🇪🇬 ادخار مصري متوافق مع الشريعة يجمع 7.4 مليون دولار!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r567-w567-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3657,
+   "slug": "article-3657",
+   "title": "🏔️ قواعد بيانات ونماذج ذكاء بلا احتكار مورد واحد!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3656,
+   "slug": "article-3656",
+   "title": "👓 ذكاء يعيش في الكاميرا والنظارة لا مركز البيانات!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3655,
+   "slug": "article-3655",
+   "title": "💎 وكيلة ذكاء تتكلم 60 لغة عن الفخامة الفرنسية!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3654,
+   "slug": "article-3654",
+   "title": "🏥 علاجات معقدة تخرج من المستشفى إلى البيت!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3653,
+   "slug": "article-3653",
+   "title": "🗄️ 500 مليون دولار لقاعدة بيانات تجيب في أقل من ثانية!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3652,
+   "slug": "article-3652",
+   "title": "🛒 أليكسا تقارن الأسعار وتتذكر مشترياتك!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3651,
+   "slug": "article-3651",
+   "title": "🧠 وكيل ذكاء يحتاج قاموس شركتك لا بياناتها فقط!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3650,
+   "slug": "article-3650",
+   "title": "🏦 مجموعة مالية مصرية تنقل ذكاءها إلى سحابة أمازون!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3649,
+   "slug": "article-3649",
+   "title": "☀️ طقس الشمس والعواصف داخل نظارة ذكية!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3648,
+   "slug": "article-3648",
+   "title": "📈 وكيل ذكاء يجهز صفقات الغد قبل بدء العمل!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r566-w566-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3647,
    "slug": "article-3647",
@@ -25,7 +225,7 @@
   {
    "id": 3645,
    "slug": "article-3645",
-   "title": "📵 واتساب وإنستغرام وفيسبوك تتعطل في الهند ودول أخرى!",
+   "title": "🧾 بريد عملائك وملفاتهم ومهامك في منصة محاسبة واحدة!",
    "date": "2026-12-14",
    "category": "apps",
    "category_name": "التطبيقات والمنصات",
@@ -95,7 +295,7 @@
   {
    "id": 3638,
    "slug": "article-3638",
-   "title": "🤖 صانعة سيارات تطلق علامة روبوتات تعمل في مصنعها!",
+   "title": "🔬 ماء عادي يرتب بلورات أشباه الموصلات بدقة شبه كاملة!",
    "date": "2026-12-14",
    "category": "science",
    "category_name": "العلوم والابتكار",
