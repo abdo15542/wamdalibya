@@ -1,7 +1,107 @@
 {
- "count": 3667,
- "generated": "2026-12-14T17:04:52.968406Z",
+ "count": 3677,
+ "generated": "2026-12-14T22:36:41.960508Z",
  "articles": [
+  {
+   "id": 3677,
+   "slug": "article-3677",
+   "title": "📚 تحديث مساعد بحث خبيث يسرق متصفحك وحافظتك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3676,
+   "slug": "article-3676",
+   "title": "🏥 ثلاث ضربات سيبرانية في ثلاثة أشهر لصور المرضى!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3675,
+   "slug": "article-3675",
+   "title": "🚦 كاميرا سعودية تخفض السرعة الزائدة 80 في المئة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3674,
+   "slug": "article-3674",
+   "title": "🛒 كاميرات المتجر القديمة تكشف الرف الفارغ!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3673,
+   "slug": "article-3673",
+   "title": "⚛️ مفاعل نووي صغير يجمع 465 مليون دولار في أشهر!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3672,
+   "slug": "article-3672",
+   "title": "🔓 مورد خفي زود برنامج تجسس بمفاتيح اختراق الهواتف!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3671,
+   "slug": "article-3671",
+   "title": "📧 بريد مزيف يمر بختم مايكروسوفت نفسه!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3670,
+   "slug": "article-3670",
+   "title": "🛡️ ضرب عصابة فدية أغلقت 300 خادم واعتقلت مضيفها!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3669,
+   "slug": "article-3669",
+   "title": "💎 ألماس مختبري يبرد رقائق الذكاء أسرع من النحاس!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3668,
+   "slug": "article-3668",
+   "title": "🔍 محرك بحث بالذكاء قيمته 35 مليار دولار!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r568-w568-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3667,
    "slug": "article-3667",
