@@ -1,7 +1,107 @@
 {
- "count": 3417,
- "generated": "2026-12-14T00:57:46.098497Z",
+ "count": 3427,
+ "generated": "2026-12-14T01:19:39.496294Z",
  "articles": [
+  {
+   "id": 3427,
+   "slug": "article-3427",
+   "title": "🏦 وكيل ذكاء قضى 54 ساعة داخل شركة مالية ووصل 15.6 مليون سجل!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3426,
+   "slug": "article-3426",
+   "title": "⚖️ بريطانيا تحقق مع «ميتا» لحجبها وكلاء منافسين عن واتساب!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3425,
+   "slug": "article-3425",
+   "title": "💻 مساعد برمجة يكتب برنامجاً صغيراً بدل الرجوع للنموذج كل مرة!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3424,
+   "slug": "article-3424",
+   "title": "🎮 لعبة «تيتريس» تشتت وكلاء ذكاء مهاجمين عن الاختراق!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3423,
+   "slug": "article-3423",
+   "title": "🚕 وكيل «كريم» يحجز رحلتك ويطلب طعامك بمحادثة واحدة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3422,
+   "slug": "article-3422",
+   "title": "₿ عمالقة المال يمولون حماية «بيتكوين» من ذكاء كاسر للتشفير!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3421,
+   "slug": "article-3421",
+   "title": "🧮 أصعب مقرر رياضيات يجذب 70 طالباً رغم صعود الذكاء!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3420,
+   "slug": "article-3420",
+   "title": "🔐 أكثر من 100 مليون مستخدم قد يكونون قاصرين!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3419,
+   "slug": "article-3419",
+   "title": "📊 99٪ من الشركات واجهت خطأ من وكلاء الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3418,
+   "slug": "article-3418",
+   "title": "🚖 قطة توقف سيارة ذاتية القيادة دقيقتين في ميامي!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r543-w543-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3417,
    "slug": "article-3417",
