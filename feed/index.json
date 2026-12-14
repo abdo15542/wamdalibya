@@ -1,7 +1,107 @@
 {
- "count": 3677,
- "generated": "2026-12-14T22:36:41.960508Z",
+ "count": 3687,
+ "generated": "2026-12-14T23:04:15.341355Z",
  "articles": [
+  {
+   "id": 3687,
+   "slug": "article-3687",
+   "title": "☁️ شروط جديدة تقول إن روابط موقعك بيانات لشركة الحماية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3686,
+   "slug": "article-3686",
+   "title": "💻 وكلاء الذكاء ينفذون أكثر من نصف أوامر حواسيب العمل!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3685,
+   "slug": "article-3685",
+   "title": "🤖 وكيل مفتوح المصدر يتعلم من خبرته ويتذكرك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3684,
+   "slug": "article-3684",
+   "title": "🎬 استوديو فيديو بالذكاء يعدل طبقة واحدة دون إعادة الكل!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3683,
+   "slug": "article-3683",
+   "title": "🧭 أداة تراقب قرارات الذكاء قبل أن تغير منتجك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3682,
+   "slug": "article-3682",
+   "title": "🔗 رابط مراجعة شيفرة مزيف يخفي أمراً خبيثاً عن عينيك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3681,
+   "slug": "article-3681",
+   "title": "💬 بريطانيا تجبر «واتساب» على إبقاء وكلاء الذكاء المنافسين!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3680,
+   "slug": "article-3680",
+   "title": "🧠 نموذج صيني يطلب أدواته كلها دفعة واحدة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3679,
+   "slug": "article-3679",
+   "title": "✨ وكيل «جيميني» ينجز مهامك بعد أن تغلق المكالمة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3678,
+   "slug": "article-3678",
+   "title": "🖥️ ذكاء يشاهد شاشتك مباشرة وينقر أسرع 17 مرة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r569-w569-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3677,
    "slug": "article-3677",
