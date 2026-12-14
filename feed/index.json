@@ -1,7 +1,107 @@
 {
- "count": 3567,
- "generated": "2026-12-14T12:07:27.023909Z",
+ "count": 3577,
+ "generated": "2026-12-14T12:24:31.649924Z",
  "articles": [
+  {
+   "id": 3577,
+   "slug": "article-3577",
+   "title": "🏠 سيارة «تسلا» تنهي رحلتها داخل مرآب بيتك بنفسها!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3576,
+   "slug": "article-3576",
+   "title": "🚗 بعد 12 عاماً و4 مليارات: «فاراداي فيوتشر» تبيع صناعة سياراتها!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3575,
+   "slug": "article-3575",
+   "title": "🤖 روبوت بوزن 14 كيلوغراماً يمشي ويزحف ويستدعي دروناً ليحمله!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3574,
+   "slug": "article-3574",
+   "title": "⭐ لعبة نجمة تحقيق الأمنيات تصل اليوم إلى منصات الألعاب!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3573,
+   "slug": "article-3573",
+   "title": "🚔 اعتقال في المغرب يفكك عصابة فدية سرقت بيانات 100 ألف مريض!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3572,
+   "slug": "article-3572",
+   "title": "🛡️ هجمات الذكاء تضرب ولايات أمريكية وترامب يأمر بمراجعة شاملة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3571,
+   "slug": "article-3571",
+   "title": "🧒 لجنة علمية تحذر: 10 مخاطر للذكاء على الأطفال!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3570,
+   "slug": "article-3570",
+   "title": "🔤 خط كل هاتف وحاسوب ينتقل من «مايكروسوفت» إلى جهة محايدة!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3569,
+   "slug": "article-3569",
+   "title": "🏛️ ذكاء اصطناعي يوثق تراث مصر والسعودية ويفتح المتاحف للجميع!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3568,
+   "slug": "article-3568",
+   "title": "🌿 مصر والإمارات: ذكاء يصدر الموافقة البيئية في أقل من 6 أيام!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r558-w558-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3567,
    "slug": "article-3567",
