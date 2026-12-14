@@ -1,7 +1,107 @@
 {
- "count": 3387,
- "generated": "2026-12-13T18:50:22.061635Z",
+ "count": 3397,
+ "generated": "2026-12-14T00:15:51.502115Z",
  "articles": [
+  {
+   "id": 3397,
+   "slug": "article-3397",
+   "title": "📱 تطبيق حكومي قطري يضيف 10 خدمات ويتحدث 11 لغة!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3396,
+   "slug": "article-3396",
+   "title": "🔑 329 مفتاح ذكاء اصطناعي سُرق من سجلات نصية مكشوفة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3395,
+   "slug": "article-3395",
+   "title": "🧠 شركة تبيع اشتراكها بنموذج منافسها وتخفض الكلفة 72٪!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3394,
+   "slug": "article-3394",
+   "title": "💻 وكلاء ذكاء يعيدون بناء البرامج بكود أقل بنسبة 59٪!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3393,
+   "slug": "article-3393",
+   "title": "🚖 سيول تشغّل سيارات أجرة بلا سائق من المستوى الرابع!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3392,
+   "slug": "article-3392",
+   "title": "🤖 إضافة وكيل ذكاء تشغّل أوامر على جهازك دون أن تسألك!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3391,
+   "slug": "article-3391",
+   "title": "🎮 مدير خوادم لعبة يسمح بتعديل مهام غيرك وحذف تحققهم!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3390,
+   "slug": "article-3390",
+   "title": "🛡️ تطبيق حماية الخصوصية نفسه يرفع صلاحيات المهاجم!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3389,
+   "slug": "article-3389",
+   "title": "🧩 إضافة ووردبريس تفتح باب موقعك دون تسجيل دخول!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3388,
+   "slug": "article-3388",
+   "title": "📞 حساب زبون عادي يشغّل أوامر على خادم المكالمات!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r540-w540-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3387,
    "slug": "article-3387",
