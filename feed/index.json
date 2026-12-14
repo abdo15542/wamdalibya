@@ -1,7 +1,107 @@
 {
- "count": 3487,
- "generated": "2026-12-14T03:11:58.292007Z",
+ "count": 3497,
+ "generated": "2026-12-14T03:29:56.344662Z",
  "articles": [
+  {
+   "id": 3497,
+   "slug": "article-3497",
+   "title": "💻 ألواح هواوي تدعم الآن نحو 600 تطبيق حاسوب!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3496,
+   "slug": "article-3496",
+   "title": "📷 شحنات الكاميرات اليابانية إلى الصين تنهار 49%!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3495,
+   "slug": "article-3495",
+   "title": "🖥️ جهاز واحد جاهز لتشغيل وكلاء الشركات داخل مقرك!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3494,
+   "slug": "article-3494",
+   "title": "🎙️ تفريغ صوتي مفتوح يدعم العربية ويوقت كل كلمة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3493,
+   "slug": "article-3493",
+   "title": "🎬 رسوم وحركة وصوت وترجمة في ملف كود واحد!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3492,
+   "slug": "article-3492",
+   "title": "💰 47.2 مليون دولار لشركات عربية ناشئة في 12 يوماً!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3491,
+   "slug": "article-3491",
+   "title": "📱 استثمر في بورصة أبوظبي من 100 درهم عبر تطبيق حكومي!",
+   "date": "2026-12-14",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3490,
+   "slug": "article-3490",
+   "title": "🏭 خط ثانٍ في سنغافورة لقواعد رقائق الذكاء العملاقة!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3489,
+   "slug": "article-3489",
+   "title": "🌕 كازاخستان الدولة 79 في اتفاقيات استكشاف القمر!",
+   "date": "2026-12-14",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3488,
+   "slug": "article-3488",
+   "title": "🔓 ثغرة آيفون بلا إصلاح تفتح ملفات التطبيقات الأخرى!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r550-w550-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3487,
    "slug": "article-3487",
