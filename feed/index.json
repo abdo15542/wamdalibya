@@ -1,7 +1,107 @@
 {
- "count": 3577,
- "generated": "2026-12-14T12:24:31.649924Z",
+ "count": 3587,
+ "generated": "2026-12-14T12:42:09.995266Z",
  "articles": [
+  {
+   "id": 3587,
+   "slug": "article-3587",
+   "title": "🤖 شركة تنفق 47 ألف دولار شهرياً على نماذج الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3586,
+   "slug": "article-3586",
+   "title": "🎮 لعبة واحدة تحتاج 250 غيغابايت على قرصك!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3585,
+   "slug": "article-3585",
+   "title": "⏱️ اختبار ميلي ثانية واحدة يفضح رقائق «إنفيديا» المهربة!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3584,
+   "slug": "article-3584",
+   "title": "💻 مركز تميز يجمع «إف بي تي» و«غيت هاب» لبرمجة بالذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3583,
+   "slug": "article-3583",
+   "title": "🔌 15 مليون يورو حكومية تنقذ شركة رقائق من التوقف!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3582,
+   "slug": "article-3582",
+   "title": "🏥 350 ألف يورو لجهاز يسهّل إدخال أنبوب التنفس!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3581,
+   "slug": "article-3581",
+   "title": "🧾 مكتب محاسبة بالذكاء يدخل مسرعة عالمية بـ500 ألف دولار!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3580,
+   "slug": "article-3580",
+   "title": "📈 890 ألف يورو لذكاء يتنبأ بتدفق أموال الصناديق!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3579,
+   "slug": "article-3579",
+   "title": "🦾 عقل روبوت «إل جي» يحصل على أول شهادة سلامة عالمية!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3578,
+   "slug": "article-3578",
+   "title": "💰 صندوق 50 مليون دولار في سنغافورة للروبوتات والرقائق!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r559-w559-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3577,
    "slug": "article-3577",
