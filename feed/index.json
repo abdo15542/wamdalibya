@@ -1,7 +1,107 @@
 {
- "count": 3447,
- "generated": "2026-12-14T01:55:06.506718Z",
+ "count": 3457,
+ "generated": "2026-12-14T02:14:50.799389Z",
  "articles": [
+  {
+   "id": 3457,
+   "slug": "article-3457",
+   "title": "⚛️ مركز حاسوب كمي وطني جديد في أذربيجان!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3456,
+   "slug": "article-3456",
+   "title": "🤖 روبوتات توصيل ذاتية تصل مدينة دبي للإنترنت!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3455,
+   "slug": "article-3455",
+   "title": "🚗 منصة أبوظبي للمركبات الذاتية تتوسع إلى الجو والبحر!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3454,
+   "slug": "article-3454",
+   "title": "🏠 57 وكيل ذكاء يبيعون عقارات دبي!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3453,
+   "slug": "article-3453",
+   "title": "🔌 50 مليون روبية لتصميم الرقائق في باكستان!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3452,
+   "slug": "article-3452",
+   "title": "🏢 منصة استثمار بالذكاء تنقل مقرها من فرنسا إلى الدوحة!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3451,
+   "slug": "article-3451",
+   "title": "💻 وكيل برمجة يكمل مهمته الطويلة وتوجهه أثناء العمل!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3450,
+   "slug": "article-3450",
+   "title": "🧠 نماذج صينية كبرى تعمل على رقائق «هواوي»!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3449,
+   "slug": "article-3449",
+   "title": "📱 7832 صوتاً تحسم أفضل هواتف 2026!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3448,
+   "slug": "article-3448",
+   "title": "🌍 قادة العالم يطالبون شركات الذكاء بوقف الهجمات!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r546-w546-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3447,
    "slug": "article-3447",
