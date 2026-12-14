@@ -1,7 +1,107 @@
 {
- "count": 3527,
- "generated": "2026-12-14T10:43:07.445698Z",
+ "count": 3537,
+ "generated": "2026-12-14T11:00:42.741946Z",
  "articles": [
+  {
+   "id": 3537,
+   "slug": "article-3537",
+   "title": "📚 فاتورة خوادم «ويكيبيديا» تتضاعف ثلاث مرات بسبب الذكاء!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3536,
+   "slug": "article-3536",
+   "title": "🛡️ هجوم إلكتروني عطّل 11 ألف مودم أعمال دفعة واحدة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3535,
+   "slug": "article-3535",
+   "title": "🔀 بوابة واحدة توصل شركتك بأكثر من 140 مزود ذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3534,
+   "slug": "article-3534",
+   "title": "🎙️ مليون دولار لذكاء صوتي يفهم اللهجات ويبدل اللغات في الجملة!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3533,
+   "slug": "article-3533",
+   "title": "💰 150 مليون دولار لمنصة ذكاء ترسم خريطة صفقات المستثمرين!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3532,
+   "slug": "article-3532",
+   "title": "🐕 شركة سيارات تطلق علامة روبوتات وكلباً آلياً للمستهلكين!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3531,
+   "slug": "article-3531",
+   "title": "🤖 روبوت توصيل يمشي على الرصيف ويسرع على الطريق ويدخل المطعم!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3530,
+   "slug": "article-3530",
+   "title": "👓 رسائل «كاكاو توك» وخرائط المشاة تصلان إلى نظارات الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3529,
+   "slug": "article-3529",
+   "title": "📱 «ون بلس توربو 7 برو» بشاشة 185 هرتز وكاميرا 200 ميغابكسل!",
+   "date": "2026-12-14",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3528,
+   "slug": "article-3528",
+   "title": "🚗 هواتف «أندرويد 10» تخسر «أندرويد أوتو» في سياراتها!",
+   "date": "2026-12-14",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r554-w554-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3527,
    "slug": "article-3527",
