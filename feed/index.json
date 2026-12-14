@@ -1,7 +1,107 @@
 {
- "count": 3687,
- "generated": "2026-12-14T23:04:15.341355Z",
+ "count": 3697,
+ "generated": "2026-12-14T23:33:48.917553Z",
  "articles": [
+  {
+   "id": 3697,
+   "slug": "article-3697",
+   "title": "🛰️ تسعة أقمار إنترنت صينية جديدة في المدار!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3696,
+   "slug": "article-3696",
+   "title": "🛡️ اكتب بنفسك قانون صد الهجمات على شبكتك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3695,
+   "slug": "article-3695",
+   "title": "🧭 «كلود» يختار نموذجه بنفسه حسب مهمتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3694,
+   "slug": "article-3694",
+   "title": "🔓 تغيير أقل من 0.4 في المئة يزيل رفض النموذج!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3693,
+   "slug": "article-3693",
+   "title": "💾 وكيل برمجة يكتب 287 غيغابايت لسجل صغير!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3692,
+   "slug": "article-3692",
+   "title": "🏥 مستشفيات فقيرة لا تستطيع مراقبة ذكاءها الطبي!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3691,
+   "slug": "article-3691",
+   "title": "🪪 من أرسل وكيل الذكاء؟ الهوية الحكومية تجيب!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3690,
+   "slug": "article-3690",
+   "title": "📚 خطة لشراء ومسح 20 مليون كتاب لتدريب الذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3689,
+   "slug": "article-3689",
+   "title": "🧊 نموذج يحوّل صورك إلى مجسم يفككه الروبوت!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3688,
+   "slug": "article-3688",
+   "title": "📱 تحديث آيفون جديد يصلح أكثر من 125 ثغرة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r570-w570-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3687,
    "slug": "article-3687",
