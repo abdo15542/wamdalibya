@@ -1,7 +1,107 @@
 {
- "count": 3637,
- "generated": "2026-12-14T14:17:14.769027Z",
+ "count": 3647,
+ "generated": "2026-12-14T14:36:29.052962Z",
  "articles": [
+  {
+   "id": 3647,
+   "slug": "article-3647",
+   "title": "⚛️ كيوبتات القط تخفض عتاد الحوسبة الكمومية 39 مرة!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3646,
+   "slug": "article-3646",
+   "title": "⚡ الرياض تستضيف مؤتمر الشبكات الذكية والذكاء!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3645,
+   "slug": "article-3645",
+   "title": "📵 واتساب وإنستغرام وفيسبوك تتعطل في الهند ودول أخرى!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3644,
+   "slug": "article-3644",
+   "title": "⚡ بطاريات بنصف الوزن وثلاثة أضعاف القدرة تُباع بمليونين!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3643,
+   "slug": "article-3643",
+   "title": "🔋 لكل بطارية سيارة كهربائية هوية رقمية ورمز!",
+   "date": "2026-12-14",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3642,
+   "slug": "article-3642",
+   "title": "🌍 أكثر من 80 في المئة من اقتصاد الخليج في مرمى الذكاء!",
+   "date": "2026-12-14",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3641,
+   "slug": "article-3641",
+   "title": "💳 شركة بطاقات مصرية تتوسع إلى السعودية والمغرب!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3640,
+   "slug": "article-3640",
+   "title": "💴 مدفوعات بالعملات المستقرة تتجه إلى الشرق الأوسط!",
+   "date": "2026-12-14",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3639,
+   "slug": "article-3639",
+   "title": "🏥 بيانات نصف مليون مريض سُرقت من خوادم مستأجرة!",
+   "date": "2026-12-14",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3638,
+   "slug": "article-3638",
+   "title": "🤖 صانعة سيارات تطلق علامة روبوتات تعمل في مصنعها!",
+   "date": "2026-12-14",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r565-w565-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3637,
    "slug": "article-3637",
