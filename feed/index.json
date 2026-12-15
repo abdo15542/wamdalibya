@@ -1,7 +1,107 @@
 {
- "count": 4187,
- "generated": "2026-12-15T21:18:51.292578Z",
+ "count": 4197,
+ "generated": "2026-12-15T21:43:46.807053Z",
  "articles": [
+  {
+   "id": 4197,
+   "slug": "article-4197",
+   "title": "🚀 صاروخ انطلق سراً بقمر لعميل لا يعرف اسمه!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4196,
+   "slug": "article-4196",
+   "title": "🏜️ حملة شمال أفريقيا تصل لعبة مدفعية في مارس!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4195,
+   "slug": "article-4195",
+   "title": "🐱 لعبة إنقاذ قطط لا تلعب إلا باثنين معاً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4194,
+   "slug": "article-4194",
+   "title": "🏚️ رعب نفسي من 1998 يعود محسناً إلى منصات اليوم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4193,
+   "slug": "article-4193",
+   "title": "🧭 ذكاء يختار نموذجه وحده لكل محادثة عمل!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4192,
+   "slug": "article-4192",
+   "title": "⚖️ بريطانيا تأمر «ميتا» بفتح واتساب لوكلاء منافسين!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4191,
+   "slug": "article-4191",
+   "title": "📷 صوّر أي شيء في متصفحك فيبحث لك بالصورة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4190,
+   "slug": "article-4190",
+   "title": "💻 ذكاء يقرأ بريدك وملاحظاتك ويعمل على حاسوبك مجاناً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4189,
+   "slug": "article-4189",
+   "title": "📱 صف أداة هاتفك بكلماتك فيصنعها الذكاء على شاشتك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4188,
+   "slug": "article-4188",
+   "title": "🎼 ذكاء يخطط أغنيتك قبل أول نغمة ويحرر مقطعاً واحداً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4187,
    "slug": "article-4187",
