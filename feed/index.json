@@ -1,7 +1,107 @@
 {
- "count": 4077,
- "generated": "2026-12-15T16:01:23.580329Z",
+ "count": 4087,
+ "generated": "2026-12-15T16:56:14.366835Z",
  "articles": [
+  {
+   "id": 4087,
+   "slug": "article-4087",
+   "title": "🛡️ أداة تراقب أجهزة لينكس بحثاً عن علامات الاختراق!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4086,
+   "slug": "article-4086",
+   "title": "🖥️ حاسوب أبل المصغر يجمع في أمريكا لأول مرة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4085,
+   "slug": "article-4085",
+   "title": "🏭 مصنع شاشات قديم يتحول إلى رقائق طاقة للذكاء!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4084,
+   "slug": "article-4084",
+   "title": "🔬 مفتاح كيميائي أول لبروتين سرطان عصي على الأدوية!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4083,
+   "slug": "article-4083",
+   "title": "🚀 أوروبا تريد إرسال روادها إلى الفضاء بنفسها!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4082,
+   "slug": "article-4082",
+   "title": "🎮 لعبة «قاتل الشياطين» الأولى على هاتفك في ربيع 2027!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4081,
+   "slug": "article-4081",
+   "title": "🛡️ وكلاء ذكاء يرقعون ثغرتك قبل صدور الإصلاح!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4080,
+   "slug": "article-4080",
+   "title": "🔓 مخترقون سرقوا بيانات عملاء عملاق تأمين عالمي!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4079,
+   "slug": "article-4079",
+   "title": "📦 طلبك يصل في 30 دقيقة في أكثر من 300 مدينة!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4078,
+   "slug": "article-4078",
+   "title": "🔓 مخترق يسرق سجلات مواقف 38679 سيارة في سنغافورة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r609-w609-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4077,
    "slug": "article-4077",
@@ -35,10 +135,10 @@
   {
    "id": 4074,
    "slug": "article-4074",
-   "title": "🔌 برمجيات شركتك الكبيرة تعمل فور توصيلها!",
+   "title": "🦾 6 ملايين دولار لروبوتات تتعلم من أخطائها في العمل الحقيقي!",
    "date": "2026-12-15",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-07.jpg",
    "fb_url": ""
   },
@@ -65,10 +165,10 @@
   {
    "id": 4071,
    "slug": "article-4071",
-   "title": "🧲 قلب مغناطيسي صغير يشغل سيارتك الكهربائية ومراكز الذكاء!",
+   "title": "♻️ كاميرا تقرأ لوحة هاتفك القديم وتخبرك بثمن معدنها!",
    "date": "2026-12-15",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r608-w608-04.jpg",
    "fb_url": ""
   },
