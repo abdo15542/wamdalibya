@@ -1,7 +1,107 @@
 {
- "count": 3877,
- "generated": "2026-12-15T07:18:40.141323Z",
+ "count": 3887,
+ "generated": "2026-12-15T07:39:22.754052Z",
  "articles": [
+  {
+   "id": 3887,
+   "slug": "article-3887",
+   "title": "💻 «تنسنت» تعيد تسمية أداة البرمجة بالذكاء وتطلق إصدارها الخامس!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3886,
+   "slug": "article-3886",
+   "title": "📱 لوحي «هونر» الصغير بشاشة 7.5 بوصة يفتح الحجز المسبق!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3885,
+   "slug": "article-3885",
+   "title": "📟 هاتف «سامسونغ» المتين القادم يمسح بطاقات «آر إف آي دي»!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3884,
+   "slug": "article-3884",
+   "title": "📝 «سامسونغ» توقف استيراد ملاحظاتك القديمة بعد يوليو 2027!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3883,
+   "slug": "article-3883",
+   "title": "🛡️ «ميتا» تخفي قوائم أصدقاء المراهقين في بريطانيا من 18 ديسمبر!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3882,
+   "slug": "article-3882",
+   "title": "🔍 فلوريدا تستدعي «ميتا» بسبب وكيلها «ميوز» وخصوصية الرسائل!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3881,
+   "slug": "article-3881",
+   "title": "☁️ «أمازون» تحجز 100 ميغاواط لمراكز بياناتها في سنغافورة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3880,
+   "slug": "article-3880",
+   "title": "🛑 زر إيقاف فوري يوقف وكيل الذكاء الاصطناعي المارق أثناء عمله!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3879,
+   "slug": "article-3879",
+   "title": "🧾 «سيلزفورس» تبيع وكلاء الذكاء الاصطناعي بالائتمان لا بالمقعد!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3878,
+   "slug": "article-3878",
+   "title": "📈 303 ملايين سهم من «أنثروبيك» تصبح قابلة للبيع اليوم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r589-w589-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3877,
    "slug": "article-3877",
