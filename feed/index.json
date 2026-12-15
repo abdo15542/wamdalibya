@@ -1,7 +1,107 @@
 {
- "count": 3737,
- "generated": "2026-12-15T01:12:10.712860Z",
+ "count": 3747,
+ "generated": "2026-12-15T01:38:57.363996Z",
  "articles": [
+  {
+   "id": 3747,
+   "slug": "article-3747",
+   "title": "🔩 نموذج «سيليكون كودر» ينافس العمالقة في برمجة الشرائح!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3746,
+   "slug": "article-3746",
+   "title": "🌐 معياران مفتوحان يجعلان وكلاء الذكاء يجدون الأدوات بثقة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3745,
+   "slug": "article-3745",
+   "title": "💳 اختراق معالج دفع واحد عرّض بيانات 575 ألف مسافر أوروبي!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3744,
+   "slug": "article-3744",
+   "title": "🏥 تسريب بيانات 2.2 مليون مريض عبر أداة دعم منصة دفع الفواتير!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3743,
+   "slug": "article-3743",
+   "title": "🛒 اختراق «غامتري» نسخ أسماء المستخدمين وكلمات مرورهم المشفرة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3742,
+   "slug": "article-3742",
+   "title": "✈️ سرقة بيانات ركاب «لوت» البولندية عبر شركة الشكاوى الخارجية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3741,
+   "slug": "article-3741",
+   "title": "🪟 «مودال» تفتح حواسيب «ويندوز» سحابية معزولة لوكلاء الذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3740,
+   "slug": "article-3740",
+   "title": "🧠 «خلايا روزيتا» تتكاثر ببطء كلما كبر نموذج الذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3739,
+   "slug": "article-3739",
+   "title": "💼 اختراق «ديلويت» كشف رواتب موظفيها وأرقام حساباتهم البنكية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3738,
+   "slug": "article-3738",
+   "title": "🤖 هجمات ذكاء اصطناعي اخترقت 80 نظاماً حكومياً أمريكياً في عطلة واحدة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3737,
    "slug": "article-3737",
