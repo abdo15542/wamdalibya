@@ -1,7 +1,107 @@
 {
- "count": 4137,
- "generated": "2026-12-15T19:07:24.878996Z",
+ "count": 4147,
+ "generated": "2026-12-15T19:31:25.574262Z",
  "articles": [
+  {
+   "id": 4147,
+   "slug": "article-4147",
+   "title": "📞 واتساب سيسأل المتصل المجهول: لماذا تتصل؟",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4146,
+   "slug": "article-4146",
+   "title": "💧 أول علاج يستهدف سبب جفاف العين والفم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4145,
+   "slug": "article-4145",
+   "title": "🩸 قرص يومي يخفف نوبات فقر الدم المنجلي!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4144,
+   "slug": "article-4144",
+   "title": "🎁 ذكاء مجاني بالكامل تدفع ثمنه الإعلانات!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4143,
+   "slug": "article-4143",
+   "title": "🫀 ذكاء يرى في أشعة القلب ما لا تراه العين!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4142,
+   "slug": "article-4142",
+   "title": "🛡️ 150 مليون دولار لصد انتحال المديرين بالذكاء!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4141,
+   "slug": "article-4141",
+   "title": "⭐ سحابتان مظلمتان تخفيان نجوماً تولد الآن!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4140,
+   "slug": "article-4140",
+   "title": "🛒 تسرب بيانات 1.29 مليون حساب في متجر مشروبات!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4139,
+   "slug": "article-4139",
+   "title": "🖥️ حاسوب بذاكرة 128 غيغابايت يشغل الذكاء محلياً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4138,
+   "slug": "article-4138",
+   "title": "💻 حاسوب ينطوي 360 درجة ويصير لوحياً!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r615-w615-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4137,
    "slug": "article-4137",
