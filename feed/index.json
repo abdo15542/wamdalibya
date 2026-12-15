@@ -1,7 +1,107 @@
 {
- "count": 3837,
- "generated": "2026-12-15T05:15:05.904152Z",
+ "count": 3847,
+ "generated": "2026-12-15T05:48:26.948059Z",
  "articles": [
+  {
+   "id": 3847,
+   "slug": "article-3847",
+   "title": "🎙️ استنسخ صوتك واصنع كتابك الصوتي من هاتفك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3846,
+   "slug": "article-3846",
+   "title": "🪐 جزيء لبنة للحياة يظهر لأول مرة في جو تيتان!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3845,
+   "slug": "article-3845",
+   "title": "⚡ 20 مليون رمز في الدقيقة لعقدة حاسوب صينية عملاقة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3844,
+   "slug": "article-3844",
+   "title": "👆 وكيل ينقر ويسحب داخل تطبيقات هاتفك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3843,
+   "slug": "article-3843",
+   "title": "🔐 تسعة ملايين مستخدم لاتصالات كمّية وأكثر من 40 شبكة مدينة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3842,
+   "slug": "article-3842",
+   "title": "🪟 إشعار مزيف يزرع باباً خلفياً في موقعك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3841,
+   "slug": "article-3841",
+   "title": "🚀 الإطلاق 23 في عام واحد وقمر تصوير سري في مداره!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3840,
+   "slug": "article-3840",
+   "title": "🐍 برمجية خبيثة تنام حتى تستيقظ مكتبتك الشهيرة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3839,
+   "slug": "article-3839",
+   "title": "🤖 مئات ملايين اليوان لروبوتات صنعت 20 ألف نسخة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3838,
+   "slug": "article-3838",
+   "title": "🛡️ حارس عتادي يحبس وكيل الذكاء المارق في أجزاء من الثانية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r585-w585-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3837,
    "slug": "article-3837",
@@ -85,17 +185,17 @@
   {
    "id": 3829,
    "slug": "article-3829",
-   "title": "🛒 وكيل «جيميناي» يتسوق ويتصل بالمتاجر نيابة عنك!",
+   "title": "📡 289 مليون دولار هونغ كونغي لعيون ليزر ترى للروبوتات!",
    "date": "2026-12-15",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-02.jpg",
    "fb_url": ""
   },
   {
    "id": 3828,
    "slug": "article-3828",
-   "title": "🖥️ تتكلم فيتحرك حاسوبك وينفذ مهامك أمام عينيك!",
+   "title": "🎬 100 مليون يوان لذكاء يتعلم الفيزياء من فيديوهات الإنترنت!",
    "date": "2026-12-15",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
