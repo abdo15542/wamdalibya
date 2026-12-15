@@ -1,7 +1,107 @@
 {
- "count": 3957,
- "generated": "2026-12-15T10:20:31.455846Z",
+ "count": 3967,
+ "generated": "2026-12-15T10:39:04.882879Z",
  "articles": [
+  {
+   "id": 3967,
+   "slug": "article-3967",
+   "title": "🎬 «إنستغرام» يتيح لك تعديل خوارزمية مقاطعك بنفسك!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3966,
+   "slug": "article-3966",
+   "title": "☀️ مادة شمسية تفقد شحنتها أبطأ بنسبة 75 بالمئة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3965,
+   "slug": "article-3965",
+   "title": "📲 «تيليغرام» يطلق قصصاً مباشرة ورسائل تتكرر وحدها!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3964,
+   "slug": "article-3964",
+   "title": "🧱 ثغرة في جدار حماية المواقع تكشف أسرار الخادم!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3963,
+   "slug": "article-3963",
+   "title": "🦋 روبوت طائر بوزن غرام يهبط على زهرة وحده!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3962,
+   "slug": "article-3962",
+   "title": "🛡️ موجة اختراق بالذكاء تضرب «ناسا» و80 جهة حكومية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3961,
+   "slug": "article-3961",
+   "title": "📱 أدوات «كلود» المصغرة تصممها بجملة على شاشتك!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3960,
+   "slug": "article-3960",
+   "title": "⌚ ساعة «أبل» تؤجل ميزة تستمع إلى محادثاتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3959,
+   "slug": "article-3959",
+   "title": "🍽️ مشغّل واحد يشرف على 6 روبوتات في فندق!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3958,
+   "slug": "article-3958",
+   "title": "⚖️ بريطانيا تأمر «ميتا» بفتح «واتساب» لوكلاء الذكاء المنافسين!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3957,
    "slug": "article-3957",
