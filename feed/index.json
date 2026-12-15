@@ -1,7 +1,107 @@
 {
- "count": 3797,
- "generated": "2026-12-15T03:30:39.552120Z",
+ "count": 3807,
+ "generated": "2026-12-15T03:50:56.200463Z",
  "articles": [
+  {
+   "id": 3807,
+   "slug": "article-3807",
+   "title": "📸 واتساب يقترح أحدث صورة عند فتح المحادثة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3806,
+   "slug": "article-3806",
+   "title": "💎 عقود رقائق كربيد بمليار ونصف مليار يوان!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3805,
+   "slug": "article-3805",
+   "title": "🤖 اليابان تستهدف مليون روبوت بشري سنوياً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3804,
+   "slug": "article-3804",
+   "title": "📚 ذاكرة تقف كالكتب على رف فوق المعالج!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3803,
+   "slug": "article-3803",
+   "title": "⚡ شريحة بسماكة شعرة تخفض هدر طاقة الذكاء!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3802,
+   "slug": "article-3802",
+   "title": "🔌 شريحة ذكاء كورية تعمل بخمسة واط فقط!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3801,
+   "slug": "article-3801",
+   "title": "🧪 12.5 مليون لتدريب الذكاء على علم موثّق!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3800,
+   "slug": "article-3800",
+   "title": "🏦 400 مليون لذكاء يعمل داخل بنوك الاستثمار!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3799,
+   "slug": "article-3799",
+   "title": "🛰️ 591 مليوناً لبناء 160 قمراً يتصل بهاتفك مباشرة!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3798,
+   "slug": "article-3798",
+   "title": "🤖 ذكاء مجاني لكل كوريا يتصل ويحجز عنك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3797,
    "slug": "article-3797",
