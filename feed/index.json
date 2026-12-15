@@ -1,7 +1,107 @@
 {
- "count": 3967,
- "generated": "2026-12-15T10:39:04.882879Z",
+ "count": 3977,
+ "generated": "2026-12-15T11:06:07.066443Z",
  "articles": [
+  {
+   "id": 3977,
+   "slug": "article-3977",
+   "title": "⚙️ مفاصل تيتانيوم لروبوتات بشرية تدخل الإنتاج!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3976,
+   "slug": "article-3976",
+   "title": "🔧 إطار مفتوح يعلم اليد الروبوتية ذات الأصابع الخمسة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3975,
+   "slug": "article-3975",
+   "title": "🚁 البرازيل تسأل مواطنيها عن طائرات بلا طيار وركاب!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3974,
+   "slug": "article-3974",
+   "title": "📡 ستة عشر هوائياً في وحدة واحدة داخل سيارتك!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3973,
+   "slug": "article-3973",
+   "title": "🔌 حماية ذكية لمحطات شحن السيارات الكهربائية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3972,
+   "slug": "article-3972",
+   "title": "🛡️ اختراق يوقف أنظمة شركة فواتير ويفحص بيانات عملائها!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3971,
+   "slug": "article-3971",
+   "title": "🖥️ حاسوب مصغر يشغل نماذج الذكاء في بيتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3970,
+   "slug": "article-3970",
+   "title": "🎮 جهاز ألعاب محمول يبدل معالجه وعصي تحكمه!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3969,
+   "slug": "article-3969",
+   "title": "☄️ مركبات لبنات الحياة في عينات كويكب!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3968,
+   "slug": "article-3968",
+   "title": "🤖 ذراع مصنع يقودها ذكاؤك من شيفرتك مباشرة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r598-w598-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3967,
    "slug": "article-3967",
@@ -65,10 +165,10 @@
   {
    "id": 3961,
    "slug": "article-3961",
-   "title": "📱 أدوات «كلود» المصغرة تصممها بجملة على شاشتك!",
+   "title": "🏭 مركز بيانات ذكاء يعمل خارج الشبكة بطاقة الكتلة الحيوية!",
    "date": "2026-12-15",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r597-w597-04.jpg",
    "fb_url": ""
   },
