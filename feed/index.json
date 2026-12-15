@@ -1,7 +1,107 @@
 {
- "count": 4197,
- "generated": "2026-12-15T21:43:46.807053Z",
+ "count": 4207,
+ "generated": "2026-12-15T23:01:42.377164Z",
  "articles": [
+  {
+   "id": 4207,
+   "slug": "article-4207",
+   "title": "💊 تطبيق يتتبع شحنات الأدوية التجريبية أينما كنت!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4206,
+   "slug": "article-4206",
+   "title": "⚡ نموذج يقرر في 18 جزءاً من الثانية دون أن يكتب حرفاً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4205,
+   "slug": "article-4205",
+   "title": "📊 80 مليون موظف يستخدمون «كوبايلوت» كل أسبوع!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4204,
+   "slug": "article-4204",
+   "title": "🌐 مترجم فوري يتكلم بصوتك أنت قبل أن تنهي جملتك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4203,
+   "slug": "article-4203",
+   "title": "🗂️ تطبيق يجمع محادثاتك مع كل روبوتات الذكاء في صفحات مرتبة!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4202,
+   "slug": "article-4202",
+   "title": "📱 أربع كاميرات 50 ميغابكسل تصل العالم في 23 ديسمبر!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4201,
+   "slug": "article-4201",
+   "title": "🎙️ وكيل صوتي يرد بالعربية في 1.3 ثانية!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4200,
+   "slug": "article-4200",
+   "title": "🪪 رخصة قيادتك الرقمية تسكن هاتفك من اليوم!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4199,
+   "slug": "article-4199",
+   "title": "🎮 تطبيق «نينتندو» يجمع أخبار ألعابك المفضلة في مكان واحد!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4198,
+   "slug": "article-4198",
+   "title": "💻 وكيل «ميتا» الشخصي وصل إلى ويندوز أخيراً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r621-w621-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4197,
    "slug": "article-4197",
@@ -85,10 +185,10 @@
   {
    "id": 4189,
    "slug": "article-4189",
-   "title": "📱 صف أداة هاتفك بكلماتك فيصنعها الذكاء على شاشتك!",
+   "title": "📡 25 مليون دولار لوحدات 5G تصنع داخل أمريكا!",
    "date": "2026-12-15",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r620-w620-02.jpg",
    "fb_url": ""
   },
