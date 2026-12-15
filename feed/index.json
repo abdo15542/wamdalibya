@@ -1,11 +1,111 @@
 {
- "count": 3827,
- "generated": "2026-12-15T04:50:22.032880Z",
+ "count": 3837,
+ "generated": "2026-12-15T05:15:05.904152Z",
  "articles": [
+  {
+   "id": 3837,
+   "slug": "article-3837",
+   "title": "🎞️ فيديو ذكاء بطبقات تعدل كل عنصر وحده!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3836,
+   "slug": "article-3836",
+   "title": "🏗️ ذكاء مفصل على مقاس شركتك في ستة أسابيع!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3835,
+   "slug": "article-3835",
+   "title": "🌐 60 مليون دولار لألياف تصل مراكز بيانات الهند!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3834,
+   "slug": "article-3834",
+   "title": "🤖 مئات ملايين اليوان لتعليم الروبوت حاسة اللمس!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3833,
+   "slug": "article-3833",
+   "title": "🗣️ نصف مليون شخص: الأغنياء يريدون الأمان والفقراء الرخص!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3832,
+   "slug": "article-3832",
+   "title": "📚 خطة لشراء ملايين الكتب وقص أغلفتها ومسحها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3831,
+   "slug": "article-3831",
+   "title": "⛓️ سلسلة كتل توقع كل كتلة بختمين ضد حواسيب الكم!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3830,
+   "slug": "article-3830",
+   "title": "🗄️ قاعدة بيانات تجمع 500 مليون دولار بتقييم 25 ملياراً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3829,
+   "slug": "article-3829",
+   "title": "🛒 وكيل «جيميناي» يتسوق ويتصل بالمتاجر نيابة عنك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3828,
+   "slug": "article-3828",
+   "title": "🖥️ تتكلم فيتحرك حاسوبك وينفذ مهامك أمام عينيك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r584-w584-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3827,
    "slug": "article-3827",
-   "title": "🚢 ذكاء يقرأ بريد الشحن ووثائقه ويدير الشحنة وحده!",
+   "title": "💼 فريق ذكاء من 11 موظفاً لشركتك الصغيرة من أول يوم!",
    "date": "2026-12-15",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
