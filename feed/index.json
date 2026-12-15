@@ -1,7 +1,107 @@
 {
- "count": 3947,
- "generated": "2026-12-15T09:56:40.786810Z",
+ "count": 3957,
+ "generated": "2026-12-15T10:20:31.455846Z",
  "articles": [
+  {
+   "id": 3957,
+   "slug": "article-3957",
+   "title": "🛰️ ست شركات صغيرة تتقاسم مهمة واحدة لاختبار تقنياتها في المدار!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3956,
+   "slug": "article-3956",
+   "title": "📞 صورتك عند الاتصال يعدلها الذكاء بوصف تكتبه!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3955,
+   "slug": "article-3955",
+   "title": "🛡️ تنبيه احتيال في «واتساب» يوقف المحادثة قبل أن ترد!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3954,
+   "slug": "article-3954",
+   "title": "🎬 ثلاث صور مصغرة لفيديو واحد و«يوتيوب» يختار لكل مشاهد!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3953,
+   "slug": "article-3953",
+   "title": "🔍 اختصار بحث جديد في «واتساب» آيفون بلمسة واحدة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3952,
+   "slug": "article-3952",
+   "title": "🔋 بطارية بلا قطب سالب تحتفظ بـ80 بالمئة بعد 200 شحنة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3951,
+   "slug": "article-3951",
+   "title": "🦾 روبوت هندي جديد للأعمال الصناعية الخطرة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3950,
+   "slug": "article-3950",
+   "title": "🏥 روبوت ينقل أسرّة المستشفى ويعيد 1,300 ساعة للممرضين!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3949,
+   "slug": "article-3949",
+   "title": "⚖️ أوروبا تريد منع الذكاء من فصل الموظفين وحده!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3948,
+   "slug": "article-3948",
+   "title": "🤖 روبوت بشري بطلبات تتجاوز 300 مليون دولار يظهر في يناير!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r596-w596-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3947,
    "slug": "article-3947",
