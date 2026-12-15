@@ -1,7 +1,107 @@
 {
- "count": 3847,
- "generated": "2026-12-15T05:48:26.948059Z",
+ "count": 3857,
+ "generated": "2026-12-15T06:22:05.000394Z",
  "articles": [
+  {
+   "id": 3857,
+   "slug": "article-3857",
+   "title": "💰 عملاق الرقائق يرفع أسعاره 10 بالمئة وحصته 74 بالمئة من السوق!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3856,
+   "slug": "article-3856",
+   "title": "🏥 عصابة ابتزاز جديدة تستهدف المستشفيات: نحو 100 ضحية في ستة أشهر!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3855,
+   "slug": "article-3855",
+   "title": "🎯 آلة تتبع الورم وهو يتحرك وتضربه بالإشعاع: 130 مليون دولار!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3854,
+   "slug": "article-3854",
+   "title": "🚛 شاحنات بلا سائق في ميناء عربي: بطارية تُبدَّل في 5 دقائق!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3853,
+   "slug": "article-3853",
+   "title": "🔋 بطاريات عملاقة في مصر: 326 مليون دولار لتخزين كهرباء الشمس ليلاً!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3852,
+   "slug": "article-3852",
+   "title": "🚫 «إنفيديا» توقف حتى الرقائق المسموحة إلى الصين!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3851,
+   "slug": "article-3851",
+   "title": "✈️ عطل واحد في «مايكروسوفت» ألغى 287 رحلة وأثّر في 51 ألف مسافر!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3850,
+   "slug": "article-3850",
+   "title": "🔄 تطبيق جديد يرث مكان القديم وبياناته دون أن تبدأ من الصفر!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3849,
+   "slug": "article-3849",
+   "title": "📱 صِف الأداة التي تريدها و«كلود» يبنيها على شاشة هاتفك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3848,
+   "slug": "article-3848",
+   "title": "🧭 «كلود» يختار نموذجه بنفسه: الرخيص للبسيط والأقوى للصعب!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r586-w586-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3847,
    "slug": "article-3847",
