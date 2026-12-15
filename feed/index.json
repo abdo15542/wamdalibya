@@ -1,7 +1,107 @@
 {
- "count": 4117,
- "generated": "2026-12-15T18:08:41.651800Z",
+ "count": 4127,
+ "generated": "2026-12-15T18:41:54.551749Z",
  "articles": [
+  {
+   "id": 4127,
+   "slug": "article-4127",
+   "title": "🤖 روبوت بشري سيعمل في مصنع سيارات العام المقبل!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4126,
+   "slug": "article-4126",
+   "title": "🖼️ إطار صورة يعمل 195 يوماً بشحنة واحدة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4125,
+   "slug": "article-4125",
+   "title": "👛 محفظة هاتفك ترسل الدولار الرقمي دون رسوم شبكة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4124,
+   "slug": "article-4124",
+   "title": "💊 علاج واحد تفوق على ثلاث خلطات لسرطان الدم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4123,
+   "slug": "article-4123",
+   "title": "🔬 الذكاء يوفر على العلماء 8 ساعات كل أسبوع!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4122,
+   "slug": "article-4122",
+   "title": "🛡️ مخترقون سرقوا كلمات مرور شركاء شركة حماية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4121,
+   "slug": "article-4121",
+   "title": "🧠 خلايا داعمة تتحول إلى عصبونات تصلح الحبل الشوكي!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4120,
+   "slug": "article-4120",
+   "title": "🧊 منصة بناء الألعاب صارت مجانية للجميع اليوم!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4119,
+   "slug": "article-4119",
+   "title": "🐣 زعماء الأبراج صاروا رفاقك في تحديث مجاني اليوم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4118,
+   "slug": "article-4118",
+   "title": "🎖️ جنود يفكرون ويحتمون وينقذون رفاقهم وحدهم!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r613-w613-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4117,
    "slug": "article-4117",
