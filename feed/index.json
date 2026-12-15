@@ -1,7 +1,107 @@
 {
- "count": 3707,
- "generated": "2026-12-14T23:55:22.277415Z",
+ "count": 3717,
+ "generated": "2026-12-15T00:18:27.761899Z",
  "articles": [
+  {
+   "id": 3717,
+   "slug": "article-3717",
+   "title": "📱 نظام «شاومي» الجديد وصل إلى أول هاتف في الهند!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3716,
+   "slug": "article-3716",
+   "title": "🔓 عصابة تسريب تضيف 15 ضحية جديدة في يوم واحد!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3715,
+   "slug": "article-3715",
+   "title": "🏦 اختراق يطال بيانات عملاء منصة استثمار بريطانية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3714,
+   "slug": "article-3714",
+   "title": "👓 نظارة «إكس ريل» تخلّصت من السخونة في أول تحديث!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3713,
+   "slug": "article-3713",
+   "title": "🦾 عقل روبوت «إل جي» نال أول شهادة سلامة عالمية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3712,
+   "slug": "article-3712",
+   "title": "🕹️ ألعاب كلاسيكية خدعت وكلاء الاختراق وأبطأتهم!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3711,
+   "slug": "article-3711",
+   "title": "🌐 منصة وكلاء «هواوي» تخرج إلى العالم نهاية ديسمبر!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3710,
+   "slug": "article-3710",
+   "title": "💻 وكلاء ذكاء أعادوا كتابة برامج بنصف حجمها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3709,
+   "slug": "article-3709",
+   "title": "📊 نصف مليون مستخدم قالوا: نريد ذكاءً أكثر أماناً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3708,
+   "slug": "article-3708",
+   "title": "🤖 «أوبن إيه آي» تتعهّد: الذكاء لن يطوّر نفسه وحده!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r572-w572-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3707,
    "slug": "article-3707",
