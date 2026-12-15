@@ -1,7 +1,107 @@
 {
- "count": 3867,
- "generated": "2026-12-15T06:47:53.029942Z",
+ "count": 3877,
+ "generated": "2026-12-15T07:18:40.141323Z",
  "articles": [
+  {
+   "id": 3877,
+   "slug": "article-3877",
+   "title": "☁️ عطل جديد يضرب «تيمز» وخدمات «مايكروسوفت 365» في أوروبا!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3876,
+   "slug": "article-3876",
+   "title": "🏦 اختراق منصة استثمار بريطانية يصل إلى بيانات عملاء!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3875,
+   "slug": "article-3875",
+   "title": "🌐 بريطانيا: سلامة الذكاء أولوية عاجلة وحادث خطير قد يكون بعد أسابيع!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3874,
+   "slug": "article-3874",
+   "title": "🤖 قائد ذكاء روبوت «تسلا» يؤسس شركة روبوتات ويسعى لـ40 مليون دولار!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3873,
+   "slug": "article-3873",
+   "title": "🔐 تسريب شحنات محفظة رقمية يكبر إلى 114 ألف عميل!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3872,
+   "slug": "article-3872",
+   "title": "🇨🇳 الصين تتوعد بالرد على قيود أمريكية جديدة على الكم والرقائق!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3871,
+   "slug": "article-3871",
+   "title": "🏦 محافظ بنك إنجلترا: بلا ثقة الناس لن يربح الذكاء الاصطناعي!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3870,
+   "slug": "article-3870",
+   "title": "🏢 «أنثروبيك» تستأجر مركز بيانات في سيدني 15 عاماً بـ710 ملايين دولار!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3869,
+   "slug": "article-3869",
+   "title": "🎬 فيديوهات «تيك توك» تدخل تطبيق «ديزني بلس» هذا الأسبوع!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3868,
+   "slug": "article-3868",
+   "title": "💸 «مايكروسوفت» تركت رقائقها فباعتها «أوراكل» أغلى بـ12 بالمئة في ساعات!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r588-w588-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3867,
    "slug": "article-3867",
