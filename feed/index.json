@@ -1,7 +1,107 @@
 {
- "count": 3887,
- "generated": "2026-12-15T07:39:22.754052Z",
+ "count": 3897,
+ "generated": "2026-12-15T08:00:46.939985Z",
  "articles": [
+  {
+   "id": 3897,
+   "slug": "article-3897",
+   "title": "🔋 هاتف ببطارية 7000 ميلي أمبير يبدأ بيعه اليوم بسعر زهيد!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3896,
+   "slug": "article-3896",
+   "title": "✅ «ميتا» تفتح أدوات تبرهن رياضياً أن شيفرتك صحيحة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3895,
+   "slug": "article-3895",
+   "title": "🎪 منظم الفعالية يصف مؤتمره فيبني الذكاء موقعه وتطبيقه في 5 دقائق!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3894,
+   "slug": "article-3894",
+   "title": "🛡️ 13 شركة صينية تمنحك زر إطفاء معرف الإعلانات في هاتفك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3893,
+   "slug": "article-3893",
+   "title": "🎙️ نموذج «سيد 2.2» يصل أخيراً ويفهم الصوت بخصم 95 بالمئة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3892,
+   "slug": "article-3892",
+   "title": "🧠 نموذج صيني يبني مشاهد ثلاثية وفيديو من الشيفرة بيوان واحد!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3891,
+   "slug": "article-3891",
+   "title": "📱 «موتورولا» تشوّق لهاتف قابل للطي أعرض يظهر في 6 يناير!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3890,
+   "slug": "article-3890",
+   "title": "🌐 متصفح ذكاء اصطناعي يعمل على ملفاتك دون رفعها إلى السحابة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3889,
+   "slug": "article-3889",
+   "title": "🧊 ست صور تتحول إلى مجسم ثلاثي الأبعاد بخامات بدقة 8K!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3888,
+   "slug": "article-3888",
+   "title": "📞 مكالمتك الهاتفية تترجم نفسها مباشرة بـ17 لغة بينها العربية!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r590-w590-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3887,
    "slug": "article-3887",
