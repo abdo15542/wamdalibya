@@ -1,7 +1,107 @@
 {
- "count": 3917,
- "generated": "2026-12-15T08:47:56.636633Z",
+ "count": 3927,
+ "generated": "2026-12-15T09:12:22.752076Z",
  "articles": [
+  {
+   "id": 3927,
+   "slug": "article-3927",
+   "title": "🏭 خبرة شركتك المتراكمة تتحول إلى نماذج ذكاء خاصة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3926,
+   "slug": "article-3926",
+   "title": "🌬️ أفضل نموذج ذكاء يخطئ في ثلث أسئلة الطاقة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3925,
+   "slug": "article-3925",
+   "title": "✅ وكيل برمجة لا يكتب ولا يرسل إلا بموافقتك مرتين!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3924,
+   "slug": "article-3924",
+   "title": "📧 شعارك وحده يصنع 12 قالب بريد بألوان شركتك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3923,
+   "slug": "article-3923",
+   "title": "🎞️ سجّل عرض تطبيقك مرة وأعد تصويره بعد كل تغيير!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3922,
+   "slug": "article-3922",
+   "title": "🎬 قصة مكتوبة تتحول إلى فيديو كامل بطول الأغنية!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3921,
+   "slug": "article-3921",
+   "title": "📊 وكيل يحلل أرقام موقعك ويرسل الخلاصة إلى هاتفك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3920,
+   "slug": "article-3920",
+   "title": "🌐 وكيل ذكاء يدير موقعك وبريدك ونطاقك بمحادثة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3919,
+   "slug": "article-3919",
+   "title": "📹 كاميرات من شركات مختلفة تعمل على منصة روبوت واحدة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3918,
+   "slug": "article-3918",
+   "title": "🔦 ابحث بكلمة تتذكرها فيجد ملفات وكلاء البرمجة!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r593-w593-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3917,
    "slug": "article-3917",
