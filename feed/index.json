@@ -1,7 +1,107 @@
 {
- "count": 4177,
- "generated": "2026-12-15T20:51:42.865277Z",
+ "count": 4187,
+ "generated": "2026-12-15T21:18:51.292578Z",
  "articles": [
+  {
+   "id": 4187,
+   "slug": "article-4187",
+   "title": "🧬 بيبتيدات صناعية تعطل مفتاح مقاومة البكتيريا للمضادات!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4186,
+   "slug": "article-4186",
+   "title": "🛡️ ذكاء يصلح أنظمة التأمين العالقة ويخفض كلفتها 40 بالمئة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4185,
+   "slug": "article-4185",
+   "title": "🛸 مسيرات رخيصة تبنى لتفقد بلا تردد!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4184,
+   "slug": "article-4184",
+   "title": "☀️ شريك واحد يصمم محطتك الشمسية ويبنيها ويشغلها!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4183,
+   "slug": "article-4183",
+   "title": "🪪 عملاق استشارات يشتري خبراء هوية لحماية وكلاء الذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4182,
+   "slug": "article-4182",
+   "title": "🏥 تتبع إمداد المستشفى من الشاحنة إلى المريض والفاتورة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4181,
+   "slug": "article-4181",
+   "title": "🦠 خلية واحدة تصطاد حيوانات وتسكنها 5000 خلية!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4180,
+   "slug": "article-4180",
+   "title": "📱 هاتف ببطارية 10000 ملي أمبير يعيش ثلاثة أيام!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4179,
+   "slug": "article-4179",
+   "title": "🎮 لعبة منصات من 2019 تعود بـ120 إطاراً وترقية مجانية!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4178,
+   "slug": "article-4178",
+   "title": "⏱️ ذكاء يكتب ساعات المحامي وحده من يوم عمله!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r619-w619-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4177,
    "slug": "article-4177",
