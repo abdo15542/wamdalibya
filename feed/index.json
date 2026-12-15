@@ -1,7 +1,107 @@
 {
- "count": 3817,
- "generated": "2026-12-15T04:22:14.320564Z",
+ "count": 3827,
+ "generated": "2026-12-15T04:50:22.032880Z",
  "articles": [
+  {
+   "id": 3827,
+   "slug": "article-3827",
+   "title": "🚢 ذكاء يقرأ بريد الشحن ووثائقه ويدير الشحنة وحده!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3826,
+   "slug": "article-3826",
+   "title": "🏭 روبوتات المصانع صارت تُقاد وتتعلم من برامج خارجية!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3825,
+   "slug": "article-3825",
+   "title": "🦾 روبوت بعجلات وذراعين يفرز 450 منتجاً في الساعة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3824,
+   "slug": "article-3824",
+   "title": "🩹 بروتين مهندس يغلق الجرح ويرمم العضلة ويهدئ الالتهاب!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3823,
+   "slug": "article-3823",
+   "title": "🧪 التواء ست درجات فقط يغيّر حجم حلقات الجزيئات!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3822,
+   "slug": "article-3822",
+   "title": "🛰️ 8.3 مليون دولار لنظام ذكاء يوصل أسلحة الهند ببعضها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3821,
+   "slug": "article-3821",
+   "title": "🎙️ رسالتك الصوتية باللهجة تتحول إلى نص في 171 مدينة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3820,
+   "slug": "article-3820",
+   "title": "📧 مثبت رسمي لبرنامج بريد حمل برمجية خبيثة خفية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3819,
+   "slug": "article-3819",
+   "title": "🔐 شريحة أمان تتحقق بتوقيع ما بعد الكم عند كل تشغيل!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3818,
+   "slug": "article-3818",
+   "title": "📱 هاتف بأقل من 75 دولاراً يأتيك بذكاء «جيميناي» جاهزاً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r583-w583-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3817,
    "slug": "article-3817",
@@ -195,10 +295,10 @@
   {
    "id": 3798,
    "slug": "article-3798",
-   "title": "🕌 7.4 مليون دولار لاستثمار حلال من هاتفك يتوسع في أفريقيا!",
+   "title": "🫁 كاميرا هاتفك معالج رئة بالذكاء في بيتك!",
    "date": "2026-12-15",
-   "category": "companies",
-   "category_name": "الشركات والأعمال",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r581-w581-01.jpg",
    "fb_url": ""
   },
