@@ -1,7 +1,107 @@
 {
- "count": 3717,
- "generated": "2026-12-15T00:18:27.761899Z",
+ "count": 3727,
+ "generated": "2026-12-15T00:45:03.203873Z",
  "articles": [
+  {
+   "id": 3727,
+   "slug": "article-3727",
+   "title": "💻 نموذج صغير يكتب برنامجاً يمتحن إجابته بنفسه!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3726,
+   "slug": "article-3726",
+   "title": "🤖 الصين تشترط تراخيص لتصدير روبوتاتها المتقدمة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3725,
+   "slug": "article-3725",
+   "title": "⭐ نجم ميت ونجم فاشل وُلدا معاً قبل مليارات السنين!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3724,
+   "slug": "article-3724",
+   "title": "🔭 تلسكوب «رومان» أطفأ نجماً ليكشف عوالم مخفية!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3723,
+   "slug": "article-3723",
+   "title": "🍩 شريحة روبوت يابانية أسرع 6 مرات وبخُمس الطاقة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3722,
+   "slug": "article-3722",
+   "title": "🧪 اختراق مختبرات فرنسية يكشف أرقام ضمان مرضى!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3721,
+   "slug": "article-3721",
+   "title": "💊 تسريب يطال أرقام تراخيص أطباء وحسابات بنكية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3720,
+   "slug": "article-3720",
+   "title": "📵 عطل ضرب «واتساب» و«إنستغرام» و«فيسبوك» معاً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3719,
+   "slug": "article-3719",
+   "title": "📱 «كلود» يصنع لك أدوات شاشتك الرئيسية بطلب واحد!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3718,
+   "slug": "article-3718",
+   "title": "📱 «سامسونج» تحجز اسم «زد فليكس» لهاتف يتمدد!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3717,
    "slug": "article-3717",
