@@ -1,7 +1,107 @@
 {
- "count": 4107,
- "generated": "2026-12-15T17:48:35.330668Z",
+ "count": 4117,
+ "generated": "2026-12-15T18:08:41.651800Z",
  "articles": [
+  {
+   "id": 4117,
+   "slug": "article-4117",
+   "title": "🚀 وضع البقاء الجماعي يعود إلى هالو بتحديث مجاني اليوم!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4116,
+   "slug": "article-4116",
+   "title": "🐾 لعبة وحوش مجانية تقدمت ثلاثة أيام لكثرة منتظريها!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4115,
+   "slug": "article-4115",
+   "title": "🛒 مخترقون وصلوا إلى بيانات طلبات طعام عيد الميلاد!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4114,
+   "slug": "article-4114",
+   "title": "🕹️ خمس ألعاب جديدة لمشتركي بلايستيشن بلس من اليوم!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4113,
+   "slug": "article-4113",
+   "title": "🧫 312 جزيئاً دهنياً مجهولاً يختبئ في بكتيريا السل!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4112,
+   "slug": "article-4112",
+   "title": "🌱 نبات مضيف يأمر الطفيلي الذي يتغذى عليه بإطفاء جينه!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4111,
+   "slug": "article-4111",
+   "title": "🦠 فيروس عملاق يكاد لا يتحور أبداً في رقم قياسي جديد!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4110,
+   "slug": "article-4110",
+   "title": "🎮 إعلان فيديو قبل لعبتك المجانية إن لم تدفع اشتراكاً!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4109,
+   "slug": "article-4109",
+   "title": "🩸 لعبة دماء جماعية حصرية تصل في 18 مارس 2027!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4108,
+   "slug": "article-4108",
+   "title": "🏷️ رقاقة واحدة تتبع منتجك وتثبت أصالته بهاتفك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r612-w612-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4107,
    "slug": "article-4107",
