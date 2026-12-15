@@ -1,7 +1,107 @@
 {
- "count": 4037,
- "generated": "2026-12-15T13:53:39.312621Z",
+ "count": 4047,
+ "generated": "2026-12-15T14:26:30.599628Z",
  "articles": [
+  {
+   "id": 4047,
+   "slug": "article-4047",
+   "title": "🎧 شريحة صوت أصغر 66 بالمئة وتصل سماعتك بجودة الاستوديو!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4046,
+   "slug": "article-4046",
+   "title": "🧫 نتيجة مقاومة المضاد الحيوي في 4.5 ساعات بدل أيام!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4045,
+   "slug": "article-4045",
+   "title": "🩺 حساس على الجلد يراقب صمام دماغك وأنت في البيت!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4044,
+   "slug": "article-4044",
+   "title": "🔋 روبوتات تتعلم تبديل بطارية سيارتك الكهربائية ببيانات بخمسة ملايين!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4043,
+   "slug": "article-4043",
+   "title": "📄 صفحة داخلية لشركتك تبنى بجملة واحدة من معرفة موثقة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4042,
+   "slug": "article-4042",
+   "title": "🛒 سوق لوكلاء الذكاء: 251 مليون دفعة مسجلة علناً!",
+   "date": "2026-12-15",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4041,
+   "slug": "article-4041",
+   "title": "🗄️ طبقة بيانات واحدة توصل ذكاءك بملفاتك أينما سكنت!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4040,
+   "slug": "article-4040",
+   "title": "🎯 ذكاء يفهم عميلك ويختار لحظة التواصل معه!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4039,
+   "slug": "article-4039",
+   "title": "🧭 مدير ذكاء افتراضي يرسم خطة شركتك الصغيرة خطوة بخطوة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4038,
+   "slug": "article-4038",
+   "title": "🧠 نموذج ذكاء تملكه شركتك ويتعلم من بيانات عملائها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r605-w605-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4037,
    "slug": "article-4037",
