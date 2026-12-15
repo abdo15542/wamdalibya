@@ -1,7 +1,107 @@
 {
- "count": 3747,
- "generated": "2026-12-15T01:38:57.363996Z",
+ "count": 3757,
+ "generated": "2026-12-15T02:06:28.327753Z",
  "articles": [
+  {
+   "id": 3757,
+   "slug": "article-3757",
+   "title": "🚛 شاحنات «كودياك» تنقل بضائع «إيكيا» يومياً من دون سائق!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3756,
+   "slug": "article-3756",
+   "title": "🏦 عودة حسابات تقاعد «برينسيبال» للعرض فقط بعد 12 يوماً من الانقطاع!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3755,
+   "slug": "article-3755",
+   "title": "📚 إصدار مخترق من أداة «زوترو» للذكاء زرع برمجيات خبيثة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3754,
+   "slug": "article-3754",
+   "title": "🎨 نموذج «كوين إيمج 2.1» يولّد الصور ويحررها أسرع 6.7 مرات!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3753,
+   "slug": "article-3753",
+   "title": "⛓️ اختراق خوادم «إيثرسكان» بثغرتي «مايكروسوفت» الجديدتين!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3752,
+   "slug": "article-3752",
+   "title": "🌐 «أوبونتو» تصلح ست ثغرات في خادم الويب «إن جين إكس»!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3751,
+   "slug": "article-3751",
+   "title": "📧 ثغرة في «مايكروسوفت 365» أرسلت 10 ملايين رسالة تصيّد باسم 101 علامة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3750,
+   "slug": "article-3750",
+   "title": "🐍 ثغرة خطيرة في مكتبة «فاست كور» بلا إصلاح منذ خمسة أشهر!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3749,
+   "slug": "article-3749",
+   "title": "🤖 وكيل «جيميناي» الجديد يتسوق ويتصل بالمتاجر ويدير يومك مجاناً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3748,
+   "slug": "article-3748",
+   "title": "🛍️ حادث سيبراني يوقف متجر «نيو لوك» الإلكتروني قبل عيد الميلاد!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r576-w576-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3747,
    "slug": "article-3747",
@@ -85,10 +185,10 @@
   {
    "id": 3739,
    "slug": "article-3739",
-   "title": "💼 اختراق «ديلويت» كشف رواتب موظفيها وأرقام حساباتهم البنكية!",
+   "title": "☀️ موجات صوتية تدفع رياح الشمس كصاروخ المرحلة الأولى!",
    "date": "2026-12-15",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r575-w575-02.jpg",
    "fb_url": ""
   },
