@@ -1,7 +1,107 @@
 {
- "count": 3927,
- "generated": "2026-12-15T09:12:22.752076Z",
+ "count": 3937,
+ "generated": "2026-12-15T09:40:08.068289Z",
  "articles": [
+  {
+   "id": 3937,
+   "slug": "article-3937",
+   "title": "🔐 قفل بابك يفتح بهاتف سامسونغ وغوغل دون أن تلمسه!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3936,
+   "slug": "article-3936",
+   "title": "💾 ذاكرة هاتف تقرأ أسرع من ضعف سرعة اليوم وتوفر 40 بالمئة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3935,
+   "slug": "article-3935",
+   "title": "📲 المس هاتف صديقك بهاتفك فتنتقل الصور وجهات الاتصال!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3934,
+   "slug": "article-3934",
+   "title": "⌚ ساعة غالاكسي 7 تحصل أخيراً على نظامها المستقر الجديد!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3933,
+   "slug": "article-3933",
+   "title": "🤖 اختبار جديد لا يجتازه إلا وكيل الذكاء ليكشف نفسه!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3932,
+   "slug": "article-3932",
+   "title": "⚛️ تشفيرك اليوم قد يُفك غداً: حزمة جاهزة ضد حواسيب الكم!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3931,
+   "slug": "article-3931",
+   "title": "🛰️ شاحنة سحب فضائية بأذرع تمسك الأقمار وتنقلها في مدارها!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3930,
+   "slug": "article-3930",
+   "title": "🛡️ ذكاء أسترالي يفحص شيفرتك ويصلح ثغراتها داخل شركتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3929,
+   "slug": "article-3929",
+   "title": "🐠 وكيل برمجة مفتوح يوزع مهامك على نماذج ذكاء كثيرة!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3928,
+   "slug": "article-3928",
+   "title": "🎬 فيديو ذكاء من 60 ثانية بصوته كاملاً في مرة واحدة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r594-w594-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3927,
    "slug": "article-3927",
