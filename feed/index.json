@@ -1,7 +1,107 @@
 {
- "count": 3937,
- "generated": "2026-12-15T09:40:08.068289Z",
+ "count": 3947,
+ "generated": "2026-12-15T09:56:40.786810Z",
  "articles": [
+  {
+   "id": 3947,
+   "slug": "article-3947",
+   "title": "🚁 طائرة مسيرة بصاعق كهربائي تظهر في شيفرة شركتها!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3946,
+   "slug": "article-3946",
+   "title": "🎥 عشر كاميرات على رأسك ومعصميك تعلم الروبوت حركتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3945,
+   "slug": "article-3945",
+   "title": "🏭 اطلب تصنيع منتجك كخدمة سحابية: 17.5 مليون يورو لتوسعها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3944,
+   "slug": "article-3944",
+   "title": "🧩 إطار مفتوح يجعل فرق وكلاء الذكاء تعمل أياماً دون توقف!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3943,
+   "slug": "article-3943",
+   "title": "⚡ النموذج نفسه أسرع ثلاث مرات: 200 وحدة نص في الثانية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3942,
+   "slug": "article-3942",
+   "title": "🛡️ ثماني ثغرات خطيرة في إطار ويب شهير وإصلاحها اليوم!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3941,
+   "slug": "article-3941",
+   "title": "🇬🇧 مركز تجربة ذكاء عاشر عالمياً يفتح أبوابه في لندن!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3940,
+   "slug": "article-3940",
+   "title": "🚩 وكيل ذكاء ينظف شيفرتك من مفاتيح المزايا المنتهية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3939,
+   "slug": "article-3939",
+   "title": "🏫 مدرسة ذكية كاملة في منصة واحدة تخفض كلفة التقنية!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3938,
+   "slug": "article-3938",
+   "title": "🛍️ ذكاء يرد على زبائن متجرك بصوت علامتك في 50 مليون محادثة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r595-w595-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3937,
    "slug": "article-3937",
