@@ -1,7 +1,107 @@
 {
- "count": 3997,
- "generated": "2026-12-15T12:05:05.132412Z",
+ "count": 4007,
+ "generated": "2026-12-15T12:29:05.680111Z",
  "articles": [
+  {
+   "id": 4007,
+   "slug": "article-4007",
+   "title": "🧮 برهان حاسوبي لحدسية بجائزة مليون دولار!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4006,
+   "slug": "article-4006",
+   "title": "💳 سندات بـ250 كرور روبية لقروض صغيرة يسعّرها ذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4005,
+   "slug": "article-4005",
+   "title": "🤖 مركبة مجنزرة بلا سائق وطائرة تبقي رابطها حياً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4004,
+   "slug": "article-4004",
+   "title": "🔬 مجهر يضبط إضاءته وحده ويرى خلايا الدم من زوايا!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4003,
+   "slug": "article-4003",
+   "title": "🛡️ 65 كرور روبية لذكاء يبيع التأمين في المدن الصغيرة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4002,
+   "slug": "article-4002",
+   "title": "🏥 ذكاء قرأ 44 مليون حلقة طبية من ملاحظات الأطباء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4001,
+   "slug": "article-4001",
+   "title": "🧠 ذاكرة واحدة للعميل يقرأها كل وكيل ذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4000,
+   "slug": "article-4000",
+   "title": "♻️ طلاء بلازما أرق من 100 نانومتر يجعل العبوة قابلة للتدوير!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3999,
+   "slug": "article-3999",
+   "title": "💬 من الدردشة إلى الفيديو دون إعادة قصتك!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3998,
+   "slug": "article-3998",
+   "title": "📈 25 مليون دولار لذكاء يدير محاسبة 15 ألف شركة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r601-w601-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3997,
    "slug": "article-3997",
