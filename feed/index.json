@@ -1,7 +1,107 @@
 {
- "count": 3907,
- "generated": "2026-12-15T08:24:56.659033Z",
+ "count": 3917,
+ "generated": "2026-12-15T08:47:56.636633Z",
  "articles": [
+  {
+   "id": 3917,
+   "slug": "article-3917",
+   "title": "🚀 وكيلك يبني تطبيقك وينشره بقاعدة بياناته!",
+   "date": "2026-12-15",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3916,
+   "slug": "article-3916",
+   "title": "🎬 فيديو ذكاء بمرجع منتجك صار أرخص 64 بالمئة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3915,
+   "slug": "article-3915",
+   "title": "🏢 ذكاء يركّب برامج شركتك المعقدة كقطع جاهزة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3914,
+   "slug": "article-3914",
+   "title": "🎙️ وكيل صوتي يسمعك ويفكر ويعرف متى يتكلم!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3913,
+   "slug": "article-3913",
+   "title": "💬 محادثة واحدة من سؤالك إلى موقع وعرض تقديمي!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3912,
+   "slug": "article-3912",
+   "title": "📅 رابط مكالمة واتساب يولد من تقويمك مباشرة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3911,
+   "slug": "article-3911",
+   "title": "☁️ اشتراك سحابي واحد يمنحك التلفاز و200 لعبة!",
+   "date": "2026-12-15",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3910,
+   "slug": "article-3910",
+   "title": "🦾 يد روبوتية بـ22 مفصلاً وقفاز يعلّمها لمسك!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3909,
+   "slug": "article-3909",
+   "title": "🤖 روبوت يقلد حركتك وقوة ضربتك في حلبة قتال!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3908,
+   "slug": "article-3908",
+   "title": "🩺 منصة لاسلكية تراقب 6 علامات حيوية لمريضك بالذكاء!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r592-w592-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3907,
    "slug": "article-3907",
