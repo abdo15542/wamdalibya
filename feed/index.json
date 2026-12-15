@@ -1,7 +1,107 @@
 {
- "count": 4147,
- "generated": "2026-12-15T19:31:25.574262Z",
+ "count": 4157,
+ "generated": "2026-12-15T20:03:51.109048Z",
  "articles": [
+  {
+   "id": 4157,
+   "slug": "article-4157",
+   "title": "🤖 43 ألف وكيل ذكاء يعملون معاً داخل شركة واحدة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4156,
+   "slug": "article-4156",
+   "title": "🤖 نموذج ذكاء صيني يشغل حاسوبك في الخلفية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4155,
+   "slug": "article-4155",
+   "title": "🛡️ ثغرة في أداة بناء تسرق مفاتيح وكلاء البرمجة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4154,
+   "slug": "article-4154",
+   "title": "♻️ اختراق يكشف بيانات 5400 متبرع بأجهزة كهربائية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4153,
+   "slug": "article-4153",
+   "title": "🚜 ذكاء المزارع ينتقل إلى مواقع البناء!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4152,
+   "slug": "article-4152",
+   "title": "🔍 800 ألف دولار كندي ليظهر طبيبك في إجابات الذكاء!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4151,
+   "slug": "article-4151",
+   "title": "🏥 12 مليون دولار لمزايا صحية تنتقل معك بين الوظائف!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4150,
+   "slug": "article-4150",
+   "title": "🧫 40 مليون دولار لاختبار علاج السرطان على ورم حي!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4149,
+   "slug": "article-4149",
+   "title": "🏗️ 32 مليون دولار لذكاء يتحقق مما بني فعلاً في موقعك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4148,
+   "slug": "article-4148",
+   "title": "💊 20 مليون دولار لعيادة ببتيدات تملك صيدليتها وأطباءها!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r616-w616-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4147,
    "slug": "article-4147",
@@ -465,7 +565,7 @@
   {
    "id": 4101,
    "slug": "article-4101",
-   "title": "🤝 180 مليون دولار لفرق وكلاء تعمل بأمان تحت سيطرتك!",
+   "title": "🎯 5 ملايين دولار لنماذج صغيرة أرخص 467 مرة!",
    "date": "2026-12-15",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
