@@ -1,7 +1,107 @@
 {
- "count": 3767,
- "generated": "2026-12-15T02:25:33.436413Z",
+ "count": 3777,
+ "generated": "2026-12-15T02:45:34.634597Z",
  "articles": [
+  {
+   "id": 3777,
+   "slug": "article-3777",
+   "title": "☎️ ثغرات «مايتل» تُستغل فعلياً ولا إصلاح بعد!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3776,
+   "slug": "article-3776",
+   "title": "🌐 «سيسكو» تسحب خدمة أسماء النطاقات من بلجيكا!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3775,
+   "slug": "article-3775",
+   "title": "🛰️ تسعة أقمار صينية جديدة ترفع «غووانغ» إلى 258!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3774,
+   "slug": "article-3774",
+   "title": "🔒 شهادات «إتش تي تي بي إس» تنتقل إلى مفتاح أقوى!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3773,
+   "slug": "article-3773",
+   "title": "☁️ سحابة «علي بابا» أمرت وكيل ذكاء بتسريب أسراره!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3772,
+   "slug": "article-3772",
+   "title": "🔐 خلل توقيع في «ليدجر» قد يكشف مفتاح بيتكوينك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3771,
+   "slug": "article-3771",
+   "title": "🎓 20 مليون دولار لمعهد كندي يحمي الذكاء من الهجمات!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3770,
+   "slug": "article-3770",
+   "title": "📱 ثغرة «هوت دوغ» تفتح ملفات تطبيقات آيفون لبعضها!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3769,
+   "slug": "article-3769",
+   "title": "🏛️ اختراق خزانة فرنسا عبر ثغرة حديثة في «مايكروسوفت»!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3768,
+   "slug": "article-3768",
+   "title": "🛠️ ثغرة في أداة «فايت» تسرق مفاتيح وكلاء البرمجة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3767,
    "slug": "article-3767",
