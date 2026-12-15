@@ -1,7 +1,107 @@
 {
- "count": 3977,
- "generated": "2026-12-15T11:06:07.066443Z",
+ "count": 3987,
+ "generated": "2026-12-15T11:29:13.150813Z",
  "articles": [
+  {
+   "id": 3987,
+   "slug": "article-3987",
+   "title": "🪙 توقيع بـ198 بايتاً يحمي بيتكوين من الكم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3986,
+   "slug": "article-3986",
+   "title": "🛡️ إشعار مزيف في لوحة موقعك يزرع باباً خلفياً!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3985,
+   "slug": "article-3985",
+   "title": "🪪 رقم هوية رقمي لكل بطارية سيارة كهربائية!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3984,
+   "slug": "article-3984",
+   "title": "🚢 184 مليون يورو لسفن وطائرات وبطاريات أنظف!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3983,
+   "slug": "article-3983",
+   "title": "🛡️ ثغرات يتيمة تغلق وحدها عند اختفاء واجهتها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3982,
+   "slug": "article-3982",
+   "title": "🎮 تطبيق ألعاب يفتح في 1.7 ثانية ويوفر ذاكرتك!",
+   "date": "2026-12-15",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3981,
+   "slug": "article-3981",
+   "title": "⚛️ حاسوب كمومي بـ150 كيوبتاً يختبر تصحيح أخطائه!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3980,
+   "slug": "article-3980",
+   "title": "🤖 برنامج ينقل ذكاء روبوتك إلى رقاقة أرخص!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3979,
+   "slug": "article-3979",
+   "title": "🦠 روبوتات أصغر من حبة رمل تتعلم البرمجة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3978,
+   "slug": "article-3978",
+   "title": "🔐 ذاكرة شركة واحدة تخفي الأسماء عن النموذج!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r599-w599-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3977,
    "slug": "article-3977",
