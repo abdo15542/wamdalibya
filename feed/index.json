@@ -1,7 +1,107 @@
 {
- "count": 4027,
- "generated": "2026-12-15T13:30:31.509078Z",
+ "count": 4037,
+ "generated": "2026-12-15T13:53:39.312621Z",
  "articles": [
+  {
+   "id": 4037,
+   "slug": "article-4037",
+   "title": "📱 أكثر من 500 ألف تطبيق جاهز لهاتف «آيفون ديو»!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4036,
+   "slug": "article-4036",
+   "title": "📲 نظام هاتفك الجديد يصل أكثر من 50 جهازاً هذا الشهر!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4035,
+   "slug": "article-4035",
+   "title": "📱 تحديث يصلح وميض شاشة هاتفك عند فتحه ببصمتك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4034,
+   "slug": "article-4034",
+   "title": "✅ فحص مجاني في 3 دقائق يكشف أين يستخدم موظفوك الذكاء!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4033,
+   "slug": "article-4033",
+   "title": "🛡️ مساعد ذكاء لمدير أمن شركتك بثماني قدرات!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4032,
+   "slug": "article-4032",
+   "title": "🛡️ ذكاء رمزي يحرس بياناتك حيث تسكن دون نقلها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4031,
+   "slug": "article-4031",
+   "title": "🏠 ذكاء يدير قروض البنوك العقارية من منصة واحدة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4030,
+   "slug": "article-4030",
+   "title": "🔋 مليون دولار لمادة بطارية تصنع بكلفة أقل 75 بالمئة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4029,
+   "slug": "article-4029",
+   "title": "📶 شريحة هاتفك تحمي أجهزتك المتصلة دون شهادات!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4028,
+   "slug": "article-4028",
+   "title": "🤖 180 مليون دولار لفريق وكلاء ذكاء يعمل معاً بأمان!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r604-w604-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4027,
    "slug": "article-4027",
