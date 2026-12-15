@@ -1,7 +1,107 @@
 {
- "count": 4157,
- "generated": "2026-12-15T20:03:51.109048Z",
+ "count": 4167,
+ "generated": "2026-12-15T20:28:43.681043Z",
  "articles": [
+  {
+   "id": 4167,
+   "slug": "article-4167",
+   "title": "☀️ وحدة واحدة تربط بطاريات التخزين بمحطتك الشمسية!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4166,
+   "slug": "article-4166",
+   "title": "🔥 مسيرة ترسم حدود الحريق لحظة بلحظة ليلاً ونهاراً!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4165,
+   "slug": "article-4165",
+   "title": "🛻 شاحنة كهربائية رخيصة ببطارية تعيش أربعة أضعاف!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4164,
+   "slug": "article-4164",
+   "title": "🎮 لعبتا رعب وخيال علمي تصلان مشتركي إكس بوكس اليوم!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4163,
+   "slug": "article-4163",
+   "title": "🩸 بصمة في دمك تتنبأ بسرعة تدهور مرض عصبي قاتل!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4162,
+   "slug": "article-4162",
+   "title": "🎙️ أداة تسمع صوتك وحدك وسط ضجيج المكان كله!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4161,
+   "slug": "article-4161",
+   "title": "🎨 عروض شركتك كلها بهوية واحدة في دقيقتين!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4160,
+   "slug": "article-4160",
+   "title": "🧾 وكلاء ذكاء يدققون مصروفات شركتك ويغلقون القضايا وحدهم!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4159,
+   "slug": "article-4159",
+   "title": "📞 ذكاء مجاني ل52 مليون مواطن عبر الهاتف والتلفاز!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4158,
+   "slug": "article-4158",
+   "title": "💻 تحدث حاسوبك فيشغله الذكاء أمام عينيك لحظة بلحظة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r617-w617-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4157,
    "slug": "article-4157",
