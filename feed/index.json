@@ -1,7 +1,107 @@
 {
- "count": 4167,
- "generated": "2026-12-15T20:28:43.681043Z",
+ "count": 4177,
+ "generated": "2026-12-15T20:51:42.865277Z",
  "articles": [
+  {
+   "id": 4177,
+   "slug": "article-4177",
+   "title": "🚗 أوروبا تصوت لقيادة «تسلا» المساعدة في دولها كلها!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4176,
+   "slug": "article-4176",
+   "title": "🧠 ذكاء يعدل هجومه أثناء تنفيذه فيخترق الخادم!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4175,
+   "slug": "article-4175",
+   "title": "🕵️ شبكة توظيف وهمية تجند بالذكاء لمقاتلين في أوكرانيا!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4174,
+   "slug": "article-4174",
+   "title": "🎟️ اشتراك تطبيق واحد لمئة شخص بعملية واحدة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4173,
+   "slug": "article-4173",
+   "title": "🖥️ مساعد البرمجة يشغل تطبيقك ويفحصه في السحابة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4172,
+   "slug": "article-4172",
+   "title": "📐 وكلاء ذكاء يجتازون امتحان التصميم الهندسي المحترف!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4171,
+   "slug": "article-4171",
+   "title": "🎣 تصيد يسرق حساب عملك في 18 ثانية رغم التحقق!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4170,
+   "slug": "article-4170",
+   "title": "🏥 ذكاء يقرأ ملاحظات الأطباء ويكشف ما تخفيه المستشفيات!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4169,
+   "slug": "article-4169",
+   "title": "🦾 روبوت ينتزع البلاستيك من بقايا طعامك المتعفنة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4168,
+   "slug": "article-4168",
+   "title": "🏭 ارفع تصميم آلتك فيصنعها الذكاء كاملة!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r618-w618-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4167,
    "slug": "article-4167",
