@@ -1,7 +1,107 @@
 {
- "count": 4007,
- "generated": "2026-12-15T12:29:05.680111Z",
+ "count": 4017,
+ "generated": "2026-12-15T13:00:23.931675Z",
  "articles": [
+  {
+   "id": 4017,
+   "slug": "article-4017",
+   "title": "🚜 مركبة كهربائية بلا سائق تحمل 500 كيلوغرام!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4016,
+   "slug": "article-4016",
+   "title": "📝 بطاقة مقابلة يملأ الذكاء نصفها وتملأ أنت الباقي!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4015,
+   "slug": "article-4015",
+   "title": "⚛️ أكثر من 300 مليون دولار لاندماج نووي يبيع اليوم!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4014,
+   "slug": "article-4014",
+   "title": "📶 نقطة اتصال هاتفك تستقبل 16 جهازاً الآن!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4013,
+   "slug": "article-4013",
+   "title": "📱 نسخة سامسونغ التجريبية الثالثة: 16 إصلاحاً بلا مزايا جديدة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4012,
+   "slug": "article-4012",
+   "title": "📞 ذكاء كوريا يصلك بمكالمة ورسالة بلا تطبيق جديد!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4011,
+   "slug": "article-4011",
+   "title": "💧 معالجة مياه الصرف تولد الطاقة بدل استهلاكها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4010,
+   "slug": "article-4010",
+   "title": "🎓 منصة واحدة للتدريب الرقمي والحضوري في شركتك!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4009,
+   "slug": "article-4009",
+   "title": "🏦 229 مليون يورو قروضاً لحواسيب ذكاء قرب باريس!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4008,
+   "slug": "article-4008",
+   "title": "🛰️ نظام تشغيل واحد يربط حساسات المعركة ومسيراتها!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r602-w602-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4007,
    "slug": "article-4007",
