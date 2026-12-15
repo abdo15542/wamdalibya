@@ -1,7 +1,107 @@
 {
- "count": 4127,
- "generated": "2026-12-15T18:41:54.551749Z",
+ "count": 4137,
+ "generated": "2026-12-15T19:07:24.878996Z",
  "articles": [
+  {
+   "id": 4137,
+   "slug": "article-4137",
+   "title": "🦴 ديناصور قريب للطيور بذراعين قصيرتين!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4136,
+   "slug": "article-4136",
+   "title": "🚁 توصيل طعامك بمسيرة بخمسة دولارات فقط!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4135,
+   "slug": "article-4135",
+   "title": "💻 حاسوب ألعاب قوي بوزن 1.68 كيلوغرام فقط!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4134,
+   "slug": "article-4134",
+   "title": "🍏 أبل تشتري كهرباء الرياح البحرية أول مرة!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4133,
+   "slug": "article-4133",
+   "title": "🌬️ رياح وشمس وبطارية تكفي 60 ألف بيت!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4132,
+   "slug": "article-4132",
+   "title": "☀️ 960 لوحاً شمسياً في البحر يقاوم إعصاراً!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4131,
+   "slug": "article-4131",
+   "title": "🧬 مرضى الخرف أقل إصابة بالسرطان الغازي!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4130,
+   "slug": "article-4130",
+   "title": "🏖️ قلعة رملية بلا أعداء جذبت 300 ألف لاعب!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4129,
+   "slug": "article-4129",
+   "title": "💳 نصف مليون بطاقة بنكية في خطر بعد هجوم!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4128,
+   "slug": "article-4128",
+   "title": "🧠 200 مليون دولار لفهم ما يدور داخل الذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r614-w614-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4127,
    "slug": "article-4127",
