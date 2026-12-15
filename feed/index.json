@@ -1,7 +1,107 @@
 {
- "count": 3727,
- "generated": "2026-12-15T00:45:03.203873Z",
+ "count": 3737,
+ "generated": "2026-12-15T01:12:10.712860Z",
  "articles": [
+  {
+   "id": 3737,
+   "slug": "article-3737",
+   "title": "📲 «آبل» تتيح نقل مستخدمي تطبيقك إلى تطبيق جديد ببياناتهم!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3736,
+   "slug": "article-3736",
+   "title": "🐧 نظام «لينكس» وصل إلى أجهزة «ماك إم 4» وتشغّل ألعاب ويندوز!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3735,
+   "slug": "article-3735",
+   "title": "💻 مساعد «غيت هاب كوبايلوت» صار يقرأ اجتماعاتك ورسائل عملك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3734,
+   "slug": "article-3734",
+   "title": "🏛️ مشروع قانون أمريكي يراقب أقوى نماذج الذكاء ويوقف الخطر منها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3733,
+   "slug": "article-3733",
+   "title": "🎮 «ون بلس تيربو 7 برو» بشاشة 185 هرتز ومروحة تبريد!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3732,
+   "slug": "article-3732",
+   "title": "📱 هاتف «فيفو إس 70» ببطارية 8000 مللي أمبير وسيلفي 50 ميغابكسل!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3731,
+   "slug": "article-3731",
+   "title": "🦊 الذكاء وجد 146 ثغرة في متصفح «فايرفوكس» خلال 3 أسابيع!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3730,
+   "slug": "article-3730",
+   "title": "🐛 دودة تسمّم إعدادات وكلاء البرمجة في 345 مشروعاً خلال 44 دقيقة!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3729,
+   "slug": "article-3729",
+   "title": "🎮 «ريلمي 17 ألترا» بمروحة تبريد وفتحات هواء في ظهره!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3728,
+   "slug": "article-3728",
+   "title": "🔓 ثغرة في أداة «فايت» تسرق حسابات أدوات البرمجة الذكية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r574-w574-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3727,
    "slug": "article-3727",
@@ -75,10 +175,10 @@
   {
    "id": 3720,
    "slug": "article-3720",
-   "title": "📵 عطل ضرب «واتساب» و«إنستغرام» و«فيسبوك» معاً!",
+   "title": "☁️ صفقة 8.6 مليار دولار لمعالجات تشغّل وكلاء الذكاء!",
    "date": "2026-12-15",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r573-w573-03.jpg",
    "fb_url": ""
   },
