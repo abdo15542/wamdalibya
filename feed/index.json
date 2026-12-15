@@ -1,7 +1,107 @@
 {
- "count": 4047,
- "generated": "2026-12-15T14:26:30.599628Z",
+ "count": 4057,
+ "generated": "2026-12-15T14:48:23.468608Z",
  "articles": [
+  {
+   "id": 4057,
+   "slug": "article-4057",
+   "title": "🚗 ملايين السيارات المتصلة تخبرك أين الازدحام الآن!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4056,
+   "slug": "article-4056",
+   "title": "📱 هاتف ببطارية 8000 ملي أمبير وسماكة أقل من 8 مليمترات!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4055,
+   "slug": "article-4055",
+   "title": "🔐 شريحة أمن تتحقق من توقيع ما بعد الكم عند كل تشغيل!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4054,
+   "slug": "article-4054",
+   "title": "🦷 ذكاء يرقم أسنانك في صورة الأشعة البانورامية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4053,
+   "slug": "article-4053",
+   "title": "🩹 مصفوفة جراحية تحمل المضاد الحيوي إلى موضع الجرح!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4052,
+   "slug": "article-4052",
+   "title": "🍳 250 كرور روبية لأجهزة مطبخ تصنعها الشركة بنفسها!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4051,
+   "slug": "article-4051",
+   "title": "🏭 ارفع بيانات منتجك والذكاء يبني آلتك كاملة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4050,
+   "slug": "article-4050",
+   "title": "💻 مساعد برمجة مجاني تدفع عنه الإعلانات لا أنت!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4049,
+   "slug": "article-4049",
+   "title": "💬 محادثة واحدة تنتقل من الدردشة إلى الفيديو دون أن تضيع!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4048,
+   "slug": "article-4048",
+   "title": "🔌 سيارتك الكهربائية بطارية لشبكة مدينتك كلها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r606-w606-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4047,
    "slug": "article-4047",
