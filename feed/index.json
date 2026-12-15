@@ -1,7 +1,107 @@
 {
- "count": 3777,
- "generated": "2026-12-15T02:45:34.634597Z",
+ "count": 3787,
+ "generated": "2026-12-15T03:06:09.793175Z",
  "articles": [
+  {
+   "id": 3787,
+   "slug": "article-3787",
+   "title": "📱 الهند تربط حسابات المراسلة بشريحة الهاتف!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3786,
+   "slug": "article-3786",
+   "title": "❄️ توأما أقمار بحجم الميكروويف يدرسان سحب الجليد!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3785,
+   "slug": "article-3785",
+   "title": "🛰️ إطلاق مفاجئ لقمر تصوير لعميل سري!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3784,
+   "slug": "article-3784",
+   "title": "🚀 تجميع صاروخ «أطلس» لرحلة «ستارلاينر» بلا طاقم!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3783,
+   "slug": "article-3783",
+   "title": "🔐 أكثر من 200 باحث يطالبون بفتح دراسة تشفير الذكاء!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3782,
+   "slug": "article-3782",
+   "title": "☁️ عطل تخزين أسقط خدمات «أزور» حول العالم!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3781,
+   "slug": "article-3781",
+   "title": "🤝 شبكة تجعل وكلاء الذكاء يوظفون بعضهم ويتقاضون أجراً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3780,
+   "slug": "article-3780",
+   "title": "🧠 «ديب سيك» تحدّث نموذجها السريع لوكلاء أقوى!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3779,
+   "slug": "article-3779",
+   "title": "💼 أكثر من نصف شركات تقنية تتوقع خفض وظائف بالذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3778,
+   "slug": "article-3778",
+   "title": "🛡️ ذكاء «ميتا» يبرهن رياضياً أن الشيفرة آمنة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r579-w579-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3777,
    "slug": "article-3777",
@@ -55,10 +155,10 @@
   {
    "id": 3772,
    "slug": "article-3772",
-   "title": "🔐 خلل توقيع في «ليدجر» قد يكشف مفتاح بيتكوينك!",
+   "title": "⌚ أبل تؤجل ساعة تستمع إلى يومك وتلخصه لك!",
    "date": "2026-12-15",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-05.jpg",
    "fb_url": ""
   },
@@ -95,10 +195,10 @@
   {
    "id": 3768,
    "slug": "article-3768",
-   "title": "🛠️ ثغرة في أداة «فايت» تسرق مفاتيح وكلاء البرمجة!",
+   "title": "🏷️ ملصق شحن أرقّ من بطاقة بنكية يتتبع طردك لحظة بلحظة!",
    "date": "2026-12-15",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r578-w578-01.jpg",
    "fb_url": ""
   },
