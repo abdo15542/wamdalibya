@@ -1,7 +1,107 @@
 {
- "count": 4087,
- "generated": "2026-12-15T16:56:14.366835Z",
+ "count": 4097,
+ "generated": "2026-12-15T17:27:45.484305Z",
  "articles": [
+  {
+   "id": 4097,
+   "slug": "article-4097",
+   "title": "🩸 فحص دم واحد يبحث عن عشرات السرطانات دفعة واحدة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4096,
+   "slug": "article-4096",
+   "title": "🔋 بطارية صغيرة بعمر أربعة أضعاف لشاحنة كهربائية!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4095,
+   "slug": "article-4095",
+   "title": "🖼️ صورة واحدة قد تشغل شيفرة على خادمك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4094,
+   "slug": "article-4094",
+   "title": "🫀 خريطة ذكية لقلبك في 3 ثوان بدل 30!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4093,
+   "slug": "article-4093",
+   "title": "📈 دخيل يصل إلى حسابات عملاء منصة استثمار بريطانية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4092,
+   "slug": "article-4092",
+   "title": "📚 اختراق مزود تقييمات يكشف طلبات مشتري كتب!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4091,
+   "slug": "article-4091",
+   "title": "🏦 وكيل ذكاء يجهز دفعتك ولا يدفع دون موافقتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4090,
+   "slug": "article-4090",
+   "title": "♻️ 200 ألف جنيه لروبوتات تفرز نفاياتك المختلطة!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4089,
+   "slug": "article-4089",
+   "title": "🧸 مليون يورو لرفيق تعلم ذكي بلا شاشة لأطفالك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4088,
+   "slug": "article-4088",
+   "title": "🏬 مليونا دولار لبيانات مبيعات كل متجر على حدة!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r610-w610-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4087,
    "slug": "article-4087",
