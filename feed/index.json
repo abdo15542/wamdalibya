@@ -1,7 +1,107 @@
 {
- "count": 3897,
- "generated": "2026-12-15T08:00:46.939985Z",
+ "count": 3907,
+ "generated": "2026-12-15T08:24:56.659033Z",
  "articles": [
+  {
+   "id": 3907,
+   "slug": "article-3907",
+   "title": "⚖️ ميزان ذكي يرسل وزنك لطبيبك دون هاتف أو تطبيق!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3906,
+   "slug": "article-3906",
+   "title": "🌡️ كاميرا حرارية بـ199 دولاراً ترى تسرب الماء خلف الجدار!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3905,
+   "slug": "article-3905",
+   "title": "🔐 ثغرة تسرق مفاتيح وكلاء البرمجة من خادمك التجريبي!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3904,
+   "slug": "article-3904",
+   "title": "📹 اسأل كاميراتك بلغتك فيبحث الذكاء في التسجيلات عنك!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3903,
+   "slug": "article-3903",
+   "title": "💼 وكيلك التسويقي صار يدير شركتك ويحرس وكلاءها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3902,
+   "slug": "article-3902",
+   "title": "☀️ الشمس والبطارية وشحن السيارات في نظام ذكي واحد!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3901,
+   "slug": "article-3901",
+   "title": "🏦 وكيل ذكاء يختصر تقارير البنوك الرقابية حتى 59 بالمئة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3900,
+   "slug": "article-3900",
+   "title": "🎙️ دبلجة تغني أغنيتك بأكثر من 90 لغة بصوتك نفسه!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3899,
+   "slug": "article-3899",
+   "title": "⚛️ تطبيق واحد يجمع نماذج الذكاء والحوسبة الكمومية لقراراتك!",
+   "date": "2026-12-15",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3898,
+   "slug": "article-3898",
+   "title": "🛡️ وكيلان يهاجمان شيفرتك ويدافعان عنها داخل شركتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r591-w591-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3897,
    "slug": "article-3897",
