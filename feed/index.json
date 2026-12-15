@@ -1,7 +1,107 @@
 {
- "count": 3697,
- "generated": "2026-12-14T23:33:48.917553Z",
+ "count": 3707,
+ "generated": "2026-12-14T23:55:22.277415Z",
  "articles": [
+  {
+   "id": 3707,
+   "slug": "article-3707",
+   "title": "☁️ اختراق يوقف خدمة سحابية ويطال عملاءها!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3706,
+   "slug": "article-3706",
+   "title": "🚀 قمر تصوير سري وصل إلى مداره دون إعلان مسبق!",
+   "date": "2026-12-15",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3705,
+   "slug": "article-3705",
+   "title": "🏦 اختراق يسرق بيانات شخصية لعدد كبير من الناس!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3704,
+   "slug": "article-3704",
+   "title": "🔓 12 ثغرة مجهولة في برامج السحابة خلال يومين!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3703,
+   "slug": "article-3703",
+   "title": "🛡️ وكيل هجومي غيّر برنامج سرقة كلمات السر 7 مرات في ساعتين!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3702,
+   "slug": "article-3702",
+   "title": "🎙️ وكيل صوتي مفتوح يرد على مكالماتك بـ1.20 دولار للساعة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3701,
+   "slug": "article-3701",
+   "title": "📡 أكثر من 8 آلاف موظف بنوا 6 آلاف وكيل ذكاء!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3700,
+   "slug": "article-3700",
+   "title": "💬 وضع العمل في «تشات جي بي تي» ذاب داخل المحادثة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3699,
+   "slug": "article-3699",
+   "title": "💻 حاسوبك المحمول يشعر بما تكتبه من اهتزازه!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3698,
+   "slug": "article-3698",
+   "title": "🤖 «كلود» يصل إلى شركات اليابان وكوريا بعقود محلية!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r571-w571-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3697,
    "slug": "article-3697",
