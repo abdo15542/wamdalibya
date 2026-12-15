@@ -1,7 +1,107 @@
 {
- "count": 3757,
- "generated": "2026-12-15T02:06:28.327753Z",
+ "count": 3767,
+ "generated": "2026-12-15T02:25:33.436413Z",
  "articles": [
+  {
+   "id": 3767,
+   "slug": "article-3767",
+   "title": "🍔 هجوم فدية أوقف أكشاك الطلب والدفع في مطاعم كورية!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3766,
+   "slug": "article-3766",
+   "title": "🦾 روبوت تعلّم من المحاكاة فقط ونجح في الواقع بنسبة 92 في المئة!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3765,
+   "slug": "article-3765",
+   "title": "💾 عملاق ذاكرة كوري يدرس أول مصنع رقائق له في اليابان!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3764,
+   "slug": "article-3764",
+   "title": "🔁 وكيل ذكاء يجرّب إرسال بريدك ويراه، دون أن يرسله فعلاً!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3763,
+   "slug": "article-3763",
+   "title": "📦 أكثر من 3 ملايين نموذج ذكاء مفتوح الأوزان بانتظار من يجرّبها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3762,
+   "slug": "article-3762",
+   "title": "🏢 5.25 مليار دولار لبناء ثلاثة مراكز بيانات تؤجرها «أنثروبيك» 20 عاماً!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3761,
+   "slug": "article-3761",
+   "title": "🧠 نموذج واحد يتخيل حركة الروبوت ثم ينفذها دون تدريب خاص!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3760,
+   "slug": "article-3760",
+   "title": "🤖 روبوتات تفحص السيارات داخل مصنع صيني قبل وصولها إلى بيتك!",
+   "date": "2026-12-15",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3759,
+   "slug": "article-3759",
+   "title": "🎬 نموذج فيديو صيني يتصدر قوائم التوليد والتحرير الست كلها!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 3758,
+   "slug": "article-3758",
+   "title": "🍎 ذكاء «أبل» وصل إلى الصين أخيراً بمساعدة نموذج «كوين»!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r577-w577-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 3757,
    "slug": "article-3757",
