@@ -1,7 +1,107 @@
 {
- "count": 4097,
- "generated": "2026-12-15T17:27:45.484305Z",
+ "count": 4107,
+ "generated": "2026-12-15T17:48:35.330668Z",
  "articles": [
+  {
+   "id": 4107,
+   "slug": "article-4107",
+   "title": "🧠 ذاكرة قراءاتك تنضم إلى عملاق إبداعي وتغلق أبوابها!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4106,
+   "slug": "article-4106",
+   "title": "🔐 أكثر من 7 ملايين يورو لعقل شركة لا يرى النموذج بياناته!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4105,
+   "slug": "article-4105",
+   "title": "🛰️ 8.3 مليون دولار لنظام يربط حساسات الميدان ومسيراته!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4104,
+   "slug": "article-4104",
+   "title": "🧾 وكيل ذكاء يقاتل فواتير بيتك ويدفعها بإذنك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4103,
+   "slug": "article-4103",
+   "title": "🏥 مليونَا جنيه لوكلاء يثبتون سلامة تطبيقك الطبي!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4102,
+   "slug": "article-4102",
+   "title": "⚡ برمجية تضاعف قدرة الذكاء دون كهرباء إضافية!",
+   "date": "2026-12-15",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4101,
+   "slug": "article-4101",
+   "title": "🤝 180 مليون دولار لفرق وكلاء تعمل بأمان تحت سيطرتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4100,
+   "slug": "article-4100",
+   "title": "📧 برنامج بريد رسمي حمل برمجية خبيثة في تحديثه!",
+   "date": "2026-12-15",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4099,
+   "slug": "article-4099",
+   "title": "💼 مخترقون وصلوا إلى رواتب موظفي عملاق استشارات!",
+   "date": "2026-12-15",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4098,
+   "slug": "article-4098",
+   "title": "🧩 10 ملايين دولار لذاكرة تنتقل مع وكيلك بين أدواتك!",
+   "date": "2026-12-15",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r611-w611-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4097,
    "slug": "article-4097",
