@@ -1,7 +1,107 @@
 {
- "count": 4396,
- "generated": "2026-12-16T17:09:55.929700Z",
+ "count": 4406,
+ "generated": "2026-12-16T17:30:08.474288Z",
  "articles": [
+  {
+   "id": 4406,
+   "slug": "article-4406",
+   "title": "🌍 عالم فيديو حي يطيع أوامرك المكتوبة في ثانية واحدة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4405,
+   "slug": "article-4405",
+   "title": "🌙 جهاز في اليد يطيل نومك 56 دقيقة في الليلة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4404,
+   "slug": "article-4404",
+   "title": "🍜 مساحة عمل واحدة تجمع المبرمج ووكيله الذكي وقراراتهما!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4403,
+   "slug": "article-4403",
+   "title": "🎨 صور وفيديو وموسيقى بالذكاء داخل متصفحك بلا خادم!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4402,
+   "slug": "article-4402",
+   "title": "👁️ روبوت يعمل داخل العين بدقة 5 ميكرونات!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4401,
+   "slug": "article-4401",
+   "title": "🧸 روبوت قطني يعض إصبعك بلطف بأنماط لا تتكرر!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4400,
+   "slug": "article-4400",
+   "title": "🚢 روبوت مغناطيسي ينظف هيكل سفينة عملاقة في 24 ساعة!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4399,
+   "slug": "article-4399",
+   "title": "🚁 مسيرة زراعية تحمل 87 كيلوغراماً وتشحن في دقيقتين!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4398,
+   "slug": "article-4398",
+   "title": "🚨 ثغرة بدرجة 10 من 10 في جدار حماية تُستغل منذ نوفمبر!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4397,
+   "slug": "article-4397",
+   "title": "🛡️ ذكاء أمني يكتشف أكثر من 100 ثغرة خطيرة في 48 ساعة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r641-w641-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4396,
    "slug": "article-4396",
@@ -115,7 +215,7 @@
   {
    "id": 4385,
    "slug": "article-4385",
-   "title": "🛡️ 7 ملايين دولار لمنصة تأمين رقمية تتوسع خارج التأمين!",
+   "title": "🧫 81.5 مليون دولار لنسيج قلب مخبري يختبر الأدوية!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -135,57 +235,57 @@
   {
    "id": 4383,
    "slug": "article-4383",
-   "title": "📞 38.5 مليون دولار لوكلاء صوتيين يتصلون بشركات التأمين!",
+   "title": "🌬️ 1.2 مليون يورو لتأهيل الرئة عبر هاتفك في البيت!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4382,
    "slug": "article-4382",
-   "title": "🛰️ 11.5 مليون دولار لملاحة بالأقمار دون الاعتماد على GPS!",
+   "title": "🌲 20 مليون يورو لمصفاة تحول مخلفات الخشب إلى وقود!",
    "date": "2026-12-16",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-06.jpg",
    "fb_url": ""
   },
   {
    "id": 4381,
    "slug": "article-4381",
-   "title": "📣 5 ملايين دولار لوكيل ذكاء يبني حملات إعلانية كاملة!",
+   "title": "♻️ 3 ملايين دولار لروبوت ينقي بقايا الطعام من البلاستيك!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-05.jpg",
    "fb_url": ""
   },
   {
    "id": 4380,
    "slug": "article-4380",
-   "title": "💼 شركة ناجحة تخفض 16% من موظفيها بعد بلوغ 400 مليون دولار!",
+   "title": "🤖 روبوتات صناعية تُبرمج ببايثون وأوامر بلغة طبيعية!",
    "date": "2026-12-16",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4379,
    "slug": "article-4379",
-   "title": "🏭 35 مليون جنيه إسترليني لبناء شركات تقنية دفاعية بريطانية!",
+   "title": "🔥 أربع أذرع روبوتية تلحم مكونات غواصات بالذكاء!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-03.jpg",
    "fb_url": ""
   },
   {
    "id": 4378,
    "slug": "article-4378",
-   "title": "🛡️ 55 مليون دولار لمنصة لا يستطيع أي وكيل ذكاء تجاوزها!",
+   "title": "🧠 9 ملايين دولار لعلاج نفسي عن بعد يصل من يحتاجه!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
