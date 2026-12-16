@@ -1,7 +1,107 @@
 {
- "count": 4227,
- "generated": "2026-12-16T03:25:12.557824Z",
+ "count": 4237,
+ "generated": "2026-12-16T04:19:46.780561Z",
  "articles": [
+  {
+   "id": 4237,
+   "slug": "article-4237",
+   "title": "📐 آلاف وكلاء الذكاء يصممون قطعة هندسية واحدة في وقت واحد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4236,
+   "slug": "article-4236",
+   "title": "📈 34 مليون دولار لمنصة ذكاء تجمع تخطيط المبيعات والتسعير والعمولات!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4235,
+   "slug": "article-4235",
+   "title": "❤️ 77 مليون دولار لغرسة تصلح صمام القلب عبر قسطرة من الفخذ!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4234,
+   "slug": "article-4234",
+   "title": "⚖️ 13 مليون دولار لذكاء يكتب فواتير المحامين من يومهم تلقائياً!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4233,
+   "slug": "article-4233",
+   "title": "🖥️ خزانة صينية واحدة تجمع 192 بطاقة ذكاء محلية كحاسوب عملاق!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4232,
+   "slug": "article-4232",
+   "title": "🛡️ 25 مليون دولار لتأمين سيبراني يسعر خطرك قبل وقوع الهجوم!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4231,
+   "slug": "article-4231",
+   "title": "🛡️ باحثون خدعوا روبوتات 20 علامة كبرى بأربع حيل كلامية بسيطة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4230,
+   "slug": "article-4230",
+   "title": "🌍 60 مليون محادثة تكشف: تسع من كل عشر ليست عن العمل!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4229,
+   "slug": "article-4229",
+   "title": "🐟 وكيل برمجة مفتوح المصدر يقوده نموذج يوزع العمل على نماذج أخرى!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4228,
+   "slug": "article-4228",
+   "title": "⚡ نموذج «نيموترون» المفتوح يقرر في 18 جزءاً من الثانية ولا يكتب كلمة!",
+   "date": "2026-12-16",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4227,
    "slug": "article-4227",
