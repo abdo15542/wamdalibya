@@ -1,7 +1,107 @@
 {
- "count": 4346,
- "generated": "2026-12-16T14:56:50.576975Z",
+ "count": 4356,
+ "generated": "2026-12-16T15:25:54.573829Z",
  "articles": [
+  {
+   "id": 4356,
+   "slug": "article-4356",
+   "title": "🔓 ثغرة بلا كلمة سر تدخلك بأقوى حساب في شركتك!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4355,
+   "slug": "article-4355",
+   "title": "🌍 70 بالمئة من عيون فرنسا الفضائية صارت كندية!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4354,
+   "slug": "article-4354",
+   "title": "🛰️ 591 مليون دولار لبناء 160 قمراً يصل هاتفك مباشرة!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4353,
+   "slug": "article-4353",
+   "title": "🎙️ كلم حاسوبك فينقر 300 مرة في الدقيقة عنك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4352,
+   "slug": "article-4352",
+   "title": "🎨 استوديو واحد يجمع أكثر من 15 نموذج صورة وفيديو وصوت!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4351,
+   "slug": "article-4351",
+   "title": "🤖 أول روبوت قتالي بري في بولندا بست عجلات كهربائية!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4350,
+   "slug": "article-4350",
+   "title": "📺 شاشة جدارية واحدة: تقويم وتلفاز وكاميرا ليلية!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4349,
+   "slug": "article-4349",
+   "title": "💀 برمجية تمسح قرصك قبل أن يبدأ نظام التشغيل!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4348,
+   "slug": "article-4348",
+   "title": "💊 25 مليار قياس جزيئي يبحث عن أدوية كانت مستحيلة!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4347,
+   "slug": "article-4347",
+   "title": "🔐 ذكاء يقرأ بيانات شركتك وهي مشفرة لا يراها أحد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r636-w636-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4346,
    "slug": "article-4346",
@@ -85,7 +185,7 @@
   {
    "id": 4338,
    "slug": "article-4338",
-   "title": "🛡️ مليار دولار لحارس يقرر ما يراه وكيل الذكاء ويفعله!",
+   "title": "🎯 5 ملايين دولار لوكيل ذكاء يبني حملتك الإعلانية كاملة!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
