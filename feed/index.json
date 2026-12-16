@@ -1,7 +1,107 @@
 {
- "count": 4296,
- "generated": "2026-12-16T12:18:53.312776Z",
+ "count": 4306,
+ "generated": "2026-12-16T12:44:12.889051Z",
  "articles": [
+  {
+   "id": 4306,
+   "slug": "article-4306",
+   "title": "💉 إبرة سيليكون مجهرية توصل الدواء إلى عينك بدقة!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4305,
+   "slug": "article-4305",
+   "title": "☀️ كاميرا تراقب الغيوم وتتنبأ بكهرباء الشمس بعد خمس دقائق!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4304,
+   "slug": "article-4304",
+   "title": "💡 ذاكرة تقرأ وتكتب بالضوء: أسرع ألف مرة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4303,
+   "slug": "article-4303",
+   "title": "🏥 ذكاء يقرأ ملفك الطبي ويكتب فاتورة المستشفى وحده!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4302,
+   "slug": "article-4302",
+   "title": "🚢 4.7 مليار وون لعقل يتحكم في وقود السفن النظيف!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4301,
+   "slug": "article-4301",
+   "title": "🧾 متجرك يدفع ويقبض ويثبت جدارتك للبنك وحده!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4300,
+   "slug": "article-4300",
+   "title": "🚜 رافعة ترى العامل وتفرمل وحدها قبل أن تصدمه!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4299,
+   "slug": "article-4299",
+   "title": "🔐 شركة تشتري حارس خصوصيتك: 900 جهة تحت مظلة واحدة!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4298,
+   "slug": "article-4298",
+   "title": "🏠 ذكاء يدير 16845 منزلاً للإيجار بعد الصفقة الخامسة عشرة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4297,
+   "slug": "article-4297",
+   "title": "🛡️ 1.7 مليار دولار لذكاء يسعّر تأمينك قبل أن تطلب!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r631-w631-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4296,
    "slug": "article-4296",
