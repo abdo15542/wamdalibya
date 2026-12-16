@@ -1,7 +1,107 @@
 {
- "count": 4446,
- "generated": "2026-12-16T23:02:57.257989Z",
+ "count": 4456,
+ "generated": "2026-12-16T23:28:42.357226Z",
  "articles": [
+  {
+   "id": 4456,
+   "slug": "article-4456",
+   "title": "🥽 نظارة بـ3699 دولاراً تختفي من متاجر صانعتها!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4455,
+   "slug": "article-4455",
+   "title": "🎨 زر واحد يطفئ الذكاء التوليدي في محرر صورك!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4454,
+   "slug": "article-4454",
+   "title": "🧟 لعبة نجاة من الزومبي تخرج كاملة في مارس!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4453,
+   "slug": "article-4453",
+   "title": "🛻 65 شاحنة عملاقة في لعبة سباق واحدة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4452,
+   "slug": "article-4452",
+   "title": "🚀 لعبة فضاء منذ 2012 تحصل أخيراً على موعد إطلاق!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4451,
+   "slug": "article-4451",
+   "title": "💳 اختراق معالج البطاقات كشف عناوين حامليها!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4450,
+   "slug": "article-4450",
+   "title": "🎟️ اختراق مورد القسائم كشف بيانات 148 ألف شخص!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4449,
+   "slug": "article-4449",
+   "title": "🖼️ صورة واحدة مخادعة قد تسيطر على خادم برمجتك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4448,
+   "slug": "article-4448",
+   "title": "📱 ثلاثة هواتف ببطارية عملاقة تصل في 22 ديسمبر!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4447,
+   "slug": "article-4447",
+   "title": "🐦 وكيل ذكي يحجز ويتسوق ويدفع بموافقتك فقط!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4446,
    "slug": "article-4446",
