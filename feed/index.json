@@ -1,7 +1,107 @@
 {
- "count": 4376,
- "generated": "2026-12-16T16:19:46.020534Z",
+ "count": 4386,
+ "generated": "2026-12-16T16:49:59.622098Z",
  "articles": [
+  {
+   "id": 4386,
+   "slug": "article-4386",
+   "title": "📦 روبوت يفرز 1911 طرداً في الساعة بدقة تتجاوز 98%!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4385,
+   "slug": "article-4385",
+   "title": "🛡️ 7 ملايين دولار لمنصة تأمين رقمية تتوسع خارج التأمين!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4384,
+   "slug": "article-4384",
+   "title": "🏥 7.1 مليون دولار لتقنية طبية تصل المستشفيات والعيادات!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4383,
+   "slug": "article-4383",
+   "title": "📞 38.5 مليون دولار لوكلاء صوتيين يتصلون بشركات التأمين!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4382,
+   "slug": "article-4382",
+   "title": "🛰️ 11.5 مليون دولار لملاحة بالأقمار دون الاعتماد على GPS!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4381,
+   "slug": "article-4381",
+   "title": "📣 5 ملايين دولار لوكيل ذكاء يبني حملات إعلانية كاملة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4380,
+   "slug": "article-4380",
+   "title": "💼 شركة ناجحة تخفض 16% من موظفيها بعد بلوغ 400 مليون دولار!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4379,
+   "slug": "article-4379",
+   "title": "🏭 35 مليون جنيه إسترليني لبناء شركات تقنية دفاعية بريطانية!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4378,
+   "slug": "article-4378",
+   "title": "🛡️ 55 مليون دولار لمنصة لا يستطيع أي وكيل ذكاء تجاوزها!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4377,
+   "slug": "article-4377",
+   "title": "🎬 نموذج فيديو جديد من بايت دانس بنسختين رائدة وسريعة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r639-w639-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4376,
    "slug": "article-4376",
@@ -75,10 +175,10 @@
   {
    "id": 4369,
    "slug": "article-4369",
-   "title": "🛡️ 200 مليون دولار لاختبار أخطر نماذج الذكاء قبل إطلاقها!",
+   "title": "🌴 مخلفات النخيل تتحول إلى وقود يحل محل الفحم!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-03.jpg",
    "fb_url": ""
   },
