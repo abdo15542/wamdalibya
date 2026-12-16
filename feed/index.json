@@ -1,7 +1,107 @@
 {
- "count": 4356,
- "generated": "2026-12-16T15:25:54.573829Z",
+ "count": 4366,
+ "generated": "2026-12-16T15:45:46.432434Z",
  "articles": [
+  {
+   "id": 4366,
+   "slug": "article-4366",
+   "title": "📞 ذكاء يرد على هاتف طبيبك ويحجز موعدك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4365,
+   "slug": "article-4365",
+   "title": "🧪 مختبر يقود نفسه: الذكاء يصمم والروبوت يصنع الدواء!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4364,
+   "slug": "article-4364",
+   "title": "🕵️ وكيل ذكاء مشتبه به سرق إعدادات شبكة في 6 ساعات!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4363,
+   "slug": "article-4363",
+   "title": "⚡ نموذج مفتوح يقرر في 18 جزءاً من الألف من الثانية!",
+   "date": "2026-12-16",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4362,
+   "slug": "article-4362",
+   "title": "🤖 وكيل ذكاء يتسوق ويحجز ويرسل بريدك من واتساب!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4361,
+   "slug": "article-4361",
+   "title": "💡 مليارات الدولارات لليزر يربط مراكز بيانات الذكاء!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4360,
+   "slug": "article-4360",
+   "title": "📶 أوروبا تراهن بـ225 مليون يورو على الجيل السادس!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4359,
+   "slug": "article-4359",
+   "title": "🤖 43 ألف وكيل ذكاء يعملون في شركة واحدة دفعة واحدة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4358,
+   "slug": "article-4358",
+   "title": "🛡️ 55 مليوناً لمنع موظفك من تسريب أسرارك للذكاء!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4357,
+   "slug": "article-4357",
+   "title": "🐝 180 مليوناً لفرق وكلاء ذكاء تعمل كسرب واحد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4356,
    "slug": "article-4356",
