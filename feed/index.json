@@ -1,14 +1,114 @@
 {
- "count": 4237,
- "generated": "2026-12-16T04:19:46.780561Z",
+ "count": 4247,
+ "generated": "2026-12-16T04:47:29.922131Z",
  "articles": [
   {
-   "id": 4237,
-   "slug": "article-4237",
-   "title": "📐 آلاف وكلاء الذكاء يصممون قطعة هندسية واحدة في وقت واحد!",
+   "id": 4247,
+   "slug": "article-4247",
+   "title": "🔦 40 مليون دولار لمحركات ضوء تشغل حاسوباً كمومياً في 2029!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4246,
+   "slug": "article-4246",
+   "title": "🆓 ذكاء اصطناعي مجاني بلا حدود تدفع فاتورته الإعلانات!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4245,
+   "slug": "article-4245",
+   "title": "⚡ برنامج يخفض كهرباء الخوادم 23 بالمئة دون إبطاء الخدمة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4244,
+   "slug": "article-4244",
+   "title": "🤖 80 مليون دولار لمحركات روبوتات تصنع في أمريكا كل 45 ثانية!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4243,
+   "slug": "article-4243",
+   "title": "🚁 مسيرات وذكاء يتحققان مما بُني فعلاً في مشاريع بمليارات الدولارات!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4242,
+   "slug": "article-4242",
+   "title": "🏭 بدل جر الكهرباء إلى الذكاء، يبنون الذكاء بجانب محطة الكهرباء!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4241,
+   "slug": "article-4241",
+   "title": "🏭 22.6 مليار دولار لمصنع رقائق تايواني جديد في تكساس!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4240,
+   "slug": "article-4240",
+   "title": "☁️ صفقة 8.6 مليار دولار: شركة ذكاء تستأجر معالجات لسبع سنوات!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4239,
+   "slug": "article-4239",
+   "title": "🛡️ 150 مليون دولار لحارس يصد الاحتيال عنك وعن وكلاء الذكاء معاً!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4238,
+   "slug": "article-4238",
+   "title": "🔍 200 مليون دولار لشركة تقرأ ما يدور داخل عقل الذكاء الاصطناعي!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r625-w625-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4237,
+   "slug": "article-4237",
+   "title": "🔦 40 مليون دولار لمحركات ضوء تصنع داخل أمريكا لحاسوب كمومي!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-10.jpg",
    "fb_url": ""
   },
@@ -35,10 +135,10 @@
   {
    "id": 4234,
    "slug": "article-4234",
-   "title": "⚖️ 13 مليون دولار لذكاء يكتب فواتير المحامين من يومهم تلقائياً!",
+   "title": "🔔 مساعد مبيعات يراقب زبائنك وينبهك قبل أن تسأله!",
    "date": "2026-12-16",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-07.jpg",
    "fb_url": ""
   },
@@ -95,10 +195,10 @@
   {
    "id": 4228,
    "slug": "article-4228",
-   "title": "⚡ نموذج «نيموترون» المفتوح يقرر في 18 جزءاً من الثانية ولا يكتب كلمة!",
+   "title": "🩻 80 مليون دولار لذكاء يقرأ لويحات شرايين قلبك من الأشعة المقطعية!",
    "date": "2026-12-16",
-   "category": "companies",
-   "category_name": "الشركات والأعمال",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r624-w624-01.jpg",
    "fb_url": ""
   },
