@@ -1,11 +1,111 @@
 {
- "count": 4436,
- "generated": "2026-12-16T22:24:17.895194Z",
+ "count": 4446,
+ "generated": "2026-12-16T23:02:57.257989Z",
  "articles": [
+  {
+   "id": 4446,
+   "slug": "article-4446",
+   "title": "🦾 روبوت بعجلتين يغذي خط إنتاج كل ساعة!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4445,
+   "slug": "article-4445",
+   "title": "🎁 اختراق المورد سرق بيانات زبائن متاجر كاملة!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4444,
+   "slug": "article-4444",
+   "title": "💬 تسوق وادفع داخل محادثة واحدة دون مغادرتها!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4443,
+   "slug": "article-4443",
+   "title": "📱 وكيلك الذكي على حاسوبك صار في جيبك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4442,
+   "slug": "article-4442",
+   "title": "🔒 باب خلفي لا يعمل إلا على جهاز وافق عليه المهاجم!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4441,
+   "slug": "article-4441",
+   "title": "🐧 ثغرة منذ 2018 تجعل أي مستخدم مديراً للنظام!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4440,
+   "slug": "article-4440",
+   "title": "🌐 80 مليار وحدة نص لبناء ذكاء يتكلم لغة بلده!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4439,
+   "slug": "article-4439",
+   "title": "💻 وكيل برمجة بـ15 مليون تنزيل يبقى مفتوحاً بعد بيعه!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4438,
+   "slug": "article-4438",
+   "title": "📶 8.5 مليار دولار لذاكرة مودم هاتفك تصنع محلياً!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4437,
+   "slug": "article-4437",
+   "title": "🏭 133 مليار دولار لخمسة مصانع رقائق في تكساس!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r645-w645-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4436,
    "slug": "article-4436",
-   "title": "⚠️ وظائف وهمية بالذكاء تسوق الناس إلى جبهة قتال!",
+   "title": "🔐 صانع وكيل برمجة يشتري شركة أمن ثانية في شهرين!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -15,10 +115,10 @@
   {
    "id": 4435,
    "slug": "article-4435",
-   "title": "🔓 ثغرة بدرجة 10 من 10 تزور دخول مدير النظام!",
+   "title": "🛡️ 10.35 مليون دولار لحماية بيتكوين من حاسوب كمومي!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-09.jpg",
    "fb_url": ""
   },
@@ -65,7 +165,7 @@
   {
    "id": 4430,
    "slug": "article-4430",
-   "title": "🌋 4.8 مليار دولار لحرارة الأرض تشغل غيغاواط كاملاً!",
+   "title": "🌡️ 15.5 مليون دولار كندي لأدوات تتحمل 500 درجة!",
    "date": "2026-12-17",
    "category": "tech-news",
    "category_name": "أخبار تقنية",
@@ -75,10 +175,10 @@
   {
    "id": 4429,
    "slug": "article-4429",
-   "title": "🤖 عقل روبوت واحد يعمل سبع دقائق ويقود أجساداً غريبة!",
+   "title": "🔗 25 مليون يورو لوصل حواسيب كمومية بألياف ضوئية!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-03.jpg",
    "fb_url": ""
   },
