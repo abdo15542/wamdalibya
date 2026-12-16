@@ -1,7 +1,107 @@
 {
- "count": 4267,
- "generated": "2026-12-16T09:27:01.327467Z",
+ "count": 4277,
+ "generated": "2026-12-16T11:30:02.877318Z",
  "articles": [
+  {
+   "id": 4277,
+   "slug": "article-4277",
+   "title": "🚗 «كوالكوم» تشتري عقل قيادة ذاتية يبني مدناً رقمية!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4276,
+   "slug": "article-4276",
+   "title": "✂️ شركة إيراداتها 400 مليون تسرح 16 بالمئة من موظفيها!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4275,
+   "slug": "article-4275",
+   "title": "📱 هاتف أحمر بكاميرتين 200 ميغابكسل وبطارية 8800!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4274,
+   "slug": "article-4274",
+   "title": "🔓 ثغرة في برنامج مكتبك نفذت أوامر مخترق دون تسجيل دخول!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4273,
+   "slug": "article-4273",
+   "title": "☎️ مليونَا يورو لذكاء يرد على هاتف طبيبك ويحجز موعدك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4272,
+   "slug": "article-4272",
+   "title": "🌙 جهاز في يدك يهدئك للنوم بلا دواء منوم!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4271,
+   "slug": "article-4271",
+   "title": "🛰️ 11.5 مليون دولار لأقمار ملاحة تحدد موقعك بخمسة سنتيمترات!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4270,
+   "slug": "article-4270",
+   "title": "🔋 44 مليون يورو لبطاريات تخفض فاتورة المصنع 22 بالمئة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4269,
+   "slug": "article-4269",
+   "title": "💳 50 مليون دولار لبطاقة تكافئك على إيجارك وقسط بيتك!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4268,
+   "slug": "article-4268",
+   "title": "🏠 61.4 مليون دولار لسكن عمال يديره تطبيق واحد في السعودية!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r628-w628-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4267,
    "slug": "article-4267",
