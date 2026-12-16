@@ -1,7 +1,107 @@
 {
- "count": 4316,
- "generated": "2026-12-16T13:34:01.853449Z",
+ "count": 4326,
+ "generated": "2026-12-16T13:50:30.805924Z",
  "articles": [
+  {
+   "id": 4326,
+   "slug": "article-4326",
+   "title": "🩸 3.05 مليون دولار أسترالي لتحليل دمك في ست دقائق!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4325,
+   "slug": "article-4325",
+   "title": "🏭 مصنع ذكاء داخل شركتك يركب في أقل من ساعة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4324,
+   "slug": "article-4324",
+   "title": "✈️ اختراق كشف بيانات 80 ألف مسافر وجوازاتهم!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4323,
+   "slug": "article-4323",
+   "title": "⚙️ 20 ألف مسرع ذكاء سلمت لعميل واحد في ربع واحد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4322,
+   "slug": "article-4322",
+   "title": "🧾 165 مليون دولار أسترالي لتمويل فواتير الشركات الصغيرة!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4321,
+   "slug": "article-4321",
+   "title": "📣 5 ملايين دولار لوكيل ذكاء يدير إعلانات شركتك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4320,
+   "slug": "article-4320",
+   "title": "💻 موظفو منصة برمجة باعوا أسهمهم بـ75 مليون دولار!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4319,
+   "slug": "article-4319",
+   "title": "❤️ 81.5 مليون دولار لأنسجة قلب حية تختبر دواءك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4318,
+   "slug": "article-4318",
+   "title": "💳 3 مليارات دولار لمنصة تدير مصروفات شركتك!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4317,
+   "slug": "article-4317",
+   "title": "📊 4 مليارات دولار لمنصة بيانات قيمتها 236 ملياراً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r633-w633-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4316,
    "slug": "article-4316",
