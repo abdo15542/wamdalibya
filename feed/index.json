@@ -1,7 +1,107 @@
 {
- "count": 4336,
- "generated": "2026-12-16T14:30:33.013559Z",
+ "count": 4346,
+ "generated": "2026-12-16T14:56:50.576975Z",
  "articles": [
+  {
+   "id": 4346,
+   "slug": "article-4346",
+   "title": "🎬 فيديو 45 ثانية بالحوار العربي يولد دفعة واحدة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4345,
+   "slug": "article-4345",
+   "title": "🖼️ صورة واحدة مخادعة قد تنفذ أوامر على خادم برمجتك!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4344,
+   "slug": "article-4344",
+   "title": "⚖️ نموذج يقرر في 170 جزءاً من الألف من الثانية ولا يكتب حرفاً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4343,
+   "slug": "article-4343",
+   "title": "☂️ موجة اختراقات تضرب ثلاث شركات تأمين أمريكية عملاقة!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4342,
+   "slug": "article-4342",
+   "title": "🧪 60 مليون دولار لامتحانات تقيس ذكاء الوكلاء قبل إطلاقهم!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4341,
+   "slug": "article-4341",
+   "title": "🏦 5 ملايين يورو من 1700 شخص في يوم واحد لبنك شركات صغيرة!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4340,
+   "slug": "article-4340",
+   "title": "🍳 قناة طبخ بلا نجمها الشهير حصدت 2.7 مليون مشاهدة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4339,
+   "slug": "article-4339",
+   "title": "📞 38.5 مليون دولار لوكلاء صوت يكلمون شركات التأمين عنك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4338,
+   "slug": "article-4338",
+   "title": "🛡️ مليار دولار لحارس يقرر ما يراه وكيل الذكاء ويفعله!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4337,
+   "slug": "article-4337",
+   "title": "⚛️ 25 مليون يورو لوصل الحواسيب الكمومية ببعضها بالضوء!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r635-w635-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4336,
    "slug": "article-4336",
@@ -95,10 +195,10 @@
   {
    "id": 4327,
    "slug": "article-4327",
-   "title": "🔌 5 ملايين دولار لمصنع شواحن ينتج مليون وحدة سنوياً!",
+   "title": "🛡️ مليار دولار لحارس بيانات قيمته 20 ملياراً!",
    "date": "2026-12-16",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-01.jpg",
    "fb_url": ""
   },
