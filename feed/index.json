@@ -1,7 +1,107 @@
 {
- "count": 4326,
- "generated": "2026-12-16T13:50:30.805924Z",
+ "count": 4336,
+ "generated": "2026-12-16T14:30:33.013559Z",
  "articles": [
+  {
+   "id": 4336,
+   "slug": "article-4336",
+   "title": "🗣️ مليون دولار لذكاء يتكلم بلهجات الشرق الأوسط!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4335,
+   "slug": "article-4335",
+   "title": "💊 دواء فموي يهدئ التهاب جلد يتمزق من لمسة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4334,
+   "slug": "article-4334",
+   "title": "🎆 منصة نماذج مفتوحة تقترب من قيمة 32 مليار دولار!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4333,
+   "slug": "article-4333",
+   "title": "🛡️ عشرات ملايين اليوان لوكلاء ذكاء يهاجمون نظامك لحمايته!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4332,
+   "slug": "article-4332",
+   "title": "🧬 44.8 مليون دولار لخلايا جاهزة تعالج باركنسون!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4331,
+   "slug": "article-4331",
+   "title": "🧾 منصة أقرضت بفواتير تتجاوز 3 مليارات دولار!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4330,
+   "slug": "article-4330",
+   "title": "🏦 5 ملايين دولار متوافقة مع الشريعة لمنصة بنوك رقمية!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4329,
+   "slug": "article-4329",
+   "title": "🔓 ثغرة عمرها 24 عاماً تفتح قاعدة بياناتك بلا كلمة سر!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4328,
+   "slug": "article-4328",
+   "title": "🎙️ مبيعاتها هبطت 44 بالمئة فحوّلت قروضها إلى أسهم!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4327,
+   "slug": "article-4327",
+   "title": "🔌 5 ملايين دولار لمصنع شواحن ينتج مليون وحدة سنوياً!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r634-w634-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4326,
    "slug": "article-4326",
