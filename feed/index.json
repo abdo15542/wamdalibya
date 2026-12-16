@@ -1,7 +1,107 @@
 {
- "count": 4306,
- "generated": "2026-12-16T12:44:12.889051Z",
+ "count": 4316,
+ "generated": "2026-12-16T13:34:01.853449Z",
  "articles": [
+  {
+   "id": 4316,
+   "slug": "article-4316",
+   "title": "📱 تحديث أمان ديسمبر يصل «ون بلس 15» ورفيقيه!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4315,
+   "slug": "article-4315",
+   "title": "📦 رافعة يابانية تقود نفسها ونفدت دفعتها الأولى!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4314,
+   "slug": "article-4314",
+   "title": "⛏️ روبوتات كهربائية تعمل قرب المتفجرات بدل البشر!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4313,
+   "slug": "article-4313",
+   "title": "🖥️ عنقود ذكاء بـ27.3 مليار دولار تايواني من «ديل»!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4312,
+   "slug": "article-4312",
+   "title": "❄️ 1.685 مليار يورو لتبريد مراكز بيانات الذكاء!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4311,
+   "slug": "article-4311",
+   "title": "🎨 فلتر ألوان جديد يصل هواتف «بكسل» لضعاف البصر!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4310,
+   "slug": "article-4310",
+   "title": "🧠 أكثر من 500 نموذج ذكاء في اشتراك واحد!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4309,
+   "slug": "article-4309",
+   "title": "🔐 ذكاء شركتك يعمل داخل خوادمك ولا يغادرها أبداً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4308,
+   "slug": "article-4308",
+   "title": "🚛 20 مليون دولار لسوق شحن يصل الشاحن بالناقل مباشرة!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4307,
+   "slug": "article-4307",
+   "title": "🤖 60 مليون دولار لوكلاء ذكاء توظفهم كموظفين حقيقيين!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r632-w632-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4306,
    "slug": "article-4306",
