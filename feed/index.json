@@ -1,7 +1,107 @@
 {
- "count": 4207,
- "generated": "2026-12-15T23:01:42.377164Z",
+ "count": 4217,
+ "generated": "2026-12-16T00:58:28.594165Z",
  "articles": [
+  {
+   "id": 4217,
+   "slug": "article-4217",
+   "title": "📰 «نيويورك تايمز» تبيع محتواها لذكاء «غوغل» باتفاق!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4216,
+   "slug": "article-4216",
+   "title": "🎵 اسأل متجر التطبيقات والموسيقى كما تسأل روبوتاً!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4215,
+   "slug": "article-4215",
+   "title": "🔓 تحديث آيفون أعاد ثغرة تسرب عنوانك الحقيقي للمواقع!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4214,
+   "slug": "article-4214",
+   "title": "📍 «أندرويد 18» يخبرك إن كان التطبيق يرى موقعك تقريبياً فقط!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4213,
+   "slug": "article-4213",
+   "title": "🤖 مساعد «قيرا» الذكي يصل 21 هاتف «موتورولا»!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4212,
+   "slug": "article-4212",
+   "title": "🎙️ صوت «سيري» صار يضبط سرعته وتعبيره بثلاث لهجات جديدة!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4211,
+   "slug": "article-4211",
+   "title": "📈 اسأل الذكاء عن 1500 استراتيجية استثمار ونفذ فوراً!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4210,
+   "slug": "article-4210",
+   "title": "🚪 وكلاء ذكاء يبنون برنامج شركتك عبر ست بوابات موافقة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4209,
+   "slug": "article-4209",
+   "title": "💳 بطاقة أعمالك الرقمية صارت تدير زبائنك بـ5 دولارات!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4208,
+   "slug": "article-4208",
+   "title": "📞 دولة تمنح الذكاء مجاناً لكل مواطنيها بالهاتف والرسائل!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r622-w622-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4207,
    "slug": "article-4207",
