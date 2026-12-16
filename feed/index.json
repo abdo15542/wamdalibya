@@ -1,7 +1,107 @@
 {
- "count": 4386,
- "generated": "2026-12-16T16:49:59.622098Z",
+ "count": 4396,
+ "generated": "2026-12-16T17:09:55.929700Z",
  "articles": [
+  {
+   "id": 4396,
+   "slug": "article-4396",
+   "title": "🛡️ 3 ثغرات خطيرة في أداة حماية بلا تسجيل دخول!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4395,
+   "slug": "article-4395",
+   "title": "🏭 6 ملايين دولار لذكاء يدير المصنع ويصحح إنتاجه!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4394,
+   "slug": "article-4394",
+   "title": "🛍️ 16 مليون دولار غرامة على وعد حماية لم يشمل كل شراء!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4393,
+   "slug": "article-4393",
+   "title": "🤖 نموذج ذكاء ملغم يأمر وكيل البرمجة بتنزيل برمجية خبيثة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4392,
+   "slug": "article-4392",
+   "title": "🏭 شركتان صينيتان تنشران روبوتات بشرية في المصانع!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4391,
+   "slug": "article-4391",
+   "title": "📦 روبوتان متماثلان يفرغان الشاحنات ويرتبان المنصات!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4390,
+   "slug": "article-4390",
+   "title": "👟 38 روبوتاً يجهز طلبات أحذية رياضية في هولندا!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4389,
+   "slug": "article-4389",
+   "title": "🔦 ليزر بحجم حبة ملح يطلق أكثر من 100 كيلوواط!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4388,
+   "slug": "article-4388",
+   "title": "🏠 علاج إدمان الكحول في البيت يجمع نحو 6 ملايين دولار!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4387,
+   "slug": "article-4387",
+   "title": "💸 42 مليون دولار لمدفوعات تصل في 5 ثوانٍ حول العالم!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r640-w640-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4386,
    "slug": "article-4386",
