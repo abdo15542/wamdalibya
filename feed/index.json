@@ -1,7 +1,107 @@
 {
- "count": 4286,
- "generated": "2026-12-16T11:55:21.367529Z",
+ "count": 4296,
+ "generated": "2026-12-16T12:18:53.312776Z",
  "articles": [
+  {
+   "id": 4296,
+   "slug": "article-4296",
+   "title": "🔌 8.7 مليون يورو لبطارية تعيش 4000 شحنة!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4295,
+   "slug": "article-4295",
+   "title": "🤖 مئات ملايين اليوان لروبوت يفهم البشر قبل أن يتحرك!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4294,
+   "slug": "article-4294",
+   "title": "📱 «ريدمي نوت 18» يصل في 22 ديسمبر بثلاثة هواتف!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4293,
+   "slug": "article-4293",
+   "title": "🔋 94 بالمئة من سيارات أوروبا الكهربائية ببطاريات آسيوية!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4292,
+   "slug": "article-4292",
+   "title": "🚗 «فوكسكون» تبني سيارات كهربائية في بولندا بـ400 ألف سنوياً!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4291,
+   "slug": "article-4291",
+   "title": "🛍️ اختراق متجر أزياء: أسماء الزبائن وعناوينهم في يد غريب!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4290,
+   "slug": "article-4290",
+   "title": "🧫 45 مليون دولار لخلايا جاهزة تعالج دون انتظار متبرع!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4289,
+   "slug": "article-4289",
+   "title": "🚁 8 ملايين يورو لطائرات تنقل عينات دمك بين المستشفيات!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4288,
+   "slug": "article-4288",
+   "title": "🚀 صاروخ ينطلق من البحر ويضع قمرين في مدارهما!",
+   "date": "2026-12-16",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4287,
+   "slug": "article-4287",
+   "title": "🧮 ذكاء يصحح خطوات رياضياتك ويتنبأ بتركك الدراسة!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r630-w630-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4286,
    "slug": "article-4286",
