@@ -1,11 +1,111 @@
 {
- "count": 4426,
- "generated": "2026-12-16T22:00:22.855820Z",
+ "count": 4436,
+ "generated": "2026-12-16T22:24:17.895194Z",
  "articles": [
+  {
+   "id": 4436,
+   "slug": "article-4436",
+   "title": "⚠️ وظائف وهمية بالذكاء تسوق الناس إلى جبهة قتال!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4435,
+   "slug": "article-4435",
+   "title": "🔓 ثغرة بدرجة 10 من 10 تزور دخول مدير النظام!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4434,
+   "slug": "article-4434",
+   "title": "📱 ألمانيا تحذر الأجهزة المصابة عبر الفيروس نفسه!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4433,
+   "slug": "article-4433",
+   "title": "✈️ خادم مخترق مفتوح فضح 742 ألف حجز طيران وبطاقات!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4432,
+   "slug": "article-4432",
+   "title": "🗄️ مهاجم سرق نسخ 26 قاعدة بيانات وطارد مفتاح التوقيع!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4431,
+   "slug": "article-4431",
+   "title": "🔑 مفتاح مسرب واحد سرق أسرار لغة برمجة كاملة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4430,
+   "slug": "article-4430",
+   "title": "🌋 4.8 مليار دولار لحرارة الأرض تشغل غيغاواط كاملاً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4429,
+   "slug": "article-4429",
+   "title": "🤖 عقل روبوت واحد يعمل سبع دقائق ويقود أجساداً غريبة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4428,
+   "slug": "article-4428",
+   "title": "🛒 متجر يتعرف على وكيلك الذكي ويبيعه بدلاً منك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4427,
+   "slug": "article-4427",
+   "title": "🧠 مساعد واحد يختار بين عقلين ذكيين من شركتين!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r644-w644-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4426,
    "slug": "article-4426",
-   "title": "🎬 فيديو دقيقة كاملة بالحوار والموسيقى من أمر واحد!",
+   "title": "🦾 نموذج ذكاء يجعل الروبوت يعمل سبع دقائق وحده!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -25,7 +125,7 @@
   {
    "id": 4424,
    "slug": "article-4424",
-   "title": "💬 وكيل ذكي يتسوق ويحجز ويرسل عنك داخل واتساب!",
+   "title": "📣 45 مليون دولار لذكاء يدير إعلانات المؤثرين كاملة!",
    "date": "2026-12-16",
    "category": "apps",
    "category_name": "التطبيقات والمنصات",
@@ -55,7 +155,7 @@
   {
    "id": 4421,
    "slug": "article-4421",
-   "title": "📊 4 مليارات دولار لشركة بيانات قيمتها 236 ملياراً!",
+   "title": "🔋 44 مليون يورو لبطاريات مصانع تخفض فاتورة الكهرباء!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -65,20 +165,20 @@
   {
    "id": 4420,
    "slug": "article-4420",
-   "title": "🛡️ مليار دولار لحارس يقرر ما يلمسه كل وكيل ذكي!",
+   "title": "🔦 325 مليون دولار لليزر على رقاقة يصيد المسيرات والصواريخ!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4419,
    "slug": "article-4419",
-   "title": "💰 3 مليارات دولار لشركة توفر على الشركات ملياراً كل شهر!",
+   "title": "🌋 4.8 مليار دولار لحرارة الأرض تولد كهرباء بلا توقف!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r643-w643-03.jpg",
    "fb_url": ""
   },
