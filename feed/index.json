@@ -1,7 +1,107 @@
 {
- "count": 4406,
- "generated": "2026-12-16T17:30:08.474288Z",
+ "count": 4416,
+ "generated": "2026-12-16T17:51:26.667308Z",
  "articles": [
+  {
+   "id": 4416,
+   "slug": "article-4416",
+   "title": "🏛️ محكمة أوروبية تلغي مراجعة صفقة ذكاء لتأخر الطلب!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4415,
+   "slug": "article-4415",
+   "title": "⚖️ أربع ولايات أمريكية تقاضي عمالقة الذكاء لوقف التدريب!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4414,
+   "slug": "article-4414",
+   "title": "🆓 ذكاء مجاني للمليون مستخدم تدفع الإعلانات فاتورته!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4413,
+   "slug": "article-4413",
+   "title": "🦾 ذراع روبوتية ترسم بقلم ثم تفرز طرود المستودع!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4412,
+   "slug": "article-4412",
+   "title": "🤖 إطار واحد يجعل الروبوت يتنقل ويمسك ويتعاون ويتحسن!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4411,
+   "slug": "article-4411",
+   "title": "📈 إنتاجية قطاعات الذكاء ترتفع 20% والأجور ثابتة!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4410,
+   "slug": "article-4410",
+   "title": "⚡ 31 مليون يورو لمراكز ذكاء تُبنى حيث توجد الكهرباء!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4409,
+   "slug": "article-4409",
+   "title": "🖥️ خزانة واحدة تضم 192 مسرع ذكاء صينياً!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4408,
+   "slug": "article-4408",
+   "title": "💿 أقراص ضوئية تحفظ بيانات الذكاء 100 عام بلا كهرباء!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4407,
+   "slug": "article-4407",
+   "title": "📊 ثلث شركات أوروبا تستخدم الذكاء الاصطناعي الآن!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r642-w642-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4406,
    "slug": "article-4406",
