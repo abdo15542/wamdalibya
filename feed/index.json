@@ -1,14 +1,114 @@
 {
- "count": 4366,
- "generated": "2026-12-16T15:45:46.432434Z",
+ "count": 4376,
+ "generated": "2026-12-16T16:19:46.020534Z",
  "articles": [
   {
-   "id": 4366,
-   "slug": "article-4366",
-   "title": "📞 ذكاء يرد على هاتف طبيبك ويحجز موعدك!",
+   "id": 4376,
+   "slug": "article-4376",
+   "title": "🔩 110 ملايين دولار لحساسات تتنبأ بعطل الآلة قبل وقوعه!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4375,
+   "slug": "article-4375",
+   "title": "⛏️ خمسة روبوتات بشرية تزحف في كهف لإنقاذ عمال محاصرين!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4374,
+   "slug": "article-4374",
+   "title": "🏗️ 32 مليون دولار لذكاء يتحقق مما بُني فعلاً في المشاريع!",
    "date": "2026-12-16",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4373,
+   "slug": "article-4373",
+   "title": "🤖 روبوت حراسة بعجلات بـ999 دولاراً يبدأ الشحن اليوم!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4372,
+   "slug": "article-4372",
+   "title": "🏡 اختبار جديد يكشف: لا نموذج ذكاء يدير بيتاً بأمان بعد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4371,
+   "slug": "article-4371",
+   "title": "🤖 روبوت بشري هندي بـ22 ألف دولار وبطارية 48 ساعة!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4370,
+   "slug": "article-4370",
+   "title": "🍲 مليون يورو لنكهات طبيعية تصنعها التخميرات لا الكيمياء!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4369,
+   "slug": "article-4369",
+   "title": "🛡️ 200 مليون دولار لاختبار أخطر نماذج الذكاء قبل إطلاقها!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4368,
+   "slug": "article-4368",
+   "title": "🦗 روبوت يعمل بسرعة المصنع بلا سياج ويحس بمن حوله!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4367,
+   "slug": "article-4367",
+   "title": "⚡ شبكة شحن سيارات كهربائية تتوسع في أكثر من 20 مدينة هندية!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r638-w638-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4366,
+   "slug": "article-4366",
+   "title": "💧 6 ملايين دولار لهيدروجين يسافر داخل سائل!",
+   "date": "2026-12-16",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-10.jpg",
    "fb_url": ""
   },
@@ -45,10 +145,10 @@
   {
    "id": 4362,
    "slug": "article-4362",
-   "title": "🤖 وكيل ذكاء يتسوق ويحجز ويرسل بريدك من واتساب!",
+   "title": "⚡ 2.9 مليار ين لكهرباء من مخلفات بلا نار!",
    "date": "2026-12-16",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r637-w637-06.jpg",
    "fb_url": ""
   },
