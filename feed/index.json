@@ -1,7 +1,97 @@
 {
- "count": 4277,
- "generated": "2026-12-16T11:30:02.877318Z",
+ "count": 4286,
+ "generated": "2026-12-16T11:55:21.367529Z",
  "articles": [
+  {
+   "id": 4286,
+   "slug": "article-4286",
+   "title": "🚨 شركة أمن اخترقت بثغرة حذرت العالم منها!",
+   "date": "2026-12-16",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4285,
+   "slug": "article-4285",
+   "title": "🦾 80 مليون دولار لعضلات روبوت تبنى كل 45 ثانية!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4284,
+   "slug": "article-4284",
+   "title": "📲 وكيل «ميتا» الشخصي وصل الهند عبر واتساب!",
+   "date": "2026-12-16",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4283,
+   "slug": "article-4283",
+   "title": "💻 ذكاء «غوغل» يستخدم حاسوبك مجاناً الآن!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4282,
+   "slug": "article-4282",
+   "title": "🔑 ذكاء يخمن رمز هاتفك من فيديو وشاشتك مخفية!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4281,
+   "slug": "article-4281",
+   "title": "📱 ثغرة آيفون نشرت علناً بعد 140 يوماً من الصمت!",
+   "date": "2026-12-16",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4280,
+   "slug": "article-4280",
+   "title": "🏭 17.5 مليون يورو لمصنع يخططه الذكاء من تصميمك!",
+   "date": "2026-12-16",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4279,
+   "slug": "article-4279",
+   "title": "🧪 200 مليون دولار لشركة تختبر ذكاء الكبار قبل إطلاقه!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4278,
+   "slug": "article-4278",
+   "title": "🤖 180 مليون دولار لشركة عمرها أشهر ولا إيرادات لها بعد!",
+   "date": "2026-12-16",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r629-w629-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4277,
    "slug": "article-4277",
