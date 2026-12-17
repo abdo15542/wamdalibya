@@ -1,7 +1,107 @@
 {
- "count": 4456,
- "generated": "2026-12-16T23:28:42.357226Z",
+ "count": 4466,
+ "generated": "2026-12-16T23:59:25.237778Z",
  "articles": [
+  {
+   "id": 4466,
+   "slug": "article-4466",
+   "title": "🛡️ 25 مليون دولار لتأمين سيبراني يقرأه الذكاء!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4465,
+   "slug": "article-4465",
+   "title": "🏭 31 مليون يورو لمراكز بيانات تسكن بجوار الكهرباء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4464,
+   "slug": "article-4464",
+   "title": "🐸 1.5 مليار دولار على الطاولة لثلاثة صناديق مالية!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4463,
+   "slug": "article-4463",
+   "title": "⏸️ تنبيه كل 15 دقيقة ليترك المراهق التمرير!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4462,
+   "slug": "article-4462",
+   "title": "📱 هاتف أطفال بلا متصفح ولا متجر ولا فيديو!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4461,
+   "slug": "article-4461",
+   "title": "🕸️ 85 مليون دولار لخريطة واحدة تدير شبكتك كلها!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4460,
+   "slug": "article-4460",
+   "title": "🪙 7.4 مليار دولار سرقها قراصنة دولة واحدة في عام!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4459,
+   "slug": "article-4459",
+   "title": "💰 35 مليار دولار قيمة محرك بحث يراهن على الوكلاء!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4458,
+   "slug": "article-4458",
+   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4457,
+   "slug": "article-4457",
+   "title": "🆓 ذكاء برمجة مجاني تدفع فاتورته الإعلانات!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4456,
    "slug": "article-4456",
@@ -85,20 +185,20 @@
   {
    "id": 4448,
    "slug": "article-4448",
-   "title": "📱 ثلاثة هواتف ببطارية عملاقة تصل في 22 ديسمبر!",
+   "title": "♨️ 30 مليون يورو لمضخات حرارة تدفئ مدن أوروبا!",
    "date": "2026-12-17",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4447,
    "slug": "article-4447",
-   "title": "🐦 وكيل ذكي يحجز ويتسوق ويدفع بموافقتك فقط!",
+   "title": "📣 1.5 مليار دولار نقداً لشراء عملاق إعلانات أوروبي!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r646-w646-01.jpg",
    "fb_url": ""
   },
