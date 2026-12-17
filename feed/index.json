@@ -1,7 +1,107 @@
 {
- "count": 4646,
- "generated": "2026-12-17T11:21:46.792484Z",
+ "count": 4656,
+ "generated": "2026-12-17T12:00:30.645898Z",
  "articles": [
+  {
+   "id": 4656,
+   "slug": "article-4656",
+   "title": "☀️ جزيء متفرع يحمي الخلية الشمسية من الرطوبة!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4655,
+   "slug": "article-4655",
+   "title": "🤖 مركز كوري يختبر الروبوتات البشرية على السلالم!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4654,
+   "slug": "article-4654",
+   "title": "📦 روبوتات أمازون مسحت ألف منتج لم تره من قبل!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4653,
+   "slug": "article-4653",
+   "title": "🤖 صالة تدريب روبوتات بمساحة 6800 متر مربع!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4652,
+   "slug": "article-4652",
+   "title": "📱 ساعتان يومياً حداً للمراهقين على فيسبوك وإنستغرام!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4651,
+   "slug": "article-4651",
+   "title": "🔋 مصنع بطاريات صيني التقنية يفتح في فيتنام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4650,
+   "slug": "article-4650",
+   "title": "🔋 أشعة تحت الحمراء تجفف أقطاب البطاريات أسرع!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4649,
+   "slug": "article-4649",
+   "title": "🏭 توأم رقمي مصري يراقب المصانع ويتوسع للسعودية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4648,
+   "slug": "article-4648",
+   "title": "🚗 تسلا تطلب تصريح قيادة بلا سائق في كاليفورنيا!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4647,
+   "slug": "article-4647",
+   "title": "📚 مكتبة الظل أغلقت: أرشيف آنا فقد خوادمه!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4646,
    "slug": "article-4646",
@@ -65,10 +165,10 @@
   {
    "id": 4640,
    "slug": "article-4640",
-   "title": "🧭 ملاحة بلا أقمار: كاميرا واحدة تقرأ موج البحر!",
+   "title": "🔭 أسلاك نانوية ترى فوتونين في الظلام!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-04.jpg",
    "fb_url": ""
   },
