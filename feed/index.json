@@ -1,7 +1,107 @@
 {
- "count": 4586,
- "generated": "2026-12-17T06:49:27.580371Z",
+ "count": 4596,
+ "generated": "2026-12-17T07:20:28.277565Z",
  "articles": [
+  {
+   "id": 4596,
+   "slug": "article-4596",
+   "title": "🧱 ثغرة في جدار ناري تمنح المهاجم السيطرة الكاملة!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4595,
+   "slug": "article-4595",
+   "title": "🤖 1.5 مليار لعقل روبوت يطبخ ويرتب البقالة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4594,
+   "slug": "article-4594",
+   "title": "🔐 مليار دولار لحماية بيانات الشركات من الوكلاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4593,
+   "slug": "article-4593",
+   "title": "🌋 قرض مشروط بـ4.8 مليار لكهرباء حرارة الأرض!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4592,
+   "slug": "article-4592",
+   "title": "🐦 نموذج يقيّم جلسات الوكلاء حتى 5 ملايين رمز!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4591,
+   "slug": "article-4591",
+   "title": "🔬 مختبر أمني يجمع 200 مليون لاحتواء النماذج المستقلة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4590,
+   "slug": "article-4590",
+   "title": "🏫 مليار دولار وبحث بلا ذكاء اصطناعي في المدارس!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4589,
+   "slug": "article-4589",
+   "title": "⚖️ أربع ولايات تقاضي عمالقة الذكاء لوقف النماذج الخطرة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4588,
+   "slug": "article-4588",
+   "title": "🎙️ مساعد صوتي يرى ويسمع ويتكلم في وقت واحد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4587,
+   "slug": "article-4587",
+   "title": "🛡️ نموذج أمني وجد أكثر من 100 ثغرة في 48 ساعة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4586,
    "slug": "article-4586",
@@ -85,7 +185,7 @@
   {
    "id": 4578,
    "slug": "article-4578",
-   "title": "⚖️ نموذج قرار يجيب عن ألف سؤال دون كتابة نص!",
+   "title": "💻 منصة برمجة للشركات تراقب كل طلب من الوكيل!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -95,10 +195,10 @@
   {
    "id": 4577,
    "slug": "article-4577",
-   "title": "🔍 فريق وكلاء بحث مفتوح الأوزان بـ321 مليار معامل!",
+   "title": "💎 3.9 مليون دولار لمجوهرات ألماس يصنع في المختبر!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-01.jpg",
    "fb_url": ""
   },
