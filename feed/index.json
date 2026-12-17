@@ -1,7 +1,107 @@
 {
- "count": 4746,
- "generated": "2026-12-17T18:04:57.642254Z",
+ "count": 4756,
+ "generated": "2026-12-17T18:48:46.542891Z",
  "articles": [
+  {
+   "id": 4756,
+   "slug": "article-4756",
+   "title": "🏟️ طقس المباراة لحظة بلحظة في هاتفك!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4755,
+   "slug": "article-4755",
+   "title": "🏦 تداول العملات الرقمية من تطبيق بنكك بدولار!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4754,
+   "slug": "article-4754",
+   "title": "💳 اشتر الآن وادفع لاحقاً من أي متجر!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4753,
+   "slug": "article-4753",
+   "title": "👂 زرعة سمع كاملة بلا أي قطعة خارجية!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4752,
+   "slug": "article-4752",
+   "title": "❤️ 80 مليون دولار لتفتيت كلس شرايين قلبك!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4751,
+   "slug": "article-4751",
+   "title": "🔧 مليونان لحارس يصلح خط إنتاج برمجياتك!",
+   "date": "2026-12-17",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4750,
+   "slug": "article-4750",
+   "title": "🏢 600 مليون دولار لمراكز بيانات تبرد بالماء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4749,
+   "slug": "article-4749",
+   "title": "🕵️ مختبر يصيد وكلاء الذكاء الخبيثين في موقعك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4748,
+   "slug": "article-4748",
+   "title": "⚛️ مليونان لبناء «لينكس الحوسبة الكمية»!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4747,
+   "slug": "article-4747",
+   "title": "🏭 6 ملايين دولار لمصنع تديره الآلات بنفسها!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r676-w676-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4746,
    "slug": "article-4746",
@@ -15,17 +115,17 @@
   {
    "id": 4745,
    "slug": "article-4745",
-   "title": "💸 42 مليون دولار لتسوية مدفوعاتك في ثوانٍ!",
+   "title": "☂️ 47 مليون دولار لتأمين الشركات الصغيرة بتقنية أسرع!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-09.jpg",
    "fb_url": ""
   },
   {
    "id": 4744,
    "slug": "article-4744",
-   "title": "🤖 84.4 مليون دولار لروبوتات تنظيف تتعلم البشرية!",
+   "title": "🧬 مصنع علاج خلايا داخل المستشفى نفسه!",
    "date": "2026-12-17",
    "category": "science",
    "category_name": "العلوم والابتكار",
@@ -35,10 +135,10 @@
   {
    "id": 4743,
    "slug": "article-4743",
-   "title": "💻 أكبر استحواذ لها: وكيل برمجة بـ15 مليون تنزيل!",
+   "title": "🥫 38 مليون دولار لعلامة أطعمة تبيع في 10 آلاف متجر!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-07.jpg",
    "fb_url": ""
   },
@@ -55,47 +155,47 @@
   {
    "id": 4741,
    "slug": "article-4741",
-   "title": "🚀 إطلاق سري ثانٍ لقوة الفضاء في 4 أيام!",
+   "title": "🔋 بطاريتان لروبوت سامسونغ البشري: واحدة للعمل وأخرى للقوة!",
    "date": "2026-12-17",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-05.jpg",
    "fb_url": ""
   },
   {
    "id": 4740,
    "slug": "article-4740",
-   "title": "🐧 ثغرة لينكس تمنحك الجذر في أقل من ثانية!",
+   "title": "⚡ 75 مليون يورو لسوق طاقة رقمي بلا وسطاء هاتف!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4739,
    "slug": "article-4739",
-   "title": "📧 ثغرة بريدك تمنح المهاجم صلاحيات الجذر!",
+   "title": "🧾 3.5 ملايين دولار لوصل موزعي التأمين بشركاته!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-03.jpg",
    "fb_url": ""
   },
   {
    "id": 4738,
    "slug": "article-4738",
-   "title": "🐉 نموذج مفتوح يعمل كفريق بحث كامل!",
+   "title": "☕ روبوت قهوة قدم مليون كوب ويتعلم في 30 دقيقة!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4737,
    "slug": "article-4737",
-   "title": "🛡️ ذكاء وجد 100 ثغرة مجهولة في 48 ساعة!",
+   "title": "🛡️ مخترق ذكاء يجد ثغراتك ويغلقها في 72 ساعة!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
