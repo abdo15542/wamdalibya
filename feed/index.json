@@ -1,7 +1,107 @@
 {
- "count": 4716,
- "generated": "2026-12-17T16:17:09.224469Z",
+ "count": 4726,
+ "generated": "2026-12-17T16:47:43.901255Z",
  "articles": [
+  {
+   "id": 4726,
+   "slug": "article-4726",
+   "title": "☀️ شمس أريزونا وبطارية 600 ميغاواط ساعة تعملان!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4725,
+   "slug": "article-4725",
+   "title": "🌬️ بطارية بجانب توربينات الرياح تخزن فائضها!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4724,
+   "slug": "article-4724",
+   "title": "🔬 رسم بحثك العلمي في دقائق بدل ساعات!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4723,
+   "slug": "article-4723",
+   "title": "🛠️ صف التطبيق بكلماتك فيبنيه الذكاء في دقائق!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4722,
+   "slug": "article-4722",
+   "title": "🏥 روبوتات تنقل الدواء في المستشفى بـ14 دقيقة!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4721,
+   "slug": "article-4721",
+   "title": "💳 سارق بطاقات يختبئ في مكتبات برمجة مشهورة!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4720,
+   "slug": "article-4720",
+   "title": "💥 فيروس يمسح أقراصك قبل أن يبدأ ويندوز!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4719,
+   "slug": "article-4719",
+   "title": "🌐 زائر بلا حساب يقرأ بيانات موقعك المخفية!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4718,
+   "slug": "article-4718",
+   "title": "🐘 خمس ثغرات حرجة في لغة تبني نصف الويب!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4717,
+   "slug": "article-4717",
+   "title": "🕵️ طلب صداقة لم تقبله يخترق هاتفك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4716,
    "slug": "article-4716",
@@ -35,10 +135,10 @@
   {
    "id": 4713,
    "slug": "article-4713",
-   "title": "🔑 توقيع مفقود يفتح أنظمة الشركات كمدير عام!",
+   "title": "📣 45 مليون دولار لشراء فيديوهات المؤثرين بالمشاهدة!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-07.jpg",
    "fb_url": ""
   },
