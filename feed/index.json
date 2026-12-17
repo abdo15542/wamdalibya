@@ -1,7 +1,107 @@
 {
- "count": 4576,
- "generated": "2026-12-17T06:05:41.427909Z",
+ "count": 4586,
+ "generated": "2026-12-17T06:34:55.000298Z",
  "articles": [
+  {
+   "id": 4586,
+   "slug": "article-4586",
+   "title": "💉 حقنة جينية واحدة تمنع عودة فيروس نقص المناعة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4585,
+   "slug": "article-4585",
+   "title": "🫀 جل حريري يجعل قلب الخنزير منظم ضربات نفسه!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4584,
+   "slug": "article-4584",
+   "title": "❤️ وخزة إصبع وهاتف يكشفان تدهور فشل القلب!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4583,
+   "slug": "article-4583",
+   "title": "🇴🇲 مركز بيانات ذكاء في صلالة بـ1.5 مليار دولار!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4582,
+   "slug": "article-4582",
+   "title": "📲 تطبيق هيرمس يصل هاتفك للتحكم بوكيلك عن بعد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4581,
+   "slug": "article-4581",
+   "title": "📱 زر واحد في أندرويد يوقف مساعد جيميناي الاستباقي!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4580,
+   "slug": "article-4580",
+   "title": "🇯🇵 ذكاء سيادي يصل 19 ألف موزع في اليابان!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4579,
+   "slug": "article-4579",
+   "title": "🚜 هيتاشي تسيطر على شركة قيادة الحفارات ذاتياً!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4578,
+   "slug": "article-4578",
+   "title": "⚖️ نموذج قرار يجيب عن ألف سؤال دون كتابة نص!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4577,
+   "slug": "article-4577",
+   "title": "🔍 فريق وكلاء بحث مفتوح الأوزان بـ321 مليار معامل!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r659-w659-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4576,
    "slug": "article-4576",
@@ -25,10 +125,10 @@
   {
    "id": 4574,
    "slug": "article-4574",
-   "title": "🗺️ 85 مليون دولار لخريطة تعرف كل كابل في مركز البيانات!",
+   "title": "🧾 165 مليون دولار أسترالي لتحويل فواتير الشركات الصغيرة إلى سيولة!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-08.jpg",
    "fb_url": ""
   },
@@ -65,10 +165,10 @@
   {
    "id": 4570,
    "slug": "article-4570",
-   "title": "🤖 البوتات صارت ترسل 60% من طلبات صفحات الويب!",
+   "title": "🏭 6 ملايين دولار لبرمجية تجعل آلات المصنع تتكلم لغة واحدة!",
    "date": "2026-12-17",
-   "category": "science",
-   "category_name": "العلوم والابتكار",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-04.jpg",
    "fb_url": ""
   },
