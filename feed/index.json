@@ -1,7 +1,107 @@
 {
- "count": 4526,
- "generated": "2026-12-17T03:41:36.695175Z",
+ "count": 4536,
+ "generated": "2026-12-17T04:15:49.973295Z",
  "articles": [
+  {
+   "id": 4536,
+   "slug": "article-4536",
+   "title": "🏛️ 10 خدمات بلدية رقمية في الشارقة بلا زيارة مكتب!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4535,
+   "slug": "article-4535",
+   "title": "🌍 شركات ذكاء أمريكية تدخل المنطقة عبر بوابة أبوظبي!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4534,
+   "slug": "article-4534",
+   "title": "🔬 شريحة بحجم 10 بيكولتر تعيش داخل خلية حية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4533,
+   "slug": "article-4533",
+   "title": "🎯 جزيء واحد يرسم الورم في الفحص ثم يعالجه بالإشعاع!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4532,
+   "slug": "article-4532",
+   "title": "💊 وسم كيميائي دقيق يعدّل أدوية يومية دون إفسادها!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4531,
+   "slug": "article-4531",
+   "title": "🧠 خلايا عصبية شابة تجعل الفأر يتذكر من قابل!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4530,
+   "slug": "article-4530",
+   "title": "🎨 سمتان جديدتان لعام 2027 تصلان محادثات «واتساب»!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4529,
+   "slug": "article-4529",
+   "title": "🔬 مليار درهم لتوسيع مجمع دبي للعلوم بنسبة 52%!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4528,
+   "slug": "article-4528",
+   "title": "🌱 20 برجاً عمودياً يزرع 150 مليون نبتة في دبي كل عام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4527,
+   "slug": "article-4527",
+   "title": "🚚 22 مليون دولار لشركة مصرية تصل الشاحنات بالشحنات!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r654-w654-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4526,
    "slug": "article-4526",
@@ -2995,10 +3095,10 @@
   {
    "id": 4227,
    "slug": "article-4227",
-   "title": "🧠 180 مليون دولار لفرق وكلاء ذكاء تعمل كعقل واحد!",
+   "title": "🖥️ حاسوب صغير بذاكرة 192 غيغابايت وقوة محطة عمل!",
    "date": "2026-12-16",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r623-w623-10.jpg",
    "fb_url": ""
   },
