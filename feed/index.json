@@ -1,7 +1,107 @@
 {
- "count": 4496,
- "generated": "2026-12-17T01:53:13.950854Z",
+ "count": 4506,
+ "generated": "2026-12-17T02:25:49.340891Z",
  "articles": [
+  {
+   "id": 4506,
+   "slug": "article-4506",
+   "title": "🛍️ متاجر تستعد لزبون جديد: وكيل ذكاء يتسوق نيابة عنك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4505,
+   "slug": "article-4505",
+   "title": "📚 منصة أبحاث محايدة تنشر مجاناً ويراجعها الذكاء قبل النشر!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4504,
+   "slug": "article-4504",
+   "title": "🌌 مجرة نقية لم تعرف الكربون تكشف ولادة أول النجوم!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4503,
+   "slug": "article-4503",
+   "title": "🔌 457 مليون يورو لشراء شبكات شحن السيارات الكهربائية في أوروبا!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4502,
+   "slug": "article-4502",
+   "title": "🇫🇷 فرنسا تضمن نصف قرض 229 مليون يورو لحوسبة الذكاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4501,
+   "slug": "article-4501",
+   "title": "🗄️ حسابا مهندسين مخترقان هددا مفتاح توقيع برمجيات لينكس!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4500,
+   "slug": "article-4500",
+   "title": "🏨 اختراق حجوزات نزل كشف أسماء الضيوف وهواتفهم لرسائل احتيال!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4499,
+   "slug": "article-4499",
+   "title": "📜 وثيقة حقوق للذكاء الاصطناعي تطالب بزر إطفاء ومراجعة إلزامية!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4498,
+   "slug": "article-4498",
+   "title": "🔑 حساب كلود واحد يفتح لك 22 تطبيقاً دون كلمات مرور جديدة!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4497,
+   "slug": "article-4497",
+   "title": "🎭 قاضٍ يبيع تطبيق الشخصيات بـ24.7 مليوناً ويرفض عرضاً أكبر!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4496,
    "slug": "article-4496",
@@ -35,10 +135,10 @@
   {
    "id": 4493,
    "slug": "article-4493",
-   "title": "🔋 لكل بطارية سيارة كهربائية رقم هوية ورمز تتبع!",
+   "title": "🎹 12 مليون دولار لروبوت يتعلم العزف من فيديو عادي!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-07.jpg",
    "fb_url": ""
   },
