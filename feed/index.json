@@ -1,7 +1,107 @@
 {
- "count": 4696,
- "generated": "2026-12-17T14:51:58.263546Z",
+ "count": 4706,
+ "generated": "2026-12-17T15:45:20.336040Z",
  "articles": [
+  {
+   "id": 4706,
+   "slug": "article-4706",
+   "title": "🚛 26.1 مليون دولار لتبديل بطاريات الشاحنات كمحطة وقود!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4705,
+   "slug": "article-4705",
+   "title": "🔋 شيري تخطط لعشرين ألف موقع يعيد كهرباء السيارة للشبكة!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4704,
+   "slug": "article-4704",
+   "title": "🗄️ ترويسة واحدة تفتح قاعدة بيانات أوقفتها بنفسك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4703,
+   "slug": "article-4703",
+   "title": "🧱 ثغرة سيسكو بدرجة 10 من 10 تُستغل منذ نوفمبر!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4702,
+   "slug": "article-4702",
+   "title": "🎮 تحديث نينتندو يجعلك تتابع ألعابك المفضلة!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4701,
+   "slug": "article-4701",
+   "title": "✈️ تطبيق سفر يخطط عطلتك بالذكاء والصوت!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4700,
+   "slug": "article-4700",
+   "title": "🚨 هجوم ذكاء يضرب نظام طوارئ وزارة العدل الأمريكية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4699,
+   "slug": "article-4699",
+   "title": "☀️ موقف سيارات في روما يتحول إلى محطة طاقة وشحن!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4698,
+   "slug": "article-4698",
+   "title": "💡 32 مليون جنيه إسترليني لمسرّع كمومي في كل مركز بيانات!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4697,
+   "slug": "article-4697",
+   "title": "⛴️ 25 مليون يورو لعبارات كهربائية تطير فوق الماء!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4696,
    "slug": "article-4696",
@@ -65,10 +165,10 @@
   {
    "id": 4690,
    "slug": "article-4690",
-   "title": "💾 تخزين هاتف يقرأ 10.8 غيغابايت في الثانية!",
+   "title": "🧊 1.1 مليون يورو لسلك واحد يتحكم في 100 كيوبت!",
    "date": "2026-12-17",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-04.jpg",
    "fb_url": ""
   },
