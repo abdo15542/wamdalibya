@@ -1,7 +1,107 @@
 {
- "count": 4686,
- "generated": "2026-12-17T13:56:20.912523Z",
+ "count": 4696,
+ "generated": "2026-12-17T14:51:58.263546Z",
  "articles": [
+  {
+   "id": 4696,
+   "slug": "article-4696",
+   "title": "🚨 اختراق ذكاء يكشف 14175 سجلاً في بنك كوري!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4695,
+   "slug": "article-4695",
+   "title": "💻 5.21 ملايين دولار لتأجير حواسيب جاهزة للذكاء!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4694,
+   "slug": "article-4694",
+   "title": "☁️ 16.4 مليون دولار لسوق حوسبة ذكاء في الصين!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4693,
+   "slug": "article-4693",
+   "title": "🏢 3.5 ملايين دولار لتقليص تركيب أنظمة الشركات من سنة إلى أشهر!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4692,
+   "slug": "article-4692",
+   "title": "📚 3.5 ملايين دولار لمعلم ذكاء لامتحانات المهن!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4691,
+   "slug": "article-4691",
+   "title": "🏠 مليونان للبحث عن شقة داخل تشات جي بي تي!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4690,
+   "slug": "article-4690",
+   "title": "💾 تخزين هاتف يقرأ 10.8 غيغابايت في الثانية!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4689,
+   "slug": "article-4689",
+   "title": "📡 44.7 مليون دولار لمحطات ذكاء وبحوث الجيل السادس!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4688,
+   "slug": "article-4688",
+   "title": "🩺 أكثر من 8 ملايين دولار لذكاء يتنبأ بمسار السرطان!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4687,
+   "slug": "article-4687",
+   "title": "📱 غرامة 1.91 مليار يورو على تيك توك بسبب الإدمان!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r670-w670-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4686,
    "slug": "article-4686",
