@@ -1,7 +1,107 @@
 {
- "count": 4596,
- "generated": "2026-12-17T07:43:21.861368Z",
+ "count": 4606,
+ "generated": "2026-12-17T08:27:16.256430Z",
  "articles": [
+  {
+   "id": 4606,
+   "slug": "article-4606",
+   "title": "🤖 مئة روبوت توصيل يغطون مدينة أمريكية كاملة!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4605,
+   "slug": "article-4605",
+   "title": "🦠 بكتيريا مقاومة للمضادات تُدرس على محطة الفضاء!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4604,
+   "slug": "article-4604",
+   "title": "🧠 أنسجة دماغ من 150 متبرعاً تسافر إلى الفضاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4603,
+   "slug": "article-4603",
+   "title": "🛒 مسيّرات توصل البقالة إلى حديقة بيتك بحبل!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4602,
+   "slug": "article-4602",
+   "title": "🛸 اليونان تفتتح مصنعاً لعشرة آلاف مسيّرة سنوياً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4601,
+   "slug": "article-4601",
+   "title": "🇮🇳 وكيل «ميتا» يصل الهند داخل «واتساب»!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4600,
+   "slug": "article-4600",
+   "title": "✈️ مسيّرة نفاثة هندية تقلع بصواريخ مساعدة!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4599,
+   "slug": "article-4599",
+   "title": "🏟️ 390 مليون دولار لبرمجيات تدير فرق الرياضة كلها!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4598,
+   "slug": "article-4598",
+   "title": "☀️ مليار يوان صيني لشمس صغيرة داخل مفاعل اندماج!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4597,
+   "slug": "article-4597",
+   "title": "📱 هاتف «موتورولا» القابل للطي يتسرب كاملاً قبل كشفه!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4596,
    "slug": "article-4596",
@@ -25,30 +125,30 @@
   {
    "id": 4594,
    "slug": "article-4594",
-   "title": "🔐 مليار دولار لحماية بيانات الشركات من الوكلاء!",
+   "title": "🔋 خلية واحدة تولد الكهرباء وتصنع الهيدروجين والوقود!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-08.jpg",
    "fb_url": ""
   },
   {
    "id": 4593,
    "slug": "article-4593",
-   "title": "🔓 ثغرة قصوى تفتح أنظمة الشركات بحساب المدير!",
+   "title": "🦾 10.5 مليون دولار أسترالي لروبوتات تفحص أخطر المنشآت!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4592,
    "slug": "article-4592",
-   "title": "🤖 الروبوتات صارت أغلب زوار صفحات الويب في 2026!",
+   "title": "🎨 صور وفيديو وموسيقى بالذكاء داخل متصفحك وحده!",
    "date": "2026-12-17",
-   "category": "science",
-   "category_name": "العلوم والابتكار",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r660-w660-06.jpg",
    "fb_url": ""
   },
@@ -65,7 +165,7 @@
   {
    "id": 4590,
    "slug": "article-4590",
-   "title": "🏫 مليار دولار وبحث بلا ذكاء اصطناعي في المدارس!",
+   "title": "🤖 «ديب سيك» تستثمر في عقل عام للروبوتات!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
