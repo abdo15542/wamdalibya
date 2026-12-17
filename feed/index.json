@@ -1,7 +1,107 @@
 {
- "count": 4636,
- "generated": "2026-12-17T10:54:47.219709Z",
+ "count": 4646,
+ "generated": "2026-12-17T11:21:46.792484Z",
  "articles": [
+  {
+   "id": 4646,
+   "slug": "article-4646",
+   "title": "🗺️ أرض ثلاثية الأبعاد بالذكاء لبناء التطبيقات!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4645,
+   "slug": "article-4645",
+   "title": "⌚ ساعة هواوي تقيس ضغط دمك بكيس هواء في الحزام!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4644,
+   "slug": "article-4644",
+   "title": "🌧️ تأمين مناخي يدفع تلقائياً عند تجاوز المطر حده!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4643,
+   "slug": "article-4643",
+   "title": "🔐 شبكة خاصة مقاومة للحواسيب الكمومية لوكلاء الذكاء!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4642,
+   "slug": "article-4642",
+   "title": "☀️ قاعدة صينية 1.3 غيغاواط تجمع الشمس والرياح!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4641,
+   "slug": "article-4641",
+   "title": "⛳ تطبيق غولف إماراتي يتوسع إلى قطر وأمريكا!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4640,
+   "slug": "article-4640",
+   "title": "🧭 ملاحة بلا أقمار: كاميرا واحدة تقرأ موج البحر!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4639,
+   "slug": "article-4639",
+   "title": "🤖 روبوتات التنظيف تجمع 84.4 مليون دولار!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4638,
+   "slug": "article-4638",
+   "title": "🧬 درع كيميائي من الفلور يحمي روبوتات الحمض النووي!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4637,
+   "slug": "article-4637",
+   "title": "🚀 صاروخ سبيس إكس يطلق حمولة عسكرية سرية جديدة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r665-w665-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4636,
    "slug": "article-4636",
