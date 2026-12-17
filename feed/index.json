@@ -1,14 +1,114 @@
 {
- "count": 4506,
- "generated": "2026-12-17T02:25:49.340891Z",
+ "count": 4516,
+ "generated": "2026-12-17T03:07:54.607039Z",
  "articles": [
   {
-   "id": 4506,
-   "slug": "article-4506",
-   "title": "🛍️ متاجر تستعد لزبون جديد: وكيل ذكاء يتسوق نيابة عنك!",
+   "id": 4516,
+   "slug": "article-4516",
+   "title": "🛒 متجر فرنسي يعيد تعيين كلمات المرور بعد التقاط بيانات المتسوقين!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4515,
+   "slug": "article-4515",
+   "title": "🛡️ اختراق شركة تأمين كشف أرقام هوية أكثر من مليون شخص!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4514,
+   "slug": "article-4514",
+   "title": "🍽️ نشاط مشبوه يطفئ حجوزات 25 ألف مطعم لأكثر من سبع ساعات!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4513,
+   "slug": "article-4513",
+   "title": "🤖 180 مليون دولار لفريق وكلاء ذكاء يتعاونون تحت سيطرة البشر!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4512,
+   "slug": "article-4512",
+   "title": "🎬 من نص مكتوب إلى فيلم كامل: 82 نموذج ذكاء يصنعون المشاهد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4511,
+   "slug": "article-4511",
+   "title": "📸 كاميرا هاتفك تصورك وأنت تغني مع كلمات الأغنية على الشاشة!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4510,
+   "slug": "article-4510",
+   "title": "🎟️ تطبيق مواعدة يخرج من الشاشة: فعاليات محلية للقاء وجهاً لوجه!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4509,
+   "slug": "article-4509",
+   "title": "🏦 شخص من الداخل سرق أرقام حسابات عملاء بنك فرنسي!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4508,
+   "slug": "article-4508",
+   "title": "💊 مضاد حيوي من تربة مزرعة يقتل السل بسرعة ويترك أمعاءك بسلام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4507,
+   "slug": "article-4507",
+   "title": "🚨 موجة اختراق بالذكاء تضرب نظام تنبيه الطوارئ لوزارة العدل الأمريكية!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r652-w652-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4506,
+   "slug": "article-4506",
+   "title": "🔎 3.71 مليون دولار لبحث يوظفك بما صنعته لا بسيرتك!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-10.jpg",
    "fb_url": ""
   },
@@ -45,20 +145,20 @@
   {
    "id": 4502,
    "slug": "article-4502",
-   "title": "🇫🇷 فرنسا تضمن نصف قرض 229 مليون يورو لحوسبة الذكاء!",
+   "title": "🎵 طبقتان ذريتان ملتويتان تغنيان بتردد يقاس أخيراً!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-06.jpg",
    "fb_url": ""
   },
   {
    "id": 4501,
    "slug": "article-4501",
-   "title": "🗄️ حسابا مهندسين مخترقان هددا مفتاح توقيع برمجيات لينكس!",
+   "title": "🧬 شبكة خفية داخل البروتين قد تفتح باب أدوية أدق!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r651-w651-05.jpg",
    "fb_url": ""
   },
