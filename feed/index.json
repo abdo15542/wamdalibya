@@ -1,7 +1,107 @@
 {
- "count": 4776,
- "generated": "2026-12-17T19:56:17.315549Z",
+ "count": 4786,
+ "generated": "2026-12-17T20:36:26.921705Z",
  "articles": [
+  {
+   "id": 4786,
+   "slug": "article-4786",
+   "title": "🪐 كوكبان شابان على بعد 120 سنة ضوئية!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4785,
+   "slug": "article-4785",
+   "title": "☀️ خلية شمسية مرنة بكفاءة 28.09% اختارها التعلم الآلي!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4784,
+   "slug": "article-4784",
+   "title": "⚔️ فصل أخير ونهاية لعبة قبل الإصدار الكامل!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4783,
+   "slug": "article-4783",
+   "title": "🎮 هاتف ألعاب يعدك بـ185 إطاراً في الثانية!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4782,
+   "slug": "article-4782",
+   "title": "🐦 وكيل ذكاء يحجز ويتسوق ويدير يومك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4781,
+   "slug": "article-4781",
+   "title": "💾 ثغرتان في برنامج نسخ احتياطي تُستغلان الآن!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4780,
+   "slug": "article-4780",
+   "title": "⏱️ 48 ساعة فقط للإبلاغ عن تسرب بياناتك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4779,
+   "slug": "article-4779",
+   "title": "⛽ هجوم سيبراني يوقف تداول الغاز في بولندا!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4778,
+   "slug": "article-4778",
+   "title": "🔑 ثغرة تدخل حسابك دون كلمة مرورك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4777,
+   "slug": "article-4777",
+   "title": "💰 7.4 ملايين دولار لتطبيق ادخار مصري متوافق مع الشريعة!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4776,
    "slug": "article-4776",
@@ -85,10 +185,10 @@
   {
    "id": 4768,
    "slug": "article-4768",
-   "title": "💊 157 مليون دولار لذكاء يصمم أدوية جديدة!",
+   "title": "🛰️ مهمة ذكاء تنتقل بين قمرين دون أن تتوقف!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-02.jpg",
    "fb_url": ""
   },
