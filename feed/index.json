@@ -1,7 +1,107 @@
 {
- "count": 4706,
- "generated": "2026-12-17T15:45:20.336040Z",
+ "count": 4716,
+ "generated": "2026-12-17T16:17:09.224469Z",
  "articles": [
+  {
+   "id": 4716,
+   "slug": "article-4716",
+   "title": "🌐 سندات بفائدة 21% لمد ألياف الإنترنت في نيجيريا!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4715,
+   "slug": "article-4715",
+   "title": "🩺 حزام موجات فوق صوتية يخبر الطبيب متى يبدأ العلاج الإشعاعي!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4714,
+   "slug": "article-4714",
+   "title": "📱 تطبيق استثمار مزيف يسيطر على هاتفك بالكامل!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4713,
+   "slug": "article-4713",
+   "title": "🔑 توقيع مفقود يفتح أنظمة الشركات كمدير عام!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4712,
+   "slug": "article-4712",
+   "title": "🚪 ترويسة واحدة تتجاوز تسجيل الدخول في مواقع كاملة!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4711,
+   "slug": "article-4711",
+   "title": "🗄️ ثغرة بدرجة 10 من 10 في مكتبة قواعد بيانات قديمة!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4710,
+   "slug": "article-4710",
+   "title": "🛣️ أول ممر طريق بلا كربون في شمال غرب الصين!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4709,
+   "slug": "article-4709",
+   "title": "☀️ خلايا شمسية مكدسة تضيف 7400 كيلومتر لسيارتك سنوياً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4708,
+   "slug": "article-4708",
+   "title": "🚗 سيارتك المركونة تصبح بطارية بيتك لثلاثة أيام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4707,
+   "slug": "article-4707",
+   "title": "🏭 5.9 ملايين دولار لذكاء يدير المحجر كله!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r672-w672-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4706,
    "slug": "article-4706",
@@ -35,20 +135,20 @@
   {
    "id": 4703,
    "slug": "article-4703",
-   "title": "🧱 ثغرة سيسكو بدرجة 10 من 10 تُستغل منذ نوفمبر!",
+   "title": "🏦 5.3 ملايين دولار لمساعدة مالية داخل تطبيق بنكك!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4702,
    "slug": "article-4702",
-   "title": "🎮 تحديث نينتندو يجعلك تتابع ألعابك المفضلة!",
+   "title": "🏭 4.5 ملايين دولار لمصنع آلي يصنع أنابيب الطائرات والطاقة!",
    "date": "2026-12-17",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r671-w671-06.jpg",
    "fb_url": ""
   },
@@ -65,7 +165,7 @@
   {
    "id": 4700,
    "slug": "article-4700",
-   "title": "🚨 هجوم ذكاء يضرب نظام طوارئ وزارة العدل الأمريكية!",
+   "title": "🎬 3.35 ملايين دولار لتحويل السيناريو إلى فيلم كامل بالذكاء!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
