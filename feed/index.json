@@ -1,7 +1,107 @@
 {
- "count": 4666,
- "generated": "2026-12-17T12:50:51.305008Z",
+ "count": 4676,
+ "generated": "2026-12-17T13:20:32.155707Z",
  "articles": [
+  {
+   "id": 4676,
+   "slug": "article-4676",
+   "title": "💬 ثيمات رأس سنة جديدة تصل محادثات واتساب!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4675,
+   "slug": "article-4675",
+   "title": "🛰️ قمر أوروبي يمسح 99% من سطح الأرض كل يومين!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4674,
+   "slug": "article-4674",
+   "title": "☀️ مليارات الروبيات لبناء غيغاواطين من الشمس والرياح!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4673,
+   "slug": "article-4673",
+   "title": "🌬️ مزرعة رياح 450 ميغاواط داخل ثلاث غابات محمية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4672,
+   "slug": "article-4672",
+   "title": "☀️ 379 ميغاواط جديدة تكفي 178 ألف منزل أيرلندي!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4671,
+   "slug": "article-4671",
+   "title": "🌬️ 25 توربيناً بدل 68 تولد كهرباء أكثر بنسبة 50%!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4670,
+   "slug": "article-4670",
+   "title": "🤖 كلب روبوتي جديد من صانعة سيارات صينية!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4669,
+   "slug": "article-4669",
+   "title": "🩺 24 نوعاً من الأجهزة الطبية يعفى من مراجعة ما قبل البيع!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4668,
+   "slug": "article-4668",
+   "title": "🔋 خط بطاريات سيليكون جديد يطارد 12 مليون خلية للطائرات المسيرة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4667,
+   "slug": "article-4667",
+   "title": "☀️ 750 ميغاواط شمس ورياح تدخل شبكة مصر قبل نهاية العام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4666,
    "slug": "article-4666",
