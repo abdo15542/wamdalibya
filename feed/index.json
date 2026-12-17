@@ -1,7 +1,107 @@
 {
- "count": 4756,
- "generated": "2026-12-17T18:48:46.542891Z",
+ "count": 4766,
+ "generated": "2026-12-17T19:24:00.756652Z",
  "articles": [
+  {
+   "id": 4766,
+   "slug": "article-4766",
+   "title": "🕳️ أسماء ميتة تسرق وكلاء الذكاء في شركات عملاقة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4765,
+   "slug": "article-4765",
+   "title": "📲 وكلاء برمجة سحابيون يقادون من هاتف أندرويد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4764,
+   "slug": "article-4764",
+   "title": "☢️ إشعاع ألفا داخل الورم يطارد نقائل الدماغ!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4763,
+   "slug": "article-4763",
+   "title": "🚁 مسيرة تغسل واجهات الأبراج دون حبال!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4762,
+   "slug": "article-4762",
+   "title": "🧠 واجهة دماغ لم تعد تشترط كرسياً متحركاً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4761,
+   "slug": "article-4761",
+   "title": "🎮 24 فئة قتالية تغير لعبتك بتبديل سلاحك!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4760,
+   "slug": "article-4760",
+   "title": "🔴 توأم رقمي للمريخ يتكلم العربية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4759,
+   "slug": "article-4759",
+   "title": "✈️ سجل إلكتروني يلغي 1.8 مليون ورقة من طائرات الإمارات!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4758,
+   "slug": "article-4758",
+   "title": "🛒 مساعد ذكاء عربي يشتري ويدفع عنك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4757,
+   "slug": "article-4757",
+   "title": "🏦 «روبن هود» تطلب بنكاً لحفظ عملاتك الرقمية!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r677-w677-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4756,
    "slug": "article-4756",
@@ -95,7 +195,7 @@
   {
    "id": 4747,
    "slug": "article-4747",
-   "title": "🏭 6 ملايين دولار لمصنع تديره الآلات بنفسها!",
+   "title": "🛡️ وكالة تأمين عمرها 160 عاماً توفر 2,100 ساعة بالذكاء!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
