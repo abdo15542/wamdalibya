@@ -1,7 +1,107 @@
 {
- "count": 4606,
- "generated": "2026-12-17T08:27:16.256430Z",
+ "count": 4616,
+ "generated": "2026-12-17T09:24:57.029629Z",
  "articles": [
+  {
+   "id": 4616,
+   "slug": "article-4616",
+   "title": "🌙 ثلاثة أقمار وليدة حول عالم في سديم الجبار!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4615,
+   "slug": "article-4615",
+   "title": "🎮 السعودية تجمع «إلكترونيك آرتس» و«سافي» في عملاق ألعاب!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4614,
+   "slug": "article-4614",
+   "title": "🧀 40 غراماً من الجبن الصلب لا تؤذي قلبك!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4613,
+   "slug": "article-4613",
+   "title": "📦 4.5 مليون يورو لذكاء يخطط سلاسل الإمداد!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4612,
+   "slug": "article-4612",
+   "title": "🧫 82 مليون دولار لمصنع أنسجة بشرية يختبر الأدوية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4611,
+   "slug": "article-4611",
+   "title": "📞 «راشد» و«نورة» يردان على مكالمات اتصالات الإمارات!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4610,
+   "slug": "article-4610",
+   "title": "🏨 تسجيل فندقي في أبوظبي بأقل من دقيقتين!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4609,
+   "slug": "article-4609",
+   "title": "🌿 منصات كربون ذكية للسعودية وعُمان وقطر!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4608,
+   "slug": "article-4608",
+   "title": "🤖 روبوت لطيف بعشرين ألف دولار لا ينظف بعد!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4607,
+   "slug": "article-4607",
+   "title": "🐕 صانع سيارات صيني يكشف كلباً روبوتياً للمستهلكين!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4606,
    "slug": "article-4606",
@@ -55,7 +155,7 @@
   {
    "id": 4601,
    "slug": "article-4601",
-   "title": "🇮🇳 وكيل «ميتا» يصل الهند داخل «واتساب»!",
+   "title": "🦾 معيار واحد يجعل الوكيل يقود الروبوتات والمصانع!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -75,10 +175,10 @@
   {
    "id": 4599,
    "slug": "article-4599",
-   "title": "🏟️ 390 مليون دولار لبرمجيات تدير فرق الرياضة كلها!",
+   "title": "📚 6.2 مليون دولار لمنصة تنشر البحث ويراجعه الذكاء!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r661-w661-03.jpg",
    "fb_url": ""
   },
