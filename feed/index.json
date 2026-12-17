@@ -1,7 +1,107 @@
 {
- "count": 4656,
- "generated": "2026-12-17T12:00:30.645898Z",
+ "count": 4666,
+ "generated": "2026-12-17T12:50:51.305008Z",
  "articles": [
+  {
+   "id": 4666,
+   "slug": "article-4666",
+   "title": "🔋 بطارية عملاقة بجانب توربينات الرياح الهولندية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4665,
+   "slug": "article-4665",
+   "title": "📞 جزيرة نائية تسمع صوت الهاتف لأول مرة!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4664,
+   "slug": "article-4664",
+   "title": "🔬 كاشف صيني يعد 11.7 مليار فوتون في الثانية!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4663,
+   "slug": "article-4663",
+   "title": "💊 أول علاج هرموني جديد لسرطان الثدي منذ 20 عاماً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4662,
+   "slug": "article-4662",
+   "title": "🫀 قسطرة ذكية تعالج اضطراب القلب في 17 دقيقة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4661,
+   "slug": "article-4661",
+   "title": "🤖 روبوت عسكري هندي يصعد السلالم ويمسك الأدوات!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4660,
+   "slug": "article-4660",
+   "title": "⚡ شاحن سيارات بقدرة ميغاواط كامل يصل أستراليا!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4659,
+   "slug": "article-4659",
+   "title": "🔋 خمس مواد بطاريات جديدة تدخل الإنتاج في 2027!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4658,
+   "slug": "article-4658",
+   "title": "🌬️ 420 مليون يورو لرياح وشمس تكفي 300 ألف منزل!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4657,
+   "slug": "article-4657",
+   "title": "🎨 نموذج صور جديد يرسم بخلفية شفافة وبسعر زهيد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r667-w667-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4656,
    "slug": "article-4656",
@@ -45,10 +145,10 @@
   {
    "id": 4652,
    "slug": "article-4652",
-   "title": "📱 ساعتان يومياً حداً للمراهقين على فيسبوك وإنستغرام!",
+   "title": "🌬️ 11 مليون يورو لأبراج رياح خشبية بدل الفولاذ!",
    "date": "2026-12-17",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r666-w666-06.jpg",
    "fb_url": ""
   },
