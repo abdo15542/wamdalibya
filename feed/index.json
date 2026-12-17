@@ -1,14 +1,114 @@
 {
- "count": 4616,
- "generated": "2026-12-17T09:24:57.029629Z",
+ "count": 4626,
+ "generated": "2026-12-17T10:23:08.496860Z",
  "articles": [
+  {
+   "id": 4626,
+   "slug": "article-4626",
+   "title": "💸 42 مليون دولار لتسوية مدفوعات التجار في ثوانٍ!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4625,
+   "slug": "article-4625",
+   "title": "🗺️ أطلس صحة إنجلترا: 5249 مرضاً في 57 مليون سجل!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4624,
+   "slug": "article-4624",
+   "title": "💰 «بكرة» المصرية تجمع 7.4 ملايين وتتجه إلى نيجيريا!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4623,
+   "slug": "article-4623",
+   "title": "🛡️ «كلود ميثوس» يختبر دفاعات الشركات كمهاجم!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4622,
+   "slug": "article-4622",
+   "title": "🌍 شركتان إسبانيتان تبنيان «ذكاء الأرض» من الأقمار!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4621,
+   "slug": "article-4621",
+   "title": "🎨 وكيل «فيغما» صار يتذكر تفضيلاتك ويشاهد الفيديو!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4620,
+   "slug": "article-4620",
+   "title": "🐦 «بيرد» الكوري يحجز ويتسوق وينسق مع أصدقائك!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4619,
+   "slug": "article-4619",
+   "title": "📊 وكيل بيانات صيني مفتوح المصدر يراجع عمله بنفسه!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4618,
+   "slug": "article-4618",
+   "title": "🤖 88% من شركات السعودية والإمارات واجهت حادثة ذكاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4617,
+   "slug": "article-4617",
+   "title": "⚛️ حوسبة كمومية فرنسية تدخل سحابة «هيوماين» السعودية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r663-w663-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4616,
    "slug": "article-4616",
-   "title": "🌙 ثلاثة أقمار وليدة حول عالم في سديم الجبار!",
+   "title": "🔌 اسأل مساعدك الذكي عن شحنات شركتك مباشرة!",
    "date": "2026-12-17",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-10.jpg",
    "fb_url": ""
   },
@@ -45,10 +145,10 @@
   {
    "id": 4612,
    "slug": "article-4612",
-   "title": "🧫 82 مليون دولار لمصنع أنسجة بشرية يختبر الأدوية!",
+   "title": "🚀 بروتينات تنمو في الفضاء لتصميم أدوية أدق!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r662-w662-06.jpg",
    "fb_url": ""
   },
@@ -95,7 +195,7 @@
   {
    "id": 4607,
    "slug": "article-4607",
-   "title": "🐕 صانع سيارات صيني يكشف كلباً روبوتياً للمستهلكين!",
+   "title": "🏠 فيديو عقاري بالذكاء يراجعه محرر قبل وصوله إليك!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
