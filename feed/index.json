@@ -1,7 +1,107 @@
 {
- "count": 4566,
- "generated": "2026-12-17T05:30:33.561148Z",
+ "count": 4576,
+ "generated": "2026-12-17T06:05:41.427909Z",
  "articles": [
+  {
+   "id": 4576,
+   "slug": "article-4576",
+   "title": "🧠 أقطاب دماغ تطبع في 8 ساعات وتسجل 126 قناة!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4575,
+   "slug": "article-4575",
+   "title": "🧫 غضروف مخبري مجمد يصلح القصبة الهوائية وينمو مع الجسم!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4574,
+   "slug": "article-4574",
+   "title": "🗺️ 85 مليون دولار لخريطة تعرف كل كابل في مركز البيانات!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4573,
+   "slug": "article-4573",
+   "title": "🩹 غشاء رقيق يرفع إغلاق قرح القدم السكرية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4572,
+   "slug": "article-4572",
+   "title": "🧬 إصلاح الحمض النووي أفضل.. لكن العمر أقصر!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4571,
+   "slug": "article-4571",
+   "title": "⚡ مكتبة تقطيع النص أسرع 50 مرة دون تغيير النتيجة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4570,
+   "slug": "article-4570",
+   "title": "🤖 البوتات صارت ترسل 60% من طلبات صفحات الويب!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4569,
+   "slug": "article-4569",
+   "title": "🧾 قاضٍ ذكي يراجع 5 ملايين رمز من عمل الوكيل!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4568,
+   "slug": "article-4568",
+   "title": "🌕 ثلاث مركبات لبناء قاعدة دائمة على القمر!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4567,
+   "slug": "article-4567",
+   "title": "🤖 عقل واحد للروبوتات يجمع 1.5 مليار دولار!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r658-w658-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4566,
    "slug": "article-4566",
@@ -95,10 +195,10 @@
   {
    "id": 4557,
    "slug": "article-4557",
-   "title": "🏢 سكن عمال سعودي يجمع 61.4 مليون دولار!",
+   "title": "💊 اختبار يكشف دواء الملاريا المزيف دون فتح العلبة!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-01.jpg",
    "fb_url": ""
   },
