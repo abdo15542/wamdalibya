@@ -1,7 +1,107 @@
 {
- "count": 4546,
- "generated": "2026-12-17T04:38:12.720945Z",
+ "count": 4556,
+ "generated": "2026-12-17T05:02:30.939485Z",
  "articles": [
+  {
+   "id": 4556,
+   "slug": "article-4556",
+   "title": "🔋 ليزر يلصق بطارية السيارة ويفكها عند الإصلاح!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4555,
+   "slug": "article-4555",
+   "title": "🍟 الأطعمة فائقة المعالجة مرتبطة بثمانية مخاطر صحية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4554,
+   "slug": "article-4554",
+   "title": "⚖️ جراحة السمنة تتفوق على أدوية إنقاص الوزن في أكبر مقارنة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4553,
+   "slug": "article-4553",
+   "title": "🦠 خلايا السرطان تسرق حمض جيرانها لتنمو أسرع!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4552,
+   "slug": "article-4552",
+   "title": "🧠 عبء التصلب المتعدد يتصاعد منذ ثلاثين عاماً!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4551,
+   "slug": "article-4551",
+   "title": "✈️ روبوت بشري سيفحص طائرات سلاح الجو الأمريكي!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4550,
+   "slug": "article-4550",
+   "title": "🤖 عقد روبوتات بشرية بأكثر من 50 مليون يوان والتسليم هذا العام!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4549,
+   "slug": "article-4549",
+   "title": "🚗 سيارة كهربائية تسمعك دون كلمة تنبيه وترى داخل المقصورة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4548,
+   "slug": "article-4548",
+   "title": "🧱 ثغرة جدار حماية تزرع مديراً خفياً يبقى بعد التحديث!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4547,
+   "slug": "article-4547",
+   "title": "🛒 اختراق متجر كوري كشف بيانات 7.14 ملايين عضو!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r656-w656-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4546,
    "slug": "article-4546",
