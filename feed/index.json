@@ -1,7 +1,107 @@
 {
- "count": 4476,
- "generated": "2026-12-17T00:47:14.757573Z",
+ "count": 4486,
+ "generated": "2026-12-17T01:18:13.732812Z",
  "articles": [
+  {
+   "id": 4486,
+   "slug": "article-4486",
+   "title": "❄️ موصلية فائقة قرب صفر مئوية تحت ضغط ساحق!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4485,
+   "slug": "article-4485",
+   "title": "🦑 عائلة سموم خفية كاملة في الحبار والحبار البحري!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4484,
+   "slug": "article-4484",
+   "title": "👓 وكيلك الذكي صار يسكن نظارتك ويعمل في الخلفية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4483,
+   "slug": "article-4483",
+   "title": "🌞 729 مليون دولار أسترالي لشمس وبطارية تدوم 4.5 ساعة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4482,
+   "slug": "article-4482",
+   "title": "🪱 دودة حفرية حية تحفظ جينومها منذ 540 مليون عام!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4481,
+   "slug": "article-4481",
+   "title": "🛰️ 8 مليارات دولار و66 قمراً تنتقل إلى صانع صواريخ!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4480,
+   "slug": "article-4480",
+   "title": "🔋 بطارية بيت تبدأ بـ5 كيلوواط وتكبر إلى 90!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4479,
+   "slug": "article-4479",
+   "title": "🎆 ألعاب نارية مجرية قبل 11 مليار عام أشعلتها مجرة غازية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4478,
+   "slug": "article-4478",
+   "title": "📡 شبكة أقمار واحدة تصل هاتفك حيث تنقطع التغطية!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4477,
+   "slug": "article-4477",
+   "title": "☀️ 100 مليون دولار لوادي طاقة مصري يولد ليلاً ونهاراً!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r649-w649-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4476,
    "slug": "article-4476",
@@ -15,10 +115,10 @@
   {
    "id": 4475,
    "slug": "article-4475",
-   "title": "💸 42 مليون دولار لتسوية مدفوعات العالم في ثوانٍ!",
+   "title": "🛡️ 7.4 مليون دولار لنظام تشغيل مدفوعات التأمين عالمياً!",
    "date": "2026-12-17",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-09.jpg",
    "fb_url": ""
   },
@@ -35,20 +135,20 @@
   {
    "id": 4473,
    "slug": "article-4473",
-   "title": "📱 ألمانيا تحذر اللوحيات المصابة عبر البرمجية الخبيثة نفسها!",
+   "title": "🏦 12 مليون يورو لحساب شركات يفتح في يوم واحد!",
    "date": "2026-12-17",
-   "category": "computing",
-   "category_name": "الحوسبة والبرمجة",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
    "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4472,
    "slug": "article-4472",
-   "title": "🛰️ 11.5 مليون دولار لملاحة أقمار أقرب إلى الأرض وأقوى إشارة!",
+   "title": "🔌 600 ألف يورو للوحة إلكترونية تصنع في 24 ساعة!",
    "date": "2026-12-17",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-06.jpg",
    "fb_url": ""
   },
@@ -75,17 +175,17 @@
   {
    "id": 4469,
    "slug": "article-4469",
-   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "title": "🧬 5.4 مليون دولار لاختبار يتنبأ باستجابة سرطان البنكرياس للعلاج!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-03.jpg",
    "fb_url": ""
   },
   {
    "id": 4468,
    "slug": "article-4468",
-   "title": "🧭 6.5 مليون دولار لوكلاء يتعلمون كيف تعمل شركتك فعلاً!",
+   "title": "🔐 2.6 مليون دولار لذكاء يعمل داخل شركتك ولا يغادرها!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -95,10 +195,10 @@
   {
    "id": 4467,
    "slug": "article-4467",
-   "title": "🗺️ أكثر من 85 مليون دولار لخريطة واحدة لكل شبكات الشركة!",
+   "title": "🫀 أكثر من 7 ملايين فرنك لحفظ كبد المتبرع حياً خارج الجسم!",
    "date": "2026-12-17",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-01.jpg",
    "fb_url": ""
   },
