@@ -1,7 +1,107 @@
 {
- "count": 4676,
- "generated": "2026-12-17T13:20:32.155707Z",
+ "count": 4686,
+ "generated": "2026-12-17T13:56:20.912523Z",
  "articles": [
+  {
+   "id": 4686,
+   "slug": "article-4686",
+   "title": "🚨 هجوم سيبراني يشل مدينة أمريكية ويعيد الشرطة للورق!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4685,
+   "slug": "article-4685",
+   "title": "⛽ تقنية سيارات مدنية تخفض وقود الجيوش في الميدان!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4684,
+   "slug": "article-4684",
+   "title": "🤖 6 ملايين دولار لوكلاء ذكاء لهم حاسوب وميزانية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4683,
+   "slug": "article-4683",
+   "title": "💾 تصميم رقاقة مخصصة في 4 أسابيع بدل 8 أشهر!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4682,
+   "slug": "article-4682",
+   "title": "🎧 1.5 مليون يورو لذكاء يختار مكان إعلانك الصوتي!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4681,
+   "slug": "article-4681",
+   "title": "🛡️ 10 ملايين دولار لذكاء يدير عمليات شركات التأمين!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4680,
+   "slug": "article-4680",
+   "title": "🩺 8.5 ملايين يورو لرقاقة تقرأ إشارات القلب والدماغ!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4679,
+   "slug": "article-4679",
+   "title": "📣 160 ألف يورو لمنصة اتصالات يراجع الإنسان محتواها!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4678,
+   "slug": "article-4678",
+   "title": "🤖 15 مليون دولار لمهندس ذكاء يدير المشروع كاملاً!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4677,
+   "slug": "article-4677",
+   "title": "🏢 4.9 مليارات درهم لمركزي بيانات ذكاء في الإمارات!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r669-w669-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4676,
    "slug": "article-4676",
@@ -65,10 +165,10 @@
   {
    "id": 4670,
    "slug": "article-4670",
-   "title": "🤖 كلب روبوتي جديد من صانعة سيارات صينية!",
+   "title": "🔋 1.68 مليون يورو لحماية بطاريتك واستخراج طاقة أكثر منها!",
    "date": "2026-12-17",
-   "category": "companies",
-   "category_name": "الشركات والأعمال",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r668-w668-04.jpg",
    "fb_url": ""
   },
