@@ -1,21 +1,121 @@
 {
- "count": 4466,
- "generated": "2026-12-16T23:59:25.237778Z",
+ "count": 4476,
+ "generated": "2026-12-17T00:47:14.757573Z",
  "articles": [
+  {
+   "id": 4476,
+   "slug": "article-4476",
+   "title": "🔓 مليون توقيع أوروبي لمطالبة بفتح هواتفك فعلياً!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4475,
+   "slug": "article-4475",
+   "title": "💸 42 مليون دولار لتسوية مدفوعات العالم في ثوانٍ!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4474,
+   "slug": "article-4474",
+   "title": "💿 16 مليون دولار لأرشيف ضوئي يعيش أكثر من قرن!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4473,
+   "slug": "article-4473",
+   "title": "📱 ألمانيا تحذر اللوحيات المصابة عبر البرمجية الخبيثة نفسها!",
+   "date": "2026-12-17",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4472,
+   "slug": "article-4472",
+   "title": "🛰️ 11.5 مليون دولار لملاحة أقمار أقرب إلى الأرض وأقوى إشارة!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4471,
+   "slug": "article-4471",
+   "title": "⛏️ 13.25 مليون دولار لغرافيت البطاريات من فحم أمريكي!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4470,
+   "slug": "article-4470",
+   "title": "🏟️ 390 مليون دولار لبيانات رياضية تجمع كل لاعب في هوية واحدة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4469,
+   "slug": "article-4469",
+   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4468,
+   "slug": "article-4468",
+   "title": "🧭 6.5 مليون دولار لوكلاء يتعلمون كيف تعمل شركتك فعلاً!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4467,
+   "slug": "article-4467",
+   "title": "🗺️ أكثر من 85 مليون دولار لخريطة واحدة لكل شبكات الشركة!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r648-w648-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4466,
    "slug": "article-4466",
-   "title": "🛡️ 25 مليون دولار لتأمين سيبراني يقرأه الذكاء!",
+   "title": "🚚 20 مليون دولار لسوق شحن بلا وسطاء!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-10.jpg",
    "fb_url": ""
   },
   {
    "id": 4465,
    "slug": "article-4465",
-   "title": "🏭 31 مليون يورو لمراكز بيانات تسكن بجوار الكهرباء!",
+   "title": "✈️ 1.5 مليون يورو لذكاء يرتب رحلات وكالات السفر!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -55,7 +155,7 @@
   {
    "id": 4461,
    "slug": "article-4461",
-   "title": "🕸️ 85 مليون دولار لخريطة واحدة تدير شبكتك كلها!",
+   "title": "🎓 9.1 مليون يورو لتعليم الشباب إدارة أموالهم!",
    "date": "2026-12-17",
    "category": "apps",
    "category_name": "التطبيقات والمنصات",
@@ -85,17 +185,17 @@
   {
    "id": 4458,
    "slug": "article-4458",
-   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "title": "♻️ 9 ملايين يورو لطلاء يجعل البلاستيك قابلاً للتدوير!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r647-w647-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4457,
    "slug": "article-4457",
-   "title": "🆓 ذكاء برمجة مجاني تدفع فاتورته الإعلانات!",
+   "title": "🧭 16 مليون دولار لملاحة بالكاميرا بلا أقمار صناعية!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
