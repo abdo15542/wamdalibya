@@ -1,7 +1,107 @@
 {
- "count": 4486,
- "generated": "2026-12-17T01:18:13.732812Z",
+ "count": 4496,
+ "generated": "2026-12-17T01:53:13.950854Z",
  "articles": [
+  {
+   "id": 4496,
+   "slug": "article-4496",
+   "title": "🌍 لمعة محيطات الأرض ترشدنا إلى كواكب فيها بحار!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4495,
+   "slug": "article-4495",
+   "title": "🧠 سر شيخوخة الدماغ يختبئ في صناعة البروتين لا رسائله!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4494,
+   "slug": "article-4494",
+   "title": "🌊 مدخنة خفية في الأطلسي ترفع ماء القاع 2000 متر!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4493,
+   "slug": "article-4493",
+   "title": "🔋 لكل بطارية سيارة كهربائية رقم هوية ورمز تتبع!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4492,
+   "slug": "article-4492",
+   "title": "🛒 اختراق متاجر بريطانية كشف بيانات الزبائن وبطاقاتهم!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4491,
+   "slug": "article-4491",
+   "title": "🐆 روبوت بأرجل وعجلات يحمل 70 كيلوغراماً ويصعد الدرج!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4490,
+   "slug": "article-4490",
+   "title": "📧 ذكاء يسكن بريدك ويرتب رسائلك ويصيغ ردودك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4489,
+   "slug": "article-4489",
+   "title": "🤖 الروبوتات صارت أكثر من البشر على الإنترنت!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4488,
+   "slug": "article-4488",
+   "title": "🎬 فيديو من جملة واحدة يصل إلى 30 ثانية بصوته!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4487,
+   "slug": "article-4487",
+   "title": "🐙 ذكاء بحثي مفتوح يعمل كفريق من الوكلاء المتعاونين!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r650-w650-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4486,
    "slug": "article-4486",
