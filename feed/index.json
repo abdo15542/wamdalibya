@@ -1,7 +1,107 @@
 {
- "count": 4556,
- "generated": "2026-12-17T05:02:30.939485Z",
+ "count": 4566,
+ "generated": "2026-12-17T05:30:33.561148Z",
  "articles": [
+  {
+   "id": 4566,
+   "slug": "article-4566",
+   "title": "🚀 صاروخ هايست يكمل رحلته العاشرة لاختبار فرط الصوت!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4565,
+   "slug": "article-4565",
+   "title": "📈 نماذج بايت دانس تتجاوز 50 مليار يوان و400 تريليون رمز يومياً!",
+   "date": "2026-12-17",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4564,
+   "slug": "article-4564",
+   "title": "🎙️ تتكلم مع كلود كود فيرد عليك أثناء البرمجة!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4563,
+   "slug": "article-4563",
+   "title": "📧 وكيل ذكاء يرسل البريد نيابة عنك دون دخول صندوقك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4562,
+   "slug": "article-4562",
+   "title": "🛡️ أنثروبيك توقف عملها مع مورد بيانات بعد اختراق!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4561,
+   "slug": "article-4561",
+   "title": "💰 أنثروبيك تتفاوض على 17 مليار دولار لرقائق إنفيديا!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4560,
+   "slug": "article-4560",
+   "title": "🤝 أمازون ومايكروسوفت تنضمان إلى اتفاق سلامة الذكاء الفائق!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4559,
+   "slug": "article-4559",
+   "title": "⚖️ محيط الخصر مرتبط بسرطان المعدة بنوعيه!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4558,
+   "slug": "article-4558",
+   "title": "🦠 كيف عادت الحصبة إلى أمريكا بعد القضاء عليها؟",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4557,
+   "slug": "article-4557",
+   "title": "🏢 سكن عمال سعودي يجمع 61.4 مليون دولار!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r657-w657-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4556,
    "slug": "article-4556",
