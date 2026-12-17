@@ -1,7 +1,107 @@
 {
- "count": 4826,
- "generated": "2026-12-17T22:51:14.002856Z",
+ "count": 4836,
+ "generated": "2026-12-17T23:22:44.715018Z",
  "articles": [
+  {
+   "id": 4836,
+   "slug": "article-4836",
+   "title": "🐟 غدة في رأسك بدأت زوجاً في سقف الفم!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4835,
+   "slug": "article-4835",
+   "title": "♻️ بلاستيك من هواء الأرض يتصلب عند الصدمة!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4834,
+   "slug": "article-4834",
+   "title": "🎲 عائلة محققين مديونة والنرد يقرر مصيرها!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4833,
+   "slug": "article-4833",
+   "title": "🛡️ 15 ثغرة في بي إتش بي منها 5 حرجة.. حدّث الآن!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4832,
+   "slug": "article-4832",
+   "title": "👻 برمجية خبيثة بـ133 ثغرة تسيطر على هاتفك!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4831,
+   "slug": "article-4831",
+   "title": "🧬 دودة صغيرة تحذف 61% من حمضها النووي!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4830,
+   "slug": "article-4830",
+   "title": "💸 42 مليون دولار لتسوية مدفوعات في ثوانٍ!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4829,
+   "slug": "article-4829",
+   "title": "📧 كلود داخل أوتلوك رسمياً لكل الخطط المدفوعة!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4828,
+   "slug": "article-4828",
+   "title": "💻 ريبلت تشتري كلاين وتبقيه مفتوح المصدر!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4827,
+   "slug": "article-4827",
+   "title": "🎬 فيديو بالذكاء بدقة 4K وصوت متزامن و50 مرجعاً!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4826,
    "slug": "article-4826",
