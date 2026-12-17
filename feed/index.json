@@ -1,7 +1,107 @@
 {
- "count": 4726,
- "generated": "2026-12-17T16:47:43.901255Z",
+ "count": 4736,
+ "generated": "2026-12-17T17:21:32.906663Z",
  "articles": [
+  {
+   "id": 4736,
+   "slug": "article-4736",
+   "title": "🛵 دراجة توصيل تبدل بطاريتها في محطة آلية!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4735,
+   "slug": "article-4735",
+   "title": "🩻 ذكاء يختصر فحصك الطبي 75% دون جهاز جديد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4734,
+   "slug": "article-4734",
+   "title": "🌞 شمس إندونيسيا تكفي 120 ألف منزل!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4733,
+   "slug": "article-4733",
+   "title": "💰 100 مليون دولار لتمويل كهرباء عصر الذكاء!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4732,
+   "slug": "article-4732",
+   "title": "☀️ 692 مليون دولار لشمس تكساس وبطارية ميشيغان!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4731,
+   "slug": "article-4731",
+   "title": "🎬 فيديو 30 ثانية بصوته من جملة واحدة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4730,
+   "slug": "article-4730",
+   "title": "🔬 عين ذكية ثانية تراجع عينة البروستات!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4729,
+   "slug": "article-4729",
+   "title": "🎙️ ذكاء يسمعك ويتكلم معك في اللحظة نفسها!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4728,
+   "slug": "article-4728",
+   "title": "🧱 ثغرة بدرجة 10 من 10 في جدار حمايتك!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4727,
+   "slug": "article-4727",
+   "title": "🧒 مليار دولار لأن الذكاء فُتح للأطفال دون إذن!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4726,
    "slug": "article-4726",
@@ -15,10 +115,10 @@
   {
    "id": 4725,
    "slug": "article-4725",
-   "title": "🌬️ بطارية بجانب توربينات الرياح تخزن فائضها!",
+   "title": "📈 وكيل ذكاء يشرح حركة السوق وينفذ صفقتك!",
    "date": "2026-12-17",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r673-w673-09.jpg",
    "fb_url": ""
   },
