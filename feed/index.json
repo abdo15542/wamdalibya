@@ -1,7 +1,107 @@
 {
- "count": 4766,
- "generated": "2026-12-17T19:24:00.756652Z",
+ "count": 4776,
+ "generated": "2026-12-17T19:56:17.315549Z",
  "articles": [
+  {
+   "id": 4776,
+   "slug": "article-4776",
+   "title": "🚨 101 هجوم في أسبوعين ووكلاء ذكاء في الميدان!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4775,
+   "slug": "article-4775",
+   "title": "⚡ وكيل برمجة يطرد المتصفح الثقيل ويطير!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4774,
+   "slug": "article-4774",
+   "title": "🎮 بطل أزرق يعود بعد ثماني سنوات بتاريخ محدد!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4773,
+   "slug": "article-4773",
+   "title": "🔬 600 مليون دولار لرقائق ذاكرة أبرد وأقوى!",
+   "date": "2026-12-17",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4772,
+   "slug": "article-4772",
+   "title": "💡 5 ملايين دولار سراً لرقائق تنقل البيانات بالضوء!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4771,
+   "slug": "article-4771",
+   "title": "🚢 وكلاء ذكاء يديرون شحنات الإمارات ووثائقها العربية!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4770,
+   "slug": "article-4770",
+   "title": "🔐 شركة خصوصية تهرب من بلدها بسبب قانون!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4769,
+   "slug": "article-4769",
+   "title": "🫁 285 مليون دولار لعلاج يهاجم التهاب الرئة من بابين!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4768,
+   "slug": "article-4768",
+   "title": "💊 157 مليون دولار لذكاء يصمم أدوية جديدة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4767,
+   "slug": "article-4767",
+   "title": "🎓 35 مليون دولار لذكاء يدير مدرستك كلها!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r678-w678-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4766,
    "slug": "article-4766",
