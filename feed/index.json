@@ -1,7 +1,107 @@
 {
- "count": 4736,
- "generated": "2026-12-17T17:21:32.906663Z",
+ "count": 4746,
+ "generated": "2026-12-17T18:04:57.642254Z",
  "articles": [
+  {
+   "id": 4746,
+   "slug": "article-4746",
+   "title": "♻️ 25 مليون يورو لتدوير الألواح الشمسية بنسبة 99%!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4745,
+   "slug": "article-4745",
+   "title": "💸 42 مليون دولار لتسوية مدفوعاتك في ثوانٍ!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4744,
+   "slug": "article-4744",
+   "title": "🤖 84.4 مليون دولار لروبوتات تنظيف تتعلم البشرية!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4743,
+   "slug": "article-4743",
+   "title": "💻 أكبر استحواذ لها: وكيل برمجة بـ15 مليون تنزيل!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4742,
+   "slug": "article-4742",
+   "title": "📈 تطبيق الأسهم الرسمي وصل إلى آيفون عالمياً!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4741,
+   "slug": "article-4741",
+   "title": "🚀 إطلاق سري ثانٍ لقوة الفضاء في 4 أيام!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4740,
+   "slug": "article-4740",
+   "title": "🐧 ثغرة لينكس تمنحك الجذر في أقل من ثانية!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4739,
+   "slug": "article-4739",
+   "title": "📧 ثغرة بريدك تمنح المهاجم صلاحيات الجذر!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4738,
+   "slug": "article-4738",
+   "title": "🐉 نموذج مفتوح يعمل كفريق بحث كامل!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4737,
+   "slug": "article-4737",
+   "title": "🛡️ ذكاء وجد 100 ثغرة مجهولة في 48 ساعة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r675-w675-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4736,
    "slug": "article-4736",
@@ -55,10 +155,10 @@
   {
    "id": 4731,
    "slug": "article-4731",
-   "title": "🎬 فيديو 30 ثانية بصوته من جملة واحدة!",
+   "title": "🎧 رقاقة تشغّل الذكاء في سماعتك بعُشر الطاقة!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-05.jpg",
    "fb_url": ""
   },
@@ -75,7 +175,7 @@
   {
    "id": 4729,
    "slug": "article-4729",
-   "title": "🎙️ ذكاء يسمعك ويتكلم معك في اللحظة نفسها!",
+   "title": "📦 4.5 ملايين يورو لذكاء يخطط مخزون شركتك!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -85,17 +185,17 @@
   {
    "id": 4728,
    "slug": "article-4728",
-   "title": "🧱 ثغرة بدرجة 10 من 10 في جدار حمايتك!",
+   "title": "🥗 15 مليون دولار لعيادة سمنة أطفال عبر الهاتف!",
    "date": "2026-12-17",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r674-w674-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4727,
    "slug": "article-4727",
-   "title": "🧒 مليار دولار لأن الذكاء فُتح للأطفال دون إذن!",
+   "title": "📞 70 مليون دولار لذكاء يتصل بالمرضى بين الزيارات!",
    "date": "2026-12-17",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
