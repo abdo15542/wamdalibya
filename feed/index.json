@@ -1,7 +1,107 @@
 {
- "count": 4786,
- "generated": "2026-12-17T20:36:26.921705Z",
+ "count": 4796,
+ "generated": "2026-12-17T21:04:41.508637Z",
  "articles": [
+  {
+   "id": 4796,
+   "slug": "article-4796",
+   "title": "🚗 5 ملايين دولار لذكاء يجهز صيانة سيارتك قبل وصولك!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4795,
+   "slug": "article-4795",
+   "title": "🗄️ 3 ملايين يورو لتوأم رقمي يدير مركز بياناتك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4794,
+   "slug": "article-4794",
+   "title": "🦕 لعبة ألغاز تُلعب بالصوت وحده أو بالألوان!",
+   "date": "2026-12-17",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4793,
+   "slug": "article-4793",
+   "title": "🃏 لعبة بطاقات ودهاليز تصل هاتفك بـ800 بطاقة!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4792,
+   "slug": "article-4792",
+   "title": "🧩 رقائق صغيرة تتجمع لتصنع عقل الذكاء!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4791,
+   "slug": "article-4791",
+   "title": "🏗️ مليونَا يورو لوكلاء ذكاء يراقبون موقع البناء!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4790,
+   "slug": "article-4790",
+   "title": "👻 تطبيق استثمار مزيف يسيطر على هاتفك بـ133 ثغرة!",
+   "date": "2026-12-17",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4789,
+   "slug": "article-4789",
+   "title": "🔐 استحواذ يطارد وكلاء الذكاء الخفيين في شركتك!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4788,
+   "slug": "article-4788",
+   "title": "♻️ روبوتات تفرز نفايات المصانع وتتعلم بالتقليد!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4787,
+   "slug": "article-4787",
+   "title": "🎬 شركة فيديو ذكاء تقترب من 15 مليار دولار!",
+   "date": "2026-12-17",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r680-w680-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4786,
    "slug": "article-4786",
@@ -45,10 +145,10 @@
   {
    "id": 4782,
    "slug": "article-4782",
-   "title": "🐦 وكيل ذكاء يحجز ويتسوق ويدير يومك!",
+   "title": "🩹 ضمادة فضية تحمي جرحك 14 يوماً!",
    "date": "2026-12-17",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-06.jpg",
    "fb_url": ""
   },
@@ -95,10 +195,10 @@
   {
    "id": 4777,
    "slug": "article-4777",
-   "title": "💰 7.4 ملايين دولار لتطبيق ادخار مصري متوافق مع الشريعة!",
+   "title": "🦠 مضاد حيوي جديد يقتل بكتيريا السل وحدها!",
    "date": "2026-12-17",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r679-w679-01.jpg",
    "fb_url": ""
   },
