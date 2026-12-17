@@ -1,7 +1,107 @@
 {
- "count": 4536,
- "generated": "2026-12-17T04:15:49.973295Z",
+ "count": 4546,
+ "generated": "2026-12-17T04:38:12.720945Z",
  "articles": [
+  {
+   "id": 4546,
+   "slug": "article-4546",
+   "title": "🥗 لاصقة ذكية تتذوق طعامك وتكشف فساده!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4545,
+   "slug": "article-4545",
+   "title": "💊 دواء إنفلونزا شائع قد يضر مرضى العناية المركزة!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4544,
+   "slug": "article-4544",
+   "title": "🧴 جل جيني يشفي جروح جلد وراثية نادرة!",
+   "date": "2026-12-17",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4543,
+   "slug": "article-4543",
+   "title": "🤖 روبوتا حديقة وخدمة يظهران في لاس فيغاس!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4542,
+   "slug": "article-4542",
+   "title": "🏓 روبوت يلعب تنس الطاولة بكاميراته فقط!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4541,
+   "slug": "article-4541",
+   "title": "🚗 رئيس شركة يابانية يتنحى بعد تسرب 1.46 مليون رخصة!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4540,
+   "slug": "article-4540",
+   "title": "🪐 كوكب ميت قد يبدو حياً في عين التلسكوب!",
+   "date": "2026-12-17",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4539,
+   "slug": "article-4539",
+   "title": "🔭 تلسكوب أشعة سينية تقاعد بعد ست سنوات إضافية!",
+   "date": "2026-12-17",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4538,
+   "slug": "article-4538",
+   "title": "⚽ بيانات مشجعي ليفربول تسربت من شركة التقييمات!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4537,
+   "slug": "article-4537",
+   "title": "⌚ اختراق متجر ساعات فاخرة كشف طلبات منذ عام 2017!",
+   "date": "2026-12-17",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r655-w655-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4536,
    "slug": "article-4536",
