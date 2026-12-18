@@ -1,7 +1,107 @@
 {
- "count": 4886,
- "generated": "2026-12-18T03:02:49.359773Z",
+ "count": 4896,
+ "generated": "2026-12-18T03:35:29.533345Z",
  "articles": [
+  {
+   "id": 4896,
+   "slug": "article-4896",
+   "title": "🎞️ 4.6 ملايين دولار لاستوديو فيديو بطبقات قابلة للتحرير!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4895,
+   "slug": "article-4895",
+   "title": "🧫 82 مليون دولار لأنسجة بشرية تختبر أدوية الذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4894,
+   "slug": "article-4894",
+   "title": "🛣️ 14.3 مليون يورو لطرق وسكك وبنية طاقة!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4893,
+   "slug": "article-4893",
+   "title": "✅ 9.5 ملايين دولار لاختبار كود الوكلاء قبل الدمج!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4892,
+   "slug": "article-4892",
+   "title": "🎬 3.35 ملايين دولار لتحويل السيناريو إلى فيلم!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4891,
+   "slug": "article-4891",
+   "title": "🛡️ ثغرة 9.8 تتجاوز تسجيل دخول بوابة الوصول!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4890,
+   "slug": "article-4890",
+   "title": "🎹 12 مليون دولار لأيدي روبوت تتعلم من الفيديو!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4889,
+   "slug": "article-4889",
+   "title": "🧩 65 مليون دولار لألعاب تعليمية بلا شاشات!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4888,
+   "slug": "article-4888",
+   "title": "🤖 60 مليون دولار لوكلاء ذكاء يعملون كفريق واحد!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4887,
+   "slug": "article-4887",
+   "title": "🔋 1.68 مليون يورو لبطارية آمنة تعطي طاقة أكثر!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4886,
    "slug": "article-4886",
@@ -45,10 +145,10 @@
   {
    "id": 4882,
    "slug": "article-4882",
-   "title": "🧭 24 مليون دولار لملاحة تعرف مكانها دون أقمار!",
+   "title": "💿 16 مليون دولار لأقراص ضوئية تحفظ بيانات الذكاء 100 عام!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r689-w689-06.jpg",
    "fb_url": ""
   },
