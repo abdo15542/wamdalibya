@@ -1,7 +1,107 @@
 {
- "count": 4986,
- "generated": "2026-12-18T10:26:48.751588Z",
+ "count": 4996,
+ "generated": "2026-12-18T11:16:15.615360Z",
  "articles": [
+  {
+   "id": 4996,
+   "slug": "article-4996",
+   "title": "📈 تطبيق غوغل فاينانس يصل آيفون بذكاء استثماري!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4995,
+   "slug": "article-4995",
+   "title": "⌚ تشات جي بي تي يصل ساعتك ويكلم وكيلك!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4994,
+   "slug": "article-4994",
+   "title": "🧫 81.5 مليون دولار لمصنع أنسجة يختبر الأدوية!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4993,
+   "slug": "article-4993",
+   "title": "🚀 10 ملايين دولار لمركبة تجارية إلى المريخ 2028!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4992,
+   "slug": "article-4992",
+   "title": "🛡️ 7 ملايين دولار لدفاع سيبراني أوروبي بالذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4991,
+   "slug": "article-4991",
+   "title": "💡 ذاكرة تقرأ وتكتب بالضوء أسرع ألف مرة!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4990,
+   "slug": "article-4990",
+   "title": "💧 مياه الصرف تصنع طاقة أكثر مما تستهلك!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4989,
+   "slug": "article-4989",
+   "title": "🧾 25.6 مليون يورو لذكاء يدير حسابات شركتك!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4988,
+   "slug": "article-4988",
+   "title": "⚛️ 38 مليون يورو لمسرعات كمومية في مراكز البيانات!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4987,
+   "slug": "article-4987",
+   "title": "🩺 17 مليون دولار لعلاج السكري والسمنة بالذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r700-w700-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4986,
    "slug": "article-4986",
@@ -15,17 +115,17 @@
   {
    "id": 4985,
    "slug": "article-4985",
-   "title": "🛡️ ثغرة 10 من 10 في جدار سيسكو تُستغل الآن!",
+   "title": "🎓 10 ملايين يورو لمدرب ذكاء يعلم العمال مهنهم!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-09.jpg",
    "fb_url": ""
   },
   {
    "id": 4984,
    "slug": "article-4984",
-   "title": "📱 فيفو إس 70 ببطارية 8000 اليوم في الصين!",
+   "title": "📱 لوحي ريدمي جديد ببطارية 10000 وسعر منخفض!",
    "date": "2026-12-18",
    "category": "phones",
    "category_name": "الهواتف والأجهزة",
@@ -35,7 +135,7 @@
   {
    "id": 4983,
    "slug": "article-4983",
-   "title": "🎮 ريفنزواتش تصل سويتش 2 وترقيتها مجانية!",
+   "title": "☀️ 25 مليون يورو لاستخراج الفضة من ألواح شمسية قديمة!",
    "date": "2026-12-18",
    "category": "tech-news",
    "category_name": "أخبار تقنية",
@@ -85,10 +185,10 @@
   {
    "id": 4978,
    "slug": "article-4978",
-   "title": "🌧️ تأمين يدفع للمزارع تلقائياً حين يشتد المطر!",
+   "title": "⚡ 75 مليون يورو لسوق رقمية تبيع الكهرباء والغاز!",
    "date": "2026-12-18",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-02.jpg",
    "fb_url": ""
   },
