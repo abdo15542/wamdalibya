@@ -1,7 +1,107 @@
 {
- "count": 4836,
- "generated": "2026-12-17T23:22:44.715018Z",
+ "count": 4846,
+ "generated": "2026-12-18T00:13:13.886059Z",
  "articles": [
+  {
+   "id": 4846,
+   "slug": "article-4846",
+   "title": "🎙️ دبلجة تحرك الشفاه مع الصوت الجديد!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4845,
+   "slug": "article-4845",
+   "title": "🔧 مصنع آلي لأنابيب الوقود والتبريد الحرجة!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4844,
+   "slug": "article-4844",
+   "title": "🛡️ 55 مليون دولار لمنع تجاوز سياسات الذكاء في الشركات!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4843,
+   "slug": "article-4843",
+   "title": "💊 157 مليون دولار لاكتشاف الأدوية بالذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4842,
+   "slug": "article-4842",
+   "title": "🔒 200 مليون دولار لمختبر يختبر النماذج قبل إطلاقها!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4841,
+   "slug": "article-4841",
+   "title": "💻 «كوجنيشن» تشتري «زيليك» ووكيلها الصائد للثغرات!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4840,
+   "slug": "article-4840",
+   "title": "🤖 معيار واحد يربط الوكلاء بالروبوتات والحساسات!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4839,
+   "slug": "article-4839",
+   "title": "🧬 270 فرضية بيولوجية و100 مليون دولار لاختبارها!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4838,
+   "slug": "article-4838",
+   "title": "🛡️ نموذج «تيتانيوم» السيبراني للمدافعين الموثوقين فقط!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4837,
+   "slug": "article-4837",
+   "title": "🎓 مليار دولار وبحث بلا ذكاء للمدارس!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4836,
    "slug": "article-4836",
@@ -35,20 +135,20 @@
   {
    "id": 4833,
    "slug": "article-4833",
-   "title": "🛡️ 15 ثغرة في بي إتش بي منها 5 حرجة.. حدّث الآن!",
+   "title": "🧠 خريطة أسلاك دماغ الفأر: 25 ألف خلية مرسومة!",
    "date": "2026-12-18",
-   "category": "computing",
-   "category_name": "الحوسبة والبرمجة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4832,
    "slug": "article-4832",
-   "title": "👻 برمجية خبيثة بـ133 ثغرة تسيطر على هاتفك!",
+   "title": "🌊 لمعة محيطات الأرض تُرى من 16 مليون كيلومتر!",
    "date": "2026-12-18",
-   "category": "computing",
-   "category_name": "الحوسبة والبرمجة",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-06.jpg",
    "fb_url": ""
   },
@@ -65,37 +165,37 @@
   {
    "id": 4830,
    "slug": "article-4830",
-   "title": "💸 42 مليون دولار لتسوية مدفوعات في ثوانٍ!",
+   "title": "✈️ طائرة «إكس-59» تكمل رحلتها الخمسين بهدوء!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4829,
    "slug": "article-4829",
-   "title": "📧 كلود داخل أوتلوك رسمياً لكل الخطط المدفوعة!",
+   "title": "🛰️ قمر «تيرا» يودع الأرض بعد 27 عاماً!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-03.jpg",
    "fb_url": ""
   },
   {
    "id": 4828,
    "slug": "article-4828",
-   "title": "💻 ريبلت تشتري كلاين وتبقيه مفتوح المصدر!",
+   "title": "🛢️ لعبة «توكسيك كروسيدرز» تصل 1 أبريل 2027!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r684-w684-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4827,
    "slug": "article-4827",
-   "title": "🎬 فيديو بالذكاء بدقة 4K وصوت متزامن و50 مرجعاً!",
+   "title": "🔬 ذكاء يتنبأ بمسار السرطان من عينة نسيج عادية!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
