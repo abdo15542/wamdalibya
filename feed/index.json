@@ -1,7 +1,107 @@
 {
- "count": 4926,
- "generated": "2026-12-18T05:38:40.281631Z",
+ "count": 4936,
+ "generated": "2026-12-18T06:08:42.420715Z",
  "articles": [
+  {
+   "id": 4936,
+   "slug": "article-4936",
+   "title": "🐝 180 مليون دولار لفرق وكلاء ذكاء تعمل معاً بأمان!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4935,
+   "slug": "article-4935",
+   "title": "⚡ 14 مليون دولار لمحطة طاقة افتراضية بلا محطة!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4934,
+   "slug": "article-4934",
+   "title": "❄️ 34 مليون دولار لحاسوب كمومي أصغر داخل ثلاجته!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4933,
+   "slug": "article-4933",
+   "title": "🌐 أكثر من 85 مليون دولار لخريطة واحدة لشبكات مراكز البيانات!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4932,
+   "slug": "article-4932",
+   "title": "🆓 13.3 مليون دولار لوكيل برمجة مجاني تدفع الإعلانات ثمنه!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4931,
+   "slug": "article-4931",
+   "title": "🖥️ 22 مليون دولار لعلبة صغيرة تجعل الذكاء يستخدم حاسوبك!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4930,
+   "slug": "article-4930",
+   "title": "🏗️ 32 مليون دولار لقياس ما بُني فعلاً في مواقع الطاقة!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4929,
+   "slug": "article-4929",
+   "title": "🛡️ ثغرة جدار حماية زرعت حسابات مدير تبقى بعد التصحيح!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4928,
+   "slug": "article-4928",
+   "title": "💬 طلب صداقة لم يُقبل اخترق تطبيق محادثة على أندرويد!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4927,
+   "slug": "article-4927",
+   "title": "🐘 خمس ثغرات حرجة في بي إتش بي، والتصحيح جاهز!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4926,
    "slug": "article-4926",
