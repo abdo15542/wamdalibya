@@ -1,14 +1,114 @@
 {
- "count": 4936,
- "generated": "2026-12-18T06:08:42.420715Z",
+ "count": 4946,
+ "generated": "2026-12-18T06:38:52.691051Z",
  "articles": [
   {
-   "id": 4936,
-   "slug": "article-4936",
-   "title": "🐝 180 مليون دولار لفرق وكلاء ذكاء تعمل معاً بأمان!",
+   "id": 4946,
+   "slug": "article-4946",
+   "title": "🚁 10.4 ملايين يورو لشركة طيران بلا طيارين!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4945,
+   "slug": "article-4945",
+   "title": "🔋 44 مليون يورو لبطارية مصنع لا يدفع ثمنها مقدماً!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4944,
+   "slug": "article-4944",
+   "title": "📱 هاتف بمروحة تبريد وبطارية 9000 وشاشة 185 هرتز!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4943,
+   "slug": "article-4943",
+   "title": "🔑 ثغرة 10 من 10 تزوّر دخول المدير دون كلمة مرور!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4942,
+   "slug": "article-4942",
+   "title": "🖥️ 13 ثغرة في في إم وير تهرب بالآلة الافتراضية إلى المضيف!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4941,
+   "slug": "article-4941",
+   "title": "🎮 جزيرة دوم في فورتنايت قبل فيلم المنتقمين بيوم!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4940,
+   "slug": "article-4940",
+   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4939,
+   "slug": "article-4939",
+   "title": "📡 ذكاء اخترق 63 بالمئة من الأجهزة عبر برمجياتها!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4938,
+   "slug": "article-4938",
+   "title": "🛡️ ثغرة 9.8 في نود.جي إس تكسر الخادم بملف مشوه!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4937,
+   "slug": "article-4937",
+   "title": "🤖 1.5 مليار دولار لعقل واحد يقود روبوتات مختلفة!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4936,
+   "slug": "article-4936",
+   "title": "🚔 مدينة جريمة من الثمانينيات تصل سويتش 2!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-10.jpg",
    "fb_url": ""
   },
@@ -25,7 +125,7 @@
   {
    "id": 4934,
    "slug": "article-4934",
-   "title": "❄️ 34 مليون دولار لحاسوب كمومي أصغر داخل ثلاجته!",
+   "title": "🏝️ جزيرة سحرية وكهوف متغيرة تصل أجهزة الألعاب!",
    "date": "2026-12-18",
    "category": "tech-news",
    "category_name": "أخبار تقنية",
@@ -35,37 +135,37 @@
   {
    "id": 4933,
    "slug": "article-4933",
-   "title": "🌐 أكثر من 85 مليون دولار لخريطة واحدة لشبكات مراكز البيانات!",
+   "title": "♟️ ست معارك نابليون على خريطة سداسية في حاسوبك!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4932,
    "slug": "article-4932",
-   "title": "🆓 13.3 مليون دولار لوكيل برمجة مجاني تدفع الإعلانات ثمنه!",
+   "title": "🎚️ عدّل الأغنية بمنزلقات بدل كتابة وصف!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-06.jpg",
    "fb_url": ""
   },
   {
    "id": 4931,
    "slug": "article-4931",
-   "title": "🖥️ 22 مليون دولار لعلبة صغيرة تجعل الذكاء يستخدم حاسوبك!",
+   "title": "🔍 3.7 ملايين دولار لمحرك بحث يجد الموظف المناسب!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-05.jpg",
    "fb_url": ""
   },
   {
    "id": 4930,
    "slug": "article-4930",
-   "title": "🏗️ 32 مليون دولار لقياس ما بُني فعلاً في مواقع الطاقة!",
+   "title": "🏦 5 ملايين دولار لذكاء يدخل بنوك المنطقة بأمان!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -75,27 +175,27 @@
   {
    "id": 4929,
    "slug": "article-4929",
-   "title": "🛡️ ثغرة جدار حماية زرعت حسابات مدير تبقى بعد التصحيح!",
+   "title": "📈 وكيل ذكاء يشرح لك حركة السوق قبل أن تتداول!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-03.jpg",
    "fb_url": ""
   },
   {
    "id": 4928,
    "slug": "article-4928",
-   "title": "💬 طلب صداقة لم يُقبل اخترق تطبيق محادثة على أندرويد!",
+   "title": "👻 بوابة تحمي بيانات شركتك من حواسيب كمومية قادمة!",
    "date": "2026-12-18",
-   "category": "computing",
-   "category_name": "الحوسبة والبرمجة",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r694-w694-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4927,
    "slug": "article-4927",
-   "title": "🐘 خمس ثغرات حرجة في بي إتش بي، والتصحيح جاهز!",
+   "title": "🔑 مفتاح علني وحده يفتح حساب أي مستخدم!",
    "date": "2026-12-18",
    "category": "security",
    "category_name": "الأمن السيبراني",
@@ -105,10 +205,10 @@
   {
    "id": 4926,
    "slug": "article-4926",
-   "title": "🎭 150 مليون دولار لحماية البشر ووكلاء الذكاء من الانتحال!",
+   "title": "🔋 3.6 ملايين خلية بطارية سنوياً لطائرات مسيرة!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-10.jpg",
    "fb_url": ""
   },
@@ -135,7 +235,7 @@
   {
    "id": 4923,
    "slug": "article-4923",
-   "title": "📧 ثغرة بوابة بريد منحت المهاجمين السيطرة الكاملة وحذفت السجلات!",
+   "title": "🛡️ ثغرة 9.3 تكسر صندوق عزل منصة شركات!",
    "date": "2026-12-18",
    "category": "security",
    "category_name": "الأمن السيبراني",
@@ -185,7 +285,7 @@
   {
    "id": 4918,
    "slug": "article-4918",
-   "title": "🔎 5.8 ملايين يورو لتسويق العلامات داخل مساعدات الذكاء!",
+   "title": "🖥️ 36.4 مليون دولار لتحول شركة إلى بنية ذكاء!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -195,7 +295,7 @@
   {
    "id": 4917,
    "slug": "article-4917",
-   "title": "📞 70 مليون دولار لمدير رعاية ذكي يتصل بالمرضى!",
+   "title": "🎙️ 600 ألف جهاز يسجل اجتماعاتك ويلخصها بالذكاء!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
