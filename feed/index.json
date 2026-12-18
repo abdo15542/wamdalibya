@@ -1,7 +1,107 @@
 {
- "count": 4856,
- "generated": "2026-12-18T00:48:32.048997Z",
+ "count": 4866,
+ "generated": "2026-12-18T01:26:27.087651Z",
  "articles": [
+  {
+   "id": 4866,
+   "slug": "article-4866",
+   "title": "💊 قرص فموي يخفف حكة وشرى المراهقين المزمن!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4865,
+   "slug": "article-4865",
+   "title": "🧬 حقنة جينية أعادت بصراً أضعف 100 مرة لثلاث سنوات!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4864,
+   "slug": "article-4864",
+   "title": "🪐 كواكب رضيعة تتوهج كالنجوم وحولها أقمار محتملة!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4863,
+   "slug": "article-4863",
+   "title": "🎮 مقدمة لعبة مجانية الآن وتقدمك ينتقل للنسخة الكاملة!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4862,
+   "slug": "article-4862",
+   "title": "🎮 ألعاب سحابية تضبط إضاءتها بحسب نور غرفتك!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4861,
+   "slug": "article-4861",
+   "title": "📚 لوحي ببطارية 10 آلاف وشاشة دراسة للأطفال!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4860,
+   "slug": "article-4860",
+   "title": "💳 34.5 مليون دولار لمحفظة مصرية بمليون مستخدم!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4859,
+   "slug": "article-4859",
+   "title": "🛡️ مليار دولار لشركة تقرر ما يسمح لوكيل الذكاء بلمسه!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4858,
+   "slug": "article-4858",
+   "title": "📱 اكتب وصف تطبيقك فيصير تطبيق هاتف حقيقياً في المتجر!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4857,
+   "slug": "article-4857",
+   "title": "🧱 ثغرة 10 من 10 في جدار حماية تُستغل منذ نوفمبر!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4856,
    "slug": "article-4856",
@@ -115,37 +215,37 @@
   {
    "id": 4845,
    "slug": "article-4845",
-   "title": "🔧 مصنع آلي لأنابيب الوقود والتبريد الحرجة!",
+   "title": "📱 صف تطبيقك بكلماتك فيبنيه الذكاء في دقائق!",
    "date": "2026-12-18",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-09.jpg",
    "fb_url": ""
   },
   {
    "id": 4844,
    "slug": "article-4844",
-   "title": "🛡️ 55 مليون دولار لمنع تجاوز سياسات الذكاء في الشركات!",
+   "title": "⌚ 8.5 ملايين يورو لرقائق تقرأ إشارات الجسم!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-08.jpg",
    "fb_url": ""
   },
   {
    "id": 4843,
    "slug": "article-4843",
-   "title": "💊 157 مليون دولار لاكتشاف الأدوية بالذكاء!",
+   "title": "🩸 350 مليون دولار لكشف السرطان مبكراً بالدم!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4842,
    "slug": "article-4842",
-   "title": "🔒 200 مليون دولار لمختبر يختبر النماذج قبل إطلاقها!",
+   "title": "☂️ وكيل تأمين يتفاوض مع وكيلك الشخصي!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -155,17 +255,17 @@
   {
    "id": 4841,
    "slug": "article-4841",
-   "title": "💻 «كوجنيشن» تشتري «زيليك» ووكيلها الصائد للثغرات!",
+   "title": "📄 اختبر دقة ذكاء المستندات على ملفاتك أنت!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-05.jpg",
    "fb_url": ""
   },
   {
    "id": 4840,
    "slug": "article-4840",
-   "title": "🤖 معيار واحد يربط الوكلاء بالروبوتات والحساسات!",
+   "title": "📦 4.5 ملايين يورو لذكاء يخطط سلاسل الإمداد!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -185,20 +285,20 @@
   {
    "id": 4838,
    "slug": "article-4838",
-   "title": "🛡️ نموذج «تيتانيوم» السيبراني للمدافعين الموثوقين فقط!",
+   "title": "⚙️ ثماني وحدات «عضلات» جاهزة للروبوتات!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4837,
    "slug": "article-4837",
-   "title": "🎓 مليار دولار وبحث بلا ذكاء للمدارس!",
+   "title": "💡 مبدّل ضوئي بسرعة 800 غيغابت لمراكز بيانات الذكاء!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r685-w685-01.jpg",
    "fb_url": ""
   },
