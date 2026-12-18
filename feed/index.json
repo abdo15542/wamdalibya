@@ -1,21 +1,121 @@
 {
- "count": 4896,
- "generated": "2026-12-18T03:35:29.533345Z",
+ "count": 4906,
+ "generated": "2026-12-18T04:11:32.199555Z",
  "articles": [
   {
-   "id": 4896,
-   "slug": "article-4896",
-   "title": "🎞️ 4.6 ملايين دولار لاستوديو فيديو بطبقات قابلة للتحرير!",
+   "id": 4906,
+   "slug": "article-4906",
+   "title": "🏦 جولة أولى لبنية ائتمان خاص برازيلية بالذكاء!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4905,
+   "slug": "article-4905",
+   "title": "🖥️ 3 ملايين يورو لإدارة أجهزة مراكز البيانات بالواقع المعزز!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4904,
+   "slug": "article-4904",
+   "title": "🔍 25 مليون دولار لوكلاء ذكاء يدققون حسابات الشركات!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4903,
+   "slug": "article-4903",
+   "title": "🌲 3.5 ملايين دولار نيوزيلندي لمستحلبات من لب الخشب!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4902,
+   "slug": "article-4902",
+   "title": "🧪 مليونَا يورو لخلط أفضل داخل المفاعلات الحيوية!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4901,
+   "slug": "article-4901",
+   "title": "🏭 6 ملايين دولار لبرمجيات توحّد آلات المصنع!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4900,
+   "slug": "article-4900",
+   "title": "💊 20 مليون دولار لمصنع مواد دوائية فعالة!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4899,
+   "slug": "article-4899",
+   "title": "🛡️ ثغرة دروبال تسلّم بيانات محمية لزوار مجهولين!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4898,
+   "slug": "article-4898",
+   "title": "💡 13 مليون دولار لمولد يحول الوقود إلى ضوء ثم كهرباء!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4897,
+   "slug": "article-4897",
+   "title": "🫁 161 ألف يورو لجهاز تنفس ينقذ قلباً توقف!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r691-w691-01.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4896,
+   "slug": "article-4896",
+   "title": "🌐 حاسوبك الخامل قد يكسب من تشغيل نماذج الذكاء!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-10.jpg",
    "fb_url": ""
   },
   {
    "id": 4895,
    "slug": "article-4895",
-   "title": "🧫 82 مليون دولار لأنسجة بشرية تختبر أدوية الذكاء!",
+   "title": "🏭 مصنع رموز في ماليزيا يبيع الذكاء بالاستهلاك!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -35,7 +135,7 @@
   {
    "id": 4893,
    "slug": "article-4893",
-   "title": "✅ 9.5 ملايين دولار لاختبار كود الوكلاء قبل الدمج!",
+   "title": "🧭 مخططات جاهزة يبنيها وكيل على أدوات شركتك!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -45,37 +145,37 @@
   {
    "id": 4892,
    "slug": "article-4892",
-   "title": "🎬 3.35 ملايين دولار لتحويل السيناريو إلى فيلم!",
+   "title": "📦 ذكاء داخل شاشات المستودع يجيب بلغة طبيعية!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-06.jpg",
    "fb_url": ""
   },
   {
    "id": 4891,
    "slug": "article-4891",
-   "title": "🛡️ ثغرة 9.8 تتجاوز تسجيل دخول بوابة الوصول!",
+   "title": "🛡️ وكيل ذكاء يدير شبكتك وأمنك بموافقتك!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-05.jpg",
    "fb_url": ""
   },
   {
    "id": 4890,
    "slug": "article-4890",
-   "title": "🎹 12 مليون دولار لأيدي روبوت تتعلم من الفيديو!",
+   "title": "🏟️ بطاقة معدنية واحدة تدخلك الملعب وتدفع بها!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4889,
    "slug": "article-4889",
-   "title": "🧩 65 مليون دولار لألعاب تعليمية بلا شاشات!",
+   "title": "🫁 285 مليون دولار لدواء واحد يعالج الربو والانسداد الرئوي!",
    "date": "2026-12-18",
    "category": "phones",
    "category_name": "الهواتف والأجهزة",
@@ -85,7 +185,7 @@
   {
    "id": 4888,
    "slug": "article-4888",
-   "title": "🤖 60 مليون دولار لوكلاء ذكاء يعملون كفريق واحد!",
+   "title": "🧊 1.1 مليون يورو لسلك واحد يتحكم في 100 كيوبت!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -95,10 +195,10 @@
   {
    "id": 4887,
    "slug": "article-4887",
-   "title": "🔋 1.68 مليون يورو لبطارية آمنة تعطي طاقة أكثر!",
+   "title": "⚛️ مليونان لبناء نظام تشغيل الحواسيب الكمية!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r690-w690-01.jpg",
    "fb_url": ""
   },
