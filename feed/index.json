@@ -1,7 +1,107 @@
 {
- "count": 4956,
- "generated": "2026-12-18T07:18:15.802146Z",
+ "count": 4966,
+ "generated": "2026-12-18T08:12:14.883327Z",
  "articles": [
+  {
+   "id": 4966,
+   "slug": "article-4966",
+   "title": "🏗️ زميل ذكاء للمهندسين يصمم معهم الطائرات والمفاعلات!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4965,
+   "slug": "article-4965",
+   "title": "🧠 30 مليون دولار لفهم كيف يفكر ذكاء الروبوتات!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4964,
+   "slug": "article-4964",
+   "title": "☀️ 100 مليون دولار لوكلاء ذكاء يمولون مشاريع الطاقة!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4963,
+   "slug": "article-4963",
+   "title": "💳 3 مليارات دولار لشركة تدير مصروفات الشركات بالذكاء!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4962,
+   "slug": "article-4962",
+   "title": "🎮 ديمو مجاني اليوم وحفظك ينتقل للعبة الكاملة!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4961,
+   "slug": "article-4961",
+   "title": "💾 تمويل جديد لرقائق مفتوحة التصميم بذكاء مدمج!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4960,
+   "slug": "article-4960",
+   "title": "♻️ روبوت يلتقط البلاستيك من نفايات الطعام بذكاء!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4959,
+   "slug": "article-4959",
+   "title": "🏠 منصة سعودية لسكن العمال تجمع 61.4 مليون دولار!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4958,
+   "slug": "article-4958",
+   "title": "🛡️ مليار دولار لشركة تحرس بياناتك من وكلاء الذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4957,
+   "slug": "article-4957",
+   "title": "🤖 84.4 مليون دولار لروبوتات تنظيف تتعلم مهام بشرية!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4956,
    "slug": "article-4956",
@@ -25,20 +125,20 @@
   {
    "id": 4954,
    "slug": "article-4954",
-   "title": "🗺️ خريطة ثلاثية الأبعاد بذكاء يبني التطبيقات بالأوامر النصية!",
+   "title": "🧩 أداة ميتا لتصميم التطبيقات صارت مفتوحة المصدر!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-08.jpg",
    "fb_url": ""
   },
   {
    "id": 4953,
    "slug": "article-4953",
-   "title": "🎙️ نموذج يسمعك ويراك ويتكلم معك في اللحظة نفسها!",
+   "title": "📡 إشارة راديو غامضة من نجم قريب يحمل كوكباً!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-07.jpg",
    "fb_url": ""
   },
@@ -65,7 +165,7 @@
   {
    "id": 4950,
    "slug": "article-4950",
-   "title": "🤝 ريبليت تشتري كلاين، أكبر صفقاتها، والكود يبقى مفتوحاً!",
+   "title": "🤖 فريق وكلاء ذكاء مفتوح المصدر تستضيفه شركتك بنفسها!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -85,20 +185,20 @@
   {
    "id": 4948,
    "slug": "article-4948",
-   "title": "👻 برمجية خبيثة بـ133 ملف استغلال تسيطر على هاتفك!",
+   "title": "🎬 تسجيل شاشة تطبيقك يصير فيديو ثلاثي الأبعاد وحده!",
    "date": "2026-12-18",
-   "category": "computing",
-   "category_name": "الحوسبة والبرمجة",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
    "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4947,
    "slug": "article-4947",
-   "title": "💻 وكلاء برمجة داخل شركتك وكودك لا يغادر جدرانها!",
+   "title": "💾 20 بيتابايت تخزين في خادم واحد بحجم رف صغير!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-01.jpg",
    "fb_url": ""
   },
