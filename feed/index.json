@@ -1,7 +1,107 @@
 {
- "count": 4866,
- "generated": "2026-12-18T01:26:27.087651Z",
+ "count": 4876,
+ "generated": "2026-12-18T02:13:51.867147Z",
  "articles": [
+  {
+   "id": 4876,
+   "slug": "article-4876",
+   "title": "🦋 لعبة الرعب اكتملت وموعدها 28 يناير!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4875,
+   "slug": "article-4875",
+   "title": "🧾 10 ملايين دولار أسترالي لتمويل فواتير الشركات الصغيرة!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4874,
+   "slug": "article-4874",
+   "title": "🔐 ثغرة 9.6 تجعلك مدير النظام دون كلمة مرور!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4873,
+   "slug": "article-4873",
+   "title": "🧠 10 ملايين دولار لذاكرة تجعل وكيلك يتذكرك دائماً!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4872,
+   "slug": "article-4872",
+   "title": "🚁 نحو 5.2 ملايين دولار لمسيرة تنقل الإمدادات للجيش!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4871,
+   "slug": "article-4871",
+   "title": "🔬 أكثر من 4.5 ملايين فرنك لجهاز يرى بلورات لا تراها الأشعة!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4870,
+   "slug": "article-4870",
+   "title": "🩺 3.6 ملايين دولار لصحة رقمية تصل كل فيتنام!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4869,
+   "slug": "article-4869",
+   "title": "📊 3 ملايين دولار لمحلل بيانات ذكاء بدل لوحات المؤشرات!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4868,
+   "slug": "article-4868",
+   "title": "🏭 6 ملايين دولار لمصنع يدير نفسه دون استبدال آلاته!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4867,
+   "slug": "article-4867",
+   "title": "🔢 الذكاء يقلب الرياضيات ويأخذ لقب اختراق العام!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r688-w688-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4866,
    "slug": "article-4866",
@@ -65,20 +165,20 @@
   {
    "id": 4860,
    "slug": "article-4860",
-   "title": "💳 34.5 مليون دولار لمحفظة مصرية بمليون مستخدم!",
+   "title": "⛏️ 5.9 ملايين دولار لذكاء يدير محجراً كاملاً!",
    "date": "2026-12-18",
-   "category": "phones",
-   "category_name": "الهواتف والأجهزة",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4859,
    "slug": "article-4859",
-   "title": "🛡️ مليار دولار لشركة تقرر ما يسمح لوكيل الذكاء بلمسه!",
+   "title": "🧪 9.5 ملايين دولار لاختبار ما كتبه وكيل البرمجة!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
    "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-03.jpg",
    "fb_url": ""
   },
@@ -95,10 +195,10 @@
   {
    "id": 4857,
    "slug": "article-4857",
-   "title": "🧱 ثغرة 10 من 10 في جدار حماية تُستغل منذ نوفمبر!",
+   "title": "⚙️ 15 مليون دولار لمهندس ذكاء لا ينام!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "space",
+   "category_name": "الفضاء",
    "image": "https://abdo15542.github.io/wamdalibya/images/r687-w687-01.jpg",
    "fb_url": ""
   },
