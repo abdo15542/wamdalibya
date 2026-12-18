@@ -1,7 +1,107 @@
 {
- "count": 4916,
- "generated": "2026-12-18T05:09:11.091555Z",
+ "count": 4926,
+ "generated": "2026-12-18T05:38:40.281631Z",
  "articles": [
+  {
+   "id": 4926,
+   "slug": "article-4926",
+   "title": "🎭 150 مليون دولار لحماية البشر ووكلاء الذكاء من الانتحال!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4925,
+   "slug": "article-4925",
+   "title": "🏭 34 ثغرة في أجهزة صناعية وطبية، أربع منها بالدرجة الكاملة!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4924,
+   "slug": "article-4924",
+   "title": "🔑 تسجيل باسم محجوز منح صلاحيات مرتفعة في خادم الدخول!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4923,
+   "slug": "article-4923",
+   "title": "📧 ثغرة بوابة بريد منحت المهاجمين السيطرة الكاملة وحذفت السجلات!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4922,
+   "slug": "article-4922",
+   "title": "🏭 25 مليار دولار لتغليف ذاكرة الذكاء داخل أمريكا!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4921,
+   "slug": "article-4921",
+   "title": "💾 4 مليارات دولار بتقييم 236 ملياراً لبيانات الشركات وذكائها!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4920,
+   "slug": "article-4920",
+   "title": "🛡️ مليونَا جنيه لضوابط صارمة على وكلاء الذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4919,
+   "slug": "article-4919",
+   "title": "🎥 2.5 مليون دولار لتدريب مهارات عملية بفيديو وذكاء!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4918,
+   "slug": "article-4918",
+   "title": "🔎 5.8 ملايين يورو لتسويق العلامات داخل مساعدات الذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4917,
+   "slug": "article-4917",
+   "title": "📞 70 مليون دولار لمدير رعاية ذكي يتصل بالمرضى!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r693-w693-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4916,
    "slug": "article-4916",
@@ -15,10 +115,10 @@
   {
    "id": 4915,
    "slug": "article-4915",
-   "title": "🤖 6 ملايين دولار لوكلاء ذكاء يديرون عمليات الشركة كاملة!",
+   "title": "🦾 مركز كوري يعلّم روبوتاً منزلياً ترتيب غرفتك!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r692-w692-09.jpg",
    "fb_url": ""
   },
@@ -35,27 +135,27 @@
   {
    "id": 4913,
    "slug": "article-4913",
-   "title": "🎨 صورة بدقة 2K بثلاثة سنتات وبلا خلفية!",
+   "title": "🚗 منصة قيادة ذاتية جديدة تصل السوق في 2027!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r692-w692-07.jpg",
    "fb_url": ""
   },
   {
    "id": 4912,
    "slug": "article-4912",
-   "title": "⚛️ 32 مليون جنيه إسترليني لحواسيب كمومية بجانب معالجات الرسوم!",
+   "title": "💡 منصة أوروبية تجمع أربع تقنيات لربط رقائق الذكاء بالضوء!",
    "date": "2026-12-18",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r692-w692-06.jpg",
    "fb_url": ""
   },
   {
    "id": 4911,
    "slug": "article-4911",
-   "title": "⛽ 6 ملايين كرونة سويدية لخفض وقود المركبات العسكرية!",
+   "title": "🧭 1.75 مليون دولار لذكاء يراجع قرارات شركتك قبل تنفيذها!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -95,10 +195,10 @@
   {
    "id": 4907,
    "slug": "article-4907",
-   "title": "🧩 3.5 ملايين دولار لتركيب برامج الشركات في أشهر لا سنة!",
+   "title": "🎓 35 مليون دولار لنظام ذكاء يدير مدرستك كاملة!",
    "date": "2026-12-18",
-   "category": "tech-news",
-   "category_name": "أخبار تقنية",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r692-w692-01.jpg",
    "fb_url": ""
   },
