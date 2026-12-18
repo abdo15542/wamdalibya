@@ -1,7 +1,107 @@
 {
- "count": 4976,
- "generated": "2026-12-18T09:49:33.220518Z",
+ "count": 4986,
+ "generated": "2026-12-18T10:26:48.751588Z",
  "articles": [
+  {
+   "id": 4986,
+   "slug": "article-4986",
+   "title": "🪱 دودة تنتشر وحدها بين خوادم ويندوز الآن!",
+   "date": "2026-12-18",
+   "category": "companies",
+   "category_name": "الشركات والأعمال",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4985,
+   "slug": "article-4985",
+   "title": "🛡️ ثغرة 10 من 10 في جدار سيسكو تُستغل الآن!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4984,
+   "slug": "article-4984",
+   "title": "📱 فيفو إس 70 ببطارية 8000 اليوم في الصين!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4983,
+   "slug": "article-4983",
+   "title": "🎮 ريفنزواتش تصل سويتش 2 وترقيتها مجانية!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4982,
+   "slug": "article-4982",
+   "title": "🏢 استحواذ يصنع عملاق إنترانت بـ100 مليون دولار!",
+   "date": "2026-12-18",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4981,
+   "slug": "article-4981",
+   "title": "🚀 تأجيل إطلاق قمر طقس أوروبي قبل العد الأخير!",
+   "date": "2026-12-18",
+   "category": "space",
+   "category_name": "الفضاء",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4980,
+   "slug": "article-4980",
+   "title": "🎯 مودرن وورفير 4 مجاناً 72 ساعة من اليوم!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4979,
+   "slug": "article-4979",
+   "title": "🌾 50 مليون يورو لشركات غذاء وزراعة ذكية!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4978,
+   "slug": "article-4978",
+   "title": "🌧️ تأمين يدفع للمزارع تلقائياً حين يشتد المطر!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4977,
+   "slug": "article-4977",
+   "title": "🧠 130 مليون يورو لمصنع ذكاء وطني في ليتوانيا!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r699-w699-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4976,
    "slug": "article-4976",
@@ -85,7 +185,7 @@
   {
    "id": 4968,
    "slug": "article-4968",
-   "title": "🧬 82 مليون دولار لتصنيع أنسجة بشرية حية بذكاء!",
+   "title": "🤖 روبوت يتعلم مهمة جديدة من تسجيلات خوذة وقفازين!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
