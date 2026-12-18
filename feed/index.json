@@ -1,44 +1,144 @@
 {
- "count": 4966,
- "generated": "2026-12-18T08:12:14.883327Z",
+ "count": 4976,
+ "generated": "2026-12-18T09:49:33.220518Z",
  "articles": [
+  {
+   "id": 4976,
+   "slug": "article-4976",
+   "title": "🚁 درون إنقاذ يبدل بطاريته وحده في 90 ثانية!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4975,
+   "slug": "article-4975",
+   "title": "📷 كاميرا 53 غراماً تتغير ألوانها في الشمس!",
+   "date": "2026-12-18",
+   "category": "phones",
+   "category_name": "الهواتف والأجهزة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4974,
+   "slug": "article-4974",
+   "title": "📸 أسرع عدسة في تاريخ هاسلبلاد بسعر 5199 دولاراً!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4973,
+   "slug": "article-4973",
+   "title": "✈️ اختراق مزود تحقق هوية يطال مستخدمي بوكينج!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4972,
+   "slug": "article-4972",
+   "title": "🏠 اختراق مزود رهونات كشف بيانات نحو 4950 شخصاً!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4971,
+   "slug": "article-4971",
+   "title": "🏦 بنك عالمي يمنع وكلاء الذكاء من حسابات عملائه!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4970,
+   "slug": "article-4970",
+   "title": "💉 200 مليون دولار لمحاربة السل ووفيات الرضع بذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4969,
+   "slug": "article-4969",
+   "title": "🍊 صندوق 56 مليوناً يختار الشركات بوكلاء ذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4968,
+   "slug": "article-4968",
+   "title": "🧬 82 مليون دولار لتصنيع أنسجة بشرية حية بذكاء!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4967,
+   "slug": "article-4967",
+   "title": "💻 حاسوب محمول متين يشحن نفسه بالشمس!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r698-w698-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4966,
    "slug": "article-4966",
-   "title": "🏗️ زميل ذكاء للمهندسين يصمم معهم الطائرات والمفاعلات!",
+   "title": "💻 وكيل برمجة يكمل عمله بعد إغلاق حاسوبك!",
    "date": "2026-12-18",
-   "category": "space",
-   "category_name": "الفضاء",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-10.jpg",
    "fb_url": ""
   },
   {
    "id": 4965,
    "slug": "article-4965",
-   "title": "🧠 30 مليون دولار لفهم كيف يفكر ذكاء الروبوتات!",
+   "title": "🔓 ثغرتان في إضافة نسخ احتياطي يستغلهما المهاجمون!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
    "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-09.jpg",
    "fb_url": ""
   },
   {
    "id": 4964,
    "slug": "article-4964",
-   "title": "☀️ 100 مليون دولار لوكلاء ذكاء يمولون مشاريع الطاقة!",
+   "title": "👟 15 مليار وون لروبوتات تصنع حذاءك القادم!",
    "date": "2026-12-18",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-08.jpg",
    "fb_url": ""
   },
   {
    "id": 4963,
    "slug": "article-4963",
-   "title": "💳 3 مليارات دولار لشركة تدير مصروفات الشركات بالذكاء!",
+   "title": "☂️ 10 ملايين لذكاء يدير شركات التأمين من الداخل!",
    "date": "2026-12-18",
-   "category": "apps",
-   "category_name": "التطبيقات والمنصات",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-07.jpg",
    "fb_url": ""
   },
@@ -55,7 +155,7 @@
   {
    "id": 4961,
    "slug": "article-4961",
-   "title": "💾 تمويل جديد لرقائق مفتوحة التصميم بذكاء مدمج!",
+   "title": "🎹 12 مليون دولار لروبوت يتعلم العزف من فيديو!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -65,17 +165,17 @@
   {
    "id": 4960,
    "slug": "article-4960",
-   "title": "♻️ روبوت يلتقط البلاستيك من نفايات الطعام بذكاء!",
+   "title": "🧬 7.4 ملايين لذكاء يتنبأ بمسار السرطان من عينة!",
    "date": "2026-12-18",
-   "category": "science",
-   "category_name": "العلوم والابتكار",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
    "image": "https://abdo15542.github.io/wamdalibya/images/r697-w697-04.jpg",
    "fb_url": ""
   },
   {
    "id": 4959,
    "slug": "article-4959",
-   "title": "🏠 منصة سعودية لسكن العمال تجمع 61.4 مليون دولار!",
+   "title": "🩺 15 مليون دولار لعيادة سمنة أطفال من هاتفك!",
    "date": "2026-12-18",
    "category": "apps",
    "category_name": "التطبيقات والمنصات",
@@ -85,7 +185,7 @@
   {
    "id": 4958,
    "slug": "article-4958",
-   "title": "🛡️ مليار دولار لشركة تحرس بياناتك من وكلاء الذكاء!",
+   "title": "🛡️ مليونان لحارس يصلح خط إنتاج برمجياتك بنفسه!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
@@ -95,7 +195,7 @@
   {
    "id": 4957,
    "slug": "article-4957",
-   "title": "🤖 84.4 مليون دولار لروبوتات تنظيف تتعلم مهام بشرية!",
+   "title": "☕ 8.8 ملايين دولار لروبوت قهوة يتعلم في 30 دقيقة!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
