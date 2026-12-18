@@ -1,7 +1,107 @@
 {
- "count": 4946,
- "generated": "2026-12-18T06:38:52.691051Z",
+ "count": 4956,
+ "generated": "2026-12-18T07:18:15.802146Z",
  "articles": [
+  {
+   "id": 4956,
+   "slug": "article-4956",
+   "title": "🚗 صندوق ذكاء داخل سيارتك يفهم صوتك وما حولك!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-10.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4955,
+   "slug": "article-4955",
+   "title": "🏗️ ذكاء يتتبع كل خشبة وحديد في موقع البناء حتى وجهتها!",
+   "date": "2026-12-18",
+   "category": "apps",
+   "category_name": "التطبيقات والمنصات",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-09.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4954,
+   "slug": "article-4954",
+   "title": "🗺️ خريطة ثلاثية الأبعاد بذكاء يبني التطبيقات بالأوامر النصية!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-08.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4953,
+   "slug": "article-4953",
+   "title": "🎙️ نموذج يسمعك ويراك ويتكلم معك في اللحظة نفسها!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-07.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4952,
+   "slug": "article-4952",
+   "title": "🐦‍⬛ نسخة فيزيائية من ريفنزواتش لسويتش 2 بثلاثة أبطال إضافيين!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-06.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4951,
+   "slug": "article-4951",
+   "title": "🎮 أبطال من أبعاد مختلفة يجتمعون في لعبة أدوار جديدة!",
+   "date": "2026-12-18",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-05.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4950,
+   "slug": "article-4950",
+   "title": "🤝 ريبليت تشتري كلاين، أكبر صفقاتها، والكود يبقى مفتوحاً!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-04.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4949,
+   "slug": "article-4949",
+   "title": "🛡️ 39 ثغرة في خادم أباتشي للحركة، اثنتان بدرجة 10!",
+   "date": "2026-12-18",
+   "category": "security",
+   "category_name": "الأمن السيبراني",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-03.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4948,
+   "slug": "article-4948",
+   "title": "👻 برمجية خبيثة بـ133 ملف استغلال تسيطر على هاتفك!",
+   "date": "2026-12-18",
+   "category": "computing",
+   "category_name": "الحوسبة والبرمجة",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-02.jpg",
+   "fb_url": ""
+  },
+  {
+   "id": 4947,
+   "slug": "article-4947",
+   "title": "💻 وكلاء برمجة داخل شركتك وكودك لا يغادر جدرانها!",
+   "date": "2026-12-18",
+   "category": "ai",
+   "category_name": "الذكاء الاصطناعي",
+   "image": "https://abdo15542.github.io/wamdalibya/images/r696-w696-01.jpg",
+   "fb_url": ""
+  },
   {
    "id": 4946,
    "slug": "article-4946",
@@ -15,7 +115,7 @@
   {
    "id": 4945,
    "slug": "article-4945",
-   "title": "🔋 44 مليون يورو لبطارية مصنع لا يدفع ثمنها مقدماً!",
+   "title": "🐾 ملجأ حيوانات تديره وتبحث لكل قط وكلب عن بيت!",
    "date": "2026-12-18",
    "category": "tech-news",
    "category_name": "أخبار تقنية",
@@ -35,10 +135,10 @@
   {
    "id": 4943,
    "slug": "article-4943",
-   "title": "🔑 ثغرة 10 من 10 تزوّر دخول المدير دون كلمة مرور!",
+   "title": "🫀 نبضات كهربائية لعلاج اضطراب قلب من ندبة عضلته!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-07.jpg",
    "fb_url": ""
   },
@@ -65,10 +165,10 @@
   {
    "id": 4940,
    "slug": "article-4940",
-   "title": "🔍 200 مليون دولار لقراءة ما يدور داخل عقل الذكاء!",
+   "title": "✈️ نسخة تجريبية مجانية للعبة طيران حتى المهمة الرابعة!",
    "date": "2026-12-18",
-   "category": "ai",
-   "category_name": "الذكاء الاصطناعي",
+   "category": "tech-news",
+   "category_name": "أخبار تقنية",
    "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-04.jpg",
    "fb_url": ""
   },
@@ -85,17 +185,17 @@
   {
    "id": 4938,
    "slug": "article-4938",
-   "title": "🛡️ ثغرة 9.8 في نود.جي إس تكسر الخادم بملف مشوه!",
+   "title": "🌌 مجرة نقية كادت تخلو من كل شيء إلا الهيدروجين!",
    "date": "2026-12-18",
-   "category": "security",
-   "category_name": "الأمن السيبراني",
+   "category": "science",
+   "category_name": "العلوم والابتكار",
    "image": "https://abdo15542.github.io/wamdalibya/images/r695-w695-02.jpg",
    "fb_url": ""
   },
   {
    "id": 4937,
    "slug": "article-4937",
-   "title": "🤖 1.5 مليار دولار لعقل واحد يقود روبوتات مختلفة!",
+   "title": "🛡️ درع داخل شركتك يوقف هجمات وكلاء الذكاء!",
    "date": "2026-12-18",
    "category": "ai",
    "category_name": "الذكاء الاصطناعي",
